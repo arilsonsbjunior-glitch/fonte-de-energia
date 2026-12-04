@@ -178,5 +178,131 @@
         "Retirada das 27 plataformas e perfuração de cerca de 50 poços exploratórios"
       ]
     ]
+  },
+  {
+    "data": "2026-11-29",
+    "titulo": "A rede que o Nordeste espera",
+    "autor": "Arilson Júnior",
+    "capa_numero": "R$ 127,1 bi",
+    "capa_texto": "é o investimento em transmissão que o governo projeta até 2036. Duas das obras recomendadas estão no Nordeste, onde sobra energia solar e eólica e onde estão os projetos de hidrogênio verde.",
+    "noticias": [
+      {
+        "slug": "luz-plano-preve-r-127-1-bilhoes-em-linhas-de-transmissao",
+        "numero": "31,9 mil km",
+        "legenda": "de novas linhas de transmissão previstas no plano até 2036",
+        "texto": "Entre as recomendações está o Bipolo Nordeste II, uma linha em corrente contínua com 3 GW de capacidade e cerca de 2.500 km, saindo de Angicos, no Rio Grande do Norte."
+      },
+      {
+        "slug": "renovaveis-o-brasil-jogou-fora-36-bilhoes-de-kwh-de-sol-e-vento",
+        "numero": "36 bi de kWh",
+        "legenda": "de energia solar e eólica deixaram de ser gerados em 2026, até 19 de novembro",
+        "texto": "As usinas reduziram a produção por ordem do ONS, e o Rio Grande do Norte foi o estado mais afetado."
+      },
+      {
+        "slug": "hidrogenio-o-hidrogenio-verde-do-ceara-ainda-esta-no-papel",
+        "numero": "4 GW",
+        "legenda": "de carga adicional entre o Pecém e Parnaíba podem ser atendidos pela solução proposta no plano",
+        "texto": "A obra seria feita por etapas e depende da contratação da demanda. No Pecém, os projetos de hidrogênio verde somam R$ 63 bilhões em seis pré-contratos e nenhuma usina começou a ser construída."
+      }
+    ],
+    "leitura": "O plano de transmissão aponta obras para as duas pontas do Nordeste: levar para outras regiões a energia que hoje é cortada e preparar a rede para grandes consumidores na própria região. Os valores e as obras ainda são projeções e recomendações, que dependem de leilões e de contratação da demanda.",
+    "acompanhar": [
+      [
+        "2 e 4 de dezembro",
+        "Leilões que contratam potência de sistemas de armazenamento"
+      ],
+      [
+        "2027 a 2031",
+        "Primeiros 20,7 mil km de linhas previstos no plano"
+      ],
+      [
+        "Até 2036",
+        "Conclusão do ciclo de investimentos projetado no PDE 2036"
+      ]
+    ]
+  },
+  {
+    "data": "2026-12-02",
+    "titulo": "Petróleo em pausa, gás com mais opções",
+    "autor": "Arilson Júnior",
+    "capa_numero": "4,7%",
+    "capa_texto": "foi quanto a produção de petróleo do Brasil caiu em outubro, depois de uma sequência de recordes. Na mesma semana, a Opep+ congelou suas metas e a Petrobras mudou a forma de vender gás.",
+    "noticias": [
+      {
+        "slug": "petroleo-producao-de-petroleo-cai-4-7-em-outubro",
+        "numero": "4,488 mi",
+        "legenda": "de barris de petróleo por dia em outubro, segundo a ANP",
+        "texto": "Ainda é 11,4% acima de outubro de 2025. O gás caiu 7,6% no mês, e a ANP não detalhou o motivo da queda."
+      },
+      {
+        "slug": "petroleo-opep-mantem-metas-e-adia-decisao-sobre-2027",
+        "numero": "1º tri",
+        "legenda": "de 2027 com as metas de produção da Opep+ congeladas",
+        "texto": "A decisão sobre o resto do ano ficou para junho, depois que Iraque e Cazaquistão contestaram a avaliação da própria capacidade."
+      },
+      {
+        "slug": "gas-petrobras-lanca-novos-contratos-de-venda-de-gas",
+        "numero": "12 anos",
+        "legenda": "é o prazo máximo dos novos produtos de gás para novas fábricas",
+        "texto": "Nos contratos de até quatro anos, o cliente escolhe se o preço segue o Brent ou o Henry Hub, a referência do gás nos Estados Unidos."
+      }
+    ],
+    "leitura": "A queda de outubro ainda não tem causa oficial, e a ANP costuma ligar oscilações mensais a paradas de manutenção e testes de plataformas. Ao mesmo tempo, a Petrobras aposta em mais gás nacional nos próximos anos e passa a oferecer contratos com indexação e prazos diferentes para a indústria.",
+    "acompanhar": [
+      [
+        "Próximo boletim da ANP",
+        "Dados de produção de novembro"
+      ],
+      [
+        "2027 ou 2028",
+        "Início do fornecimento nos novos contratos de gás da Petrobras"
+      ],
+      [
+        "Junho de 2027",
+        "Reunião da Opep+ que deve definir as metas do restante de 2027"
+      ]
+    ]
+  },
+  {
+    "data": "2026-12-04",
+    "titulo": "Sobra energia, e o país decide quem paga",
+    "autor": "Arilson Júnior",
+    "capa_numero": "R$ 1,58 mi",
+    "capa_texto": "é o preço-teto por MW ao ano do segundo leilão de baterias, nesta sexta, agora aceitando equipamento importado. Na mesma semana, a Absolar projetou queda da energia solar em 2027 e o PL das Baterias entrou em disputa na Câmara.",
+    "noticias": [
+      {
+        "slug": "luz-segundo-leilao-de-baterias-aceita-equipamento-importado",
+        "numero": "15 anos",
+        "legenda": "é a duração dos contratos, com início em agosto de 2028",
+        "texto": "O leilão contrata potência de sistemas de armazenamento, remunerada pela disponibilidade. O primeiro, com conteúdo nacional, contratou cerca de 2,17 GW."
+      },
+      {
+        "slug": "renovaveis-absolar-projeta-queda-de-34-na-energia-solar-em-2027",
+        "numero": "−34%",
+        "legenda": "é a queda projetada na potência solar nova em 2027",
+        "texto": "Nas grandes usinas, a projeção vai de 3,9 GW para 1,1 GW. Cortes de geração sem compensação estão entre os motivos citados pela Absolar."
+      },
+      {
+        "slug": "luz-governo-tenta-frear-votacao-do-pl-das-baterias",
+        "numero": "7",
+        "legenda": "associações do setor elétrico criticaram o parecer",
+        "texto": "O texto inclui consumidores no custo das baterias e amplia a compensação por curtailment. O governo tenta frear a votação."
+      }
+    ],
+    "leitura": "Os três fatos tratam do mesmo problema: em alguns horários sobra energia no sistema. O leilão contrata baterias para guardar essa energia, a Absolar aponta os cortes sem compensação como freio ao setor solar e o projeto na Câmara discute quem paga por cada solução.",
+    "acompanhar": [
+      [
+        "Sexta (4/12)",
+        "Resultado do segundo leilão de baterias"
+      ],
+      [
+        "Antes do recesso (23/12)",
+        "Possível votação do PL 3.716/2026 na Câmara"
+      ],
+      [
+        "Agosto de 2028",
+        "Início do suprimento dos sistemas contratados"
+      ]
+    ]
   }
 ]

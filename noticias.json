@@ -1,5 +1,773 @@
 [
   {
+    "data": "2026-12-04",
+    "setor": "luz",
+    "titulo": "Segundo leilão de baterias aceita equipamento importado",
+    "resumo": "A Aneel realiza nesta sexta-feira (4), a partir das 10h, na sede da CCEE em São Paulo, o segundo leilão de reserva de capacidade para armazenamento de energia. Diferente da disputa de quarta-feira, este produto não exige conteúdo nacional, e o preço-teto é de R$ 1,58 milhão por MW ao ano, contra R$ 1,76 milhão no primeiro leilão.",
+    "explicacao": "O leilão contrata potência de novos sistemas de armazenamento em baterias, que ficam à disposição do ONS, o Operador Nacional do Sistema Elétrico, e são remunerados pela disponibilidade. Os contratos são de 15 anos, com início do suprimento em 1º de agosto de 2028.\n\nNo primeiro leilão, que exigia equipamentos com conteúdo nacional, foram contratados cerca de 2,17 GW, com deságio médio de 53,58%. Segundo a CNN Brasil, fontes do mercado esperam contratar até 2 GW nesta segunda disputa. A regra sobre quem paga por esses contratos ainda está em discussão na Câmara, no PL 3.716/2026.",
+    "destaque": "R$ 1,58 mi",
+    "legenda": "é o preço-teto por MW ao ano no leilão desta sexta",
+    "fontes": [
+      {
+        "nome": "Aneel",
+        "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-realiza-leiloes-de-reserva-de-capacidade-para-armazenamento-de-energia-nos-dias-2-e-4-de-dezembro"
+      },
+      {
+        "nome": "Cenário Energia",
+        "url": "https://cenarioenergia.com.br/2026/12/01/leiloes-de-baterias-serao-realizados-nesta-semana-mas-regra-de-custeio-segue-contestada/"
+      },
+      {
+        "nome": "CNN Brasil (via Kiosk News)",
+        "url": "https://kiosknews.app/article/12fe9aa280ca16cd"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/39057093/pexels-photo-39057093.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Elite Power Group / Pexels",
+    "foto_link": "https://www.pexels.com/photo/professional-home-battery-installation-process-39057093/",
+    "slug": "luz-segundo-leilao-de-baterias-aceita-equipamento-importado"
+  },
+  {
+    "data": "2026-12-04",
+    "setor": "renovaveis",
+    "titulo": "Absolar projeta queda de 34% na energia solar em 2027",
+    "resumo": "A Absolar, associação do setor de energia solar fotovoltaica, projeta que a potência nova instalada no país caia de 10,4 GW em 2026 para 6,9 GW em 2027, queda de 34%. Já o armazenamento em baterias deve crescer 68,4%, de 946 MWh para 1.593 MWh adicionados no ano.",
+    "explicacao": "A maior queda prevista é nas grandes usinas, de 3,9 GW para 1,1 GW, enquanto a geração distribuída, feita em telhados e pequenos sistemas, passaria de 6,6 GW para 5,8 GW. Entre os motivos, a entidade cita os cortes de geração sem compensação, o custo de capital elevado, a pressão do câmbio e dificuldades de conexão à rede.\n\nOs investimentos no setor solar cairiam de R$ 46,2 bilhões para R$ 30,7 bilhões. No armazenamento, a Absolar aponta a queda do custo da tecnologia e o início da entrega de projetos contratados no Leilão de Sistemas Isolados de 2025. Todos os números são projeções da associação.",
+    "destaque": "−34%",
+    "legenda": "é a queda projetada na potência solar nova em 2027",
+    "fontes": [
+      {
+        "nome": "Agência iNFRA",
+        "url": "https://agenciainfra.com/blog/absolar-projeta-retracao-de-34-no-mercado-de-energia-solar-em-2027/"
+      },
+      {
+        "nome": "Cenário Energia",
+        "url": "https://cenarioenergia.com.br/2026/12/03/expansao-solar-deve-cair-34-em-2027-enquanto-baterias-avancam-684-projeta-absolar/"
+      },
+      {
+        "nome": "CanalEnergia",
+        "url": "https://canalenergia.com.br/noticias/53361961/absolar-projeta-queda-de-34-no-solar-e-alta-de-70-no-armazenamento-em-2027"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/33537433/pexels-photo-33537433.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Talal / Pexels",
+    "foto_link": "https://www.pexels.com/photo/expansive-solar-farm-in-sunny-open-field-33537433/",
+    "slug": "renovaveis-absolar-projeta-queda-de-34-na-energia-solar-em-2027"
+  },
+  {
+    "data": "2026-12-04",
+    "setor": "luz",
+    "titulo": "Governo tenta frear votação do PL das Baterias",
+    "resumo": "O governo tenta evitar a votação, na Câmara, do PL 3.716/2026, cujo parecer inclui os consumidores no custo dos sistemas de armazenamento. Segundo a Agência iNFRA, o ministro do Planejamento, Bruno Moretti, foi escalado para negociar com o presidente da Câmara, Hugo Motta, e o líder do PT, Pedro Uczai, pediu a retirada do projeto da pauta.",
+    "explicacao": "O parecer do relator Danilo Forte revoga a regra que obriga os geradores a pagar pela contratação das baterias, amplia a compensação para usinas com a produção cortada por excesso de oferta, o chamado curtailment, e muda regras do Redata, o regime especial para data centers.\n\nSete associações do setor elétrico, entre elas Abradee, Abrace Energia, Abrage, Abiape, Apine, ABIHV e Abrate, reagiram dizendo que o texto transfere riscos empresariais para a conta de luz. Até a última atualização das fontes, o projeto seguia na lista de votações da Câmara antes do recesso.",
+    "destaque": "7",
+    "legenda": "associações do setor elétrico criticaram o parecer",
+    "fontes": [
+      {
+        "nome": "Agência iNFRA",
+        "url": "https://agenciainfra.com/blog/governo-tenta-frear-votacao-do-pl-das-baterias/"
+      },
+      {
+        "nome": "Cenário Energia",
+        "url": "https://cenarioenergia.com.br/2026/12/03/sete-associacoes-setor-eletrico-parecer-danilo-forte-pl-3716-2026/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/1040873/pexels-photo-1040873.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Messala Ciulla / Pexels",
+    "foto_link": "https://www.pexels.com/photo/body-of-water-underneath-golden-hour-1040873/",
+    "slug": "luz-governo-tenta-frear-votacao-do-pl-das-baterias"
+  },
+  {
+    "data": "2026-12-04",
+    "setor": "luz",
+    "titulo": "Rui Costa deve assumir Minas e Energia em 2027",
+    "resumo": "Segundo a Folha de S.Paulo, o presidente Lula escolheu o senador eleito Rui Costa (PT-BA) para comandar o Ministério de Minas e Energia a partir de janeiro de 2027, o que deve levar à saída de Alexandre Silveira, no cargo desde janeiro de 2023. Até quinta-feira (3), a escolha não tinha sido confirmada oficialmente.",
+    "explicacao": "O Ministério de Minas e Energia define a política de petróleo, gás, energia elétrica e mineração e acompanha a Petrobras e as agências reguladoras do setor. Rui Costa foi governador da Bahia por dois mandatos e ministro da Casa Civil, e se elegeu senador pela Bahia neste ano. Em Salvador, ele disse que não comentaria a composição da equipe.\n\nSe assumir o ministério, Rui Costa se licencia do Senado, e a vaga fica com o suplente, Ronaldo Carletto (Avante). O próximo cargo de Silveira ainda não foi definido.",
+    "destaque": "2027",
+    "legenda": "é quando a troca no comando do ministério deve acontecer",
+    "fontes": [
+      {
+        "nome": "CanalEnergia (clipping da Folha de S.Paulo)",
+        "url": "https://www.canalenergia.com.br/clippings/53361925/lula-escolhe-rui-costa-para-chefiar-minas-e-energia"
+      },
+      {
+        "nome": "Hora do Povo",
+        "url": "https://horadopovo.com.br/lula-escolhe-rui-costa-para-o-ministerio-de-minas-e-energia/"
+      },
+      {
+        "nome": "Plox (Folhapress)",
+        "url": "https://plox.com.br/noticia/03/12/2026/lula-escolhe-rui-costa-minas-e-energia-alexandre-silveira-saida"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/34804482/pexels-photo-34804482.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Samuel Stey / Pexels",
+    "foto_link": "https://www.pexels.com/photo/architectural-marvel-in-brasilia-s-ministry-building-34804482/",
+    "slug": "luz-rui-costa-deve-assumir-minas-e-energia-em-2027"
+  },
+  {
+    "data": "2026-12-04",
+    "setor": "petroleo",
+    "titulo": "Petróleo cai com previsão de sobra de oferta em 2027",
+    "resumo": "O Brent, referência internacional do petróleo, caiu 2,51% na quinta-feira (3) e fechou a US$ 92,94 por barril. A queda veio com a expectativa de excesso de oferta e a alta dos estoques de petróleo nos Estados Unidos, onde a produção bateu recorde pela sexta semana seguida.",
+    "explicacao": "Analistas esperam que a oferta volte a superar a demanda em 2027, à medida que o fluxo de petróleo do Oriente Médio se recupera. O WTI, referência dos Estados Unidos, caiu 3,02% e fechou a US$ 84,36.\n\nOs ataques a navios no Estreito de Ormuz continuam e ainda sustentam parte do preço. Para o Brasil, o barril mais barato reduz o custo dos combustíveis importados, mas também a receita das petroleiras e os royalties pagos a estados e municípios.",
+    "destaque": "US$ 92,94",
+    "legenda": "foi o fechamento do Brent na quinta-feira (3)",
+    "fontes": [
+      {
+        "nome": "eixos (Estadão Conteúdo)",
+        "url": "https://eixos.com.br/petroleo-e-gas/petroleo-fecha-em-queda-com-expectativa-de-oferta-maior-com-aumento-do-fluxo-no-oriente-medio/"
+      },
+      {
+        "nome": "Pressnet (Lusa)",
+        "url": "https://pressnet.pt/2026/12/03/brent-cai-251-para-9294-dolares-com-receios-de-excesso-de-oferta/"
+      },
+      {
+        "nome": "Diário Económico (Bloomberg)",
+        "url": "https://www.diarioeconomico.co.mz/2026/12/04/commodities-3/petroleo-em-queda-com-excedente-a-vista-em-2027/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/36563588/pexels-photo-36563588.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Punit Singh / Pexels",
+    "foto_link": "https://www.pexels.com/photo/oil-tanker-at-sea-during-sunset-36563588/",
+    "slug": "petroleo-petroleo-cai-com-previsao-de-sobra-de-oferta-em-2027"
+  },
+  {
+    "data": "2026-12-04",
+    "setor": "hidrogenio",
+    "titulo": "Governo prevê regras do Rehidro até o fim do ano",
+    "resumo": "O Ministério de Minas e Energia prevê publicar ainda em 2026 a portaria com os critérios de habilitação prévia ao Rehidro, regime tributário voltado a viabilizar o investimento dos primeiros projetos comerciais de hidrogênio de baixa emissão de carbono. O prazo foi definido na retomada do Comitê Gestor do Programa Nacional do Hidrogênio.",
+    "explicacao": "O comitê, coordenado pelo ministério, voltou a se reunir em 13 de novembro, depois do Decreto 13.096/2026, que regulamentou o marco legal do hidrogênio. Também está prevista para este ano a abertura de consulta pública sobre o Plano Trienal 2027-2029.\n\nPara 2027, as prioridades são colocar em funcionamento o Sistema Brasileiro de Certificação do Hidrogênio e definir as regras do PHBC, programa que concede créditos fiscais na venda do hidrogênio. A ANP, Agência Nacional do Petróleo, antecipou a regulamentação da certificação, com conclusão prevista para outubro de 2027.",
+    "destaque": "Rehidro",
+    "legenda": "portaria com critérios de habilitação prevista ainda para 2026",
+    "fontes": [
+      {
+        "nome": "Jornal de Brasília",
+        "url": "https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/mme-retoma-comite-do-hidrogenio-e-define-acoes-para-setor"
+      },
+      {
+        "nome": "Cenário Energia",
+        "url": "https://cenarioenergia.com.br/2026/11/16/mme-retoma-comite-do-hidrogenio-e-preve-regras-do-rehidro-ate-dezembro/"
+      },
+      {
+        "nome": "ANP",
+        "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-antecipa-regulamentacao-da-certificacao-de-hidrogenio-de-baixa-emissao-de-carbono"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/39928762/pexels-photo-39928762.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Marie Gaebel / Pexels",
+    "foto_link": "https://www.pexels.com/photo/close-up-macro-of-bubbles-in-blue-liquid-39928762/",
+    "slug": "hidrogenio-governo-preve-regras-do-rehidro-ate-o-fim-do-ano"
+  },
+  {
+    "data": "2026-12-04",
+    "setor": "renovaveis",
+    "titulo": "Neoenergia põe R$ 55 milhões em fundo de startups",
+    "resumo": "A Neoenergia, controlada pela Iberdrola, anunciou na segunda-feira (30) um aporte de R$ 55 milhões no FIP Trends, fundo de venture capital para startups de transição energética gerido pela Valetec Capital. O fundo tem meta de captar R$ 500 milhões e conta com Petrobras, BNDESPar e Finep entre os cotistas.",
+    "explicacao": "O aporte é feito pelo Perseo, programa de startups da Iberdrola que passa a atuar no Brasil, com recursos próprios da companhia. O fundo investe em áreas como descarbonização de operações, armazenamento de energia, mobilidade elétrica, geração renovável e biocombustíveis.\n\nNo mesmo dia, a Neoenergia abriu uma chamada para startups com soluções para a operação da distribuidora, com inscrições até 8 de janeiro de 2027. Participar da chamada não garante investimento do fundo, que é um canal separado.",
+    "destaque": "R$ 55 mi",
+    "legenda": "é o aporte da Neoenergia no fundo de startups",
+    "fontes": [
+      {
+        "nome": "InfoMoney",
+        "url": "https://www.infomoney.com.br/business/startups-neoenergia-aporta-r-55m-em-fundo-de-investimento-em-transicao-energetica/"
+      },
+      {
+        "nome": "Startupi",
+        "url": "https://startupi.com.br/neoenergia-fip-trends-startups-transicao-energetica-perseo/"
+      },
+      {
+        "nome": "eixos (o fundo, jun/2026)",
+        "url": "https://eixos.com.br/transicao-energetica/fundo-para-transicao-energetica-da-petrobras-bndes-e-finep-passa-a-receber-propostas/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/27637329/pexels-photo-27637329.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Lebele / Pexels",
+    "foto_link": "https://www.pexels.com/photo/a-solar-panel-array-with-a-telephone-pole-in-the-background-27637329/",
+    "slug": "renovaveis-neoenergia-poe-r-55-milhoes-em-fundo-de-startups"
+  },
+  {
+    "data": "2026-12-03",
+    "setor": "luz",
+    "titulo": "Primeiro leilão de baterias contrata 2,17 GW",
+    "resumo": "O primeiro leilão de reserva de capacidade para armazenamento de energia, realizado na quarta-feira (2), contratou cerca de 2,17 GW de potência em 69 sistemas, com deságio médio de 53,58% em relação ao preço-teto. O preço médio ficou em R$ 817 mil por MW ao ano, contra teto de R$ 1,76 milhão, e o investimento estimado é de R$ 14,9 bilhões.",
+    "explicacao": "O leilão contrata potência de novos sistemas de armazenamento, como grandes baterias, que ficam à disposição do ONS, o Operador Nacional do Sistema Elétrico, e são remunerados pela disponibilidade. Os contratos são de 15 anos, com início do suprimento em 1º de agosto de 2028. Essa disputa exigia conteúdo nacional nos equipamentos, e a maior parte da potência ficou no Nordeste.\n\nA sessão foi suspensa por quase duas horas por dificuldade de acesso à plataforma de lances e terminou às 19h52. O resultado ainda depende da habilitação dos vencedores pela Aneel. Um segundo leilão, sem exigência de conteúdo nacional e com teto de R$ 1,58 milhão por MW ao ano, estava marcado para sexta-feira (4).",
+    "destaque": "53,58%",
+    "legenda": "foi o deságio médio em relação ao preço-teto do leilão",
+    "fontes": [
+      {
+        "nome": "Terra (Reuters)",
+        "url": "https://www.terra.com.br/economia/leilao-inedito-contrata-217-gw-em-baterias-com-r149-bi-em-investimentos-estimados,6fc5501f3ac58e4125314b10bc0b3f61u7tlz4co.html"
+      },
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/energia-eletrica/leilao-de-baterias-contrata-2-2-gw-com-desagio-medio-de-54/"
+      },
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/infra/primeiro-leilao-de-baterias-contrata-21-gw-e-movimenta-r-149-bilhoes/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1742899273038-67ff67477663?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "Vanya Smythe / Unsplash",
+    "foto_link": "https://unsplash.com/photos/CH7kRmyBQ4I",
+    "slug": "luz-primeiro-leilao-de-baterias-contrata-2-17-gw"
+  },
+  {
+    "data": "2026-12-03",
+    "setor": "luz",
+    "titulo": "Relator do PL das Baterias inclui consumidor no custo",
+    "resumo": "O deputado Danilo Forte apresentou na quarta-feira (2) o parecer ao PL 3.716/2026, o PL das Baterias. O texto tira dos geradores a responsabilidade exclusiva pelo custo dos sistemas de armazenamento e passa a incluir os consumidores, valendo também para leilões já realizados ou com edital publicado.",
+    "explicacao": "Pela lei atual, o custo da contratação das baterias é dividido entre os geradores de energia, regra que a ABEEólica tentou derrubar no STF. O parecer também cria uma compensação para usinas que tiverem a produção cortada por excesso de oferta, o chamado curtailment, com limites, e cabe ao ONS demonstrar quando o corte está ligado a restrições da rede já previstas no acesso da usina.\n\nOutra mudança exige que data centers do regime especial Redata comprem energia de usinas novas, a chamada adicionalidade. O projeto tramita na Câmara em regime de urgência e ainda precisa ser votado.",
+    "destaque": "PL 3.716",
+    "legenda": "é o projeto que muda quem paga pelos sistemas de armazenamento",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/energia-eletrica/relator-amplia-pl-das-baterias-e-reve-pontos-da-reforma-do-setor-eletrico/"
+      },
+      {
+        "nome": "Agência iNFRA",
+        "url": "https://agenciainfra.com/blog/parecer-do-pl-das-baterias-amplia-compensacao-por-curtailment-e-muda-redata/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1509390559807-3144e7d29097?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "American Public Power Association / Unsplash",
+    "foto_link": "https://unsplash.com/photos/znytbxrOv_4",
+    "slug": "luz-relator-do-pl-das-baterias-inclui-consumidor-no-custo"
+  },
+  {
+    "data": "2026-12-03",
+    "setor": "petroleo",
+    "titulo": "Petróleo sobe quase 5% com tensão em Ormuz",
+    "resumo": "O Brent, referência internacional do preço do petróleo, subiu 4,81% na terça-feira (1º) e fechou a US$ 94,79 por barril. A alta veio depois de a Guarda Revolucionária do Irã informar que dois petroleiros pegaram fogo ao atingir minas no Estreito de Ormuz.",
+    "explicacao": "O Estreito de Ormuz liga o Golfo Pérsico ao oceano e é uma das principais rotas de exportação de petróleo do Oriente Médio. Na quarta-feira (2), o Brent seguiu perto dos US$ 95, com novas ameaças do Irã contra a infraestrutura de energia da região, segundo a imprensa iraniana.\n\nPara o Brasil, o preço do barril pesa no custo do diesel e da gasolina importados, na receita das petroleiras e nos royalties pagos a estados e municípios. O WTI, referência dos Estados Unidos, também subiu 4,87% na terça.",
+    "destaque": "+4,81%",
+    "legenda": "foi a alta do Brent na terça-feira (1º)",
+    "fontes": [
+      {
+        "nome": "eixos (Estadão Conteúdo)",
+        "url": "https://eixos.com.br/petroleo-e-gas/petroleo-fecha-em-alta-de-4-com-tensoes-elevadas-no-oriente-medio/"
+      },
+      {
+        "nome": "Yahoo Finance (Reuters)",
+        "url": "https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/19217421/pexels-photo-19217421.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Luis Morales Torres / Pexels",
+    "foto_link": "https://www.pexels.com/photo/oil-tanker-on-sea-19217421/",
+    "slug": "petroleo-petroleo-sobe-quase-5-com-tensao-em-ormuz"
+  },
+  {
+    "data": "2026-12-03",
+    "setor": "petroleo",
+    "titulo": "Governo abre crédito de R$ 11 bi para diesel e etanol",
+    "resumo": "Uma medida provisória publicada em edição extra do Diário Oficial na segunda-feira (30) abriu crédito extraordinário de R$ 11,012 bilhões para o Ministério de Minas e Energia pagar subvenções a combustíveis. São R$ 9,812 bilhões para o diesel rodoviário e R$ 1,2 bilhão para o etanol hidratado.",
+    "explicacao": "A parte do diesel é paga a produtores e importadores e cobre duas medidas provisórias: R$ 7,395 bilhões para a MP 1.391/2026 e R$ 2,417 bilhões para a MP 1.363/2026, que concedeu subvenção de R$ 1,12 por litro e perdeu a validade em setembro. A parte do etanol vai para produtores e cooperativas.\n\nSegundo a Agência Senado, a ANP, Agência Nacional do Petróleo, fica responsável por fiscalizar, calcular e pagar os valores. O crédito extraordinário é um instrumento usado para despesas urgentes e imprevistas fora do orçamento aprovado.",
+    "destaque": "R$ 11 bi",
+    "legenda": "de crédito extraordinário para subvenções ao diesel e ao etanol",
+    "fontes": [
+      {
+        "nome": "Agência Senado",
+        "url": "https://www12.senado.leg.br/noticias/materias/2026/12/01/mp-abre-credito-de-r-11-bilhoes-para-subsidiar-combustiveis"
+      },
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/politica/governo-abre-credito-extraordinario-de-r-11-bilhoes-ao-mme-para-subsidios-a-combustiveis/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/4744710/pexels-photo-4744710.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Ekaterina Belinskaya / Pexels",
+    "foto_link": "https://www.pexels.com/photo/gasoline-pump-in-a-gas-station-4744710/",
+    "slug": "petroleo-governo-abre-credito-de-r-11-bi-para-diesel-e-etanol"
+  },
+  {
+    "data": "2026-12-03",
+    "setor": "petroleo",
+    "titulo": "Petrobras amplia capacidade da Revap em 7,5%",
+    "resumo": "A Petrobras elevou a capacidade da Refinaria Henrique Lage (Revap), em São José dos Campos (SP), de 251 mil para 270 mil barris por dia. A empresa estima cerca de 4,2 mil barris por dia a mais de diesel, o equivalente a uns 20 milhões de litros por mês, e até 2,1 mil barris por dia a mais de querosene de aviação.",
+    "explicacao": "Segundo a Petrobras, o aumento de querosene de aviação pode reduzir em cerca de 20% a importação desse combustível pelo terminal de São Sebastião. O diretor de Processos Industriais e Produtos, William França, ligou a decisão à instabilidade vista desde o início do conflito no Oriente Médio.\n\nProduzir mais diesel no país diminui a necessidade de importar o combustível, cujo preço acompanha o mercado internacional. A empresa não informou quanto investiu na ampliação.",
+    "destaque": "270 mil",
+    "legenda": "barris por dia é a nova capacidade da Revap",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/combustiveis-e-bioenergia/petrobras-eleva-producao-da-revap-em-75-com-foco-no-aumento-de-diesel-e-qav/"
+      },
+      {
+        "nome": "Canal Rural (Estadão Conteúdo)",
+        "url": "https://www.canalrural.com.br/economia/petrobras-amplia-capacidade-da-revap-para-270-mil-barris-por-dia/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/4883682/pexels-photo-4883682.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Ali Mucci / Pexels",
+    "foto_link": "https://www.pexels.com/photo/a-photo-of-an-industrial-business-4883682/",
+    "slug": "petroleo-petrobras-amplia-capacidade-da-revap-em-7-5"
+  },
+  {
+    "data": "2026-12-03",
+    "setor": "petroleo",
+    "titulo": "Petrobras começa a perfurar poço Mãe de Ouro no RN",
+    "resumo": "A Petrobras iniciou nesta semana a perfuração do poço Mãe de Ouro, no bloco POT-M-762, em águas profundas da Bacia Potiguar, no litoral do Rio Grande do Norte. O poço fica numa lâmina d'água de cerca de 2.000 metros e é perfurado pela sonda ODN-II.",
+    "explicacao": "É o segundo poço do bloco. O primeiro, Anhangá, encontrou petróleo em abril de 2024. A Bacia Potiguar faz parte da Margem Equatorial, a faixa do litoral que vai do Rio Grande do Norte ao Amapá, e segundo a Petrobras a área pode vir a ser um importante polo de produção em águas profundas.\n\nLâmina d'água é a distância entre a superfície do mar e o fundo. A perfuração de um poço exploratório serve para confirmar se há petróleo ou gás e em que volume, e não garante produção futura.",
+    "destaque": "2.000 m",
+    "legenda": "é a profundidade aproximada da água no local do poço",
+    "fontes": [
+      {
+        "nome": "Agência iNFRA",
+        "url": "https://agenciainfra.com/blog/petrobras-inicia-perfuracao-do-poco-mae-de-ouro-na-margem-equatorial/"
+      },
+      {
+        "nome": "Petronotícias",
+        "url": "https://petronoticias.com.br/petrobras-iniciou-a-perfuracao-do-poco-mae-de-ouro-na-bacia-potiguar/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/27739200/pexels-photo-27739200.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Yasin Selçuklu / Pexels",
+    "foto_link": "https://www.pexels.com/photo/a-large-oil-rig-in-the-ocean-27739200/",
+    "slug": "petroleo-petrobras-comeca-a-perfurar-poco-mae-de-ouro-no-rn"
+  },
+  {
+    "data": "2026-12-03",
+    "setor": "gas",
+    "titulo": "Indústria pede meta de biometano de 0,5% em 2027",
+    "resumo": "O IBP e outras sete entidades de produtores e grandes consumidores de gás pediram ao CNPE, o Conselho Nacional de Política Energética, que a meta de biometano para 2027 fique em 0,5%. O Ministério de Minas e Energia propõe 1%.",
+    "explicacao": "A meta vem da Lei do Combustível do Futuro (Lei 14.993/2024) e obriga produtores e importadores de gás natural a comprovar uma parcela de biometano, o gás renovável feito a partir de resíduos orgânicos. A comprovação se faz com certificados de origem, os CGOBs.\n\nAs entidades argumentam que nenhum certificado foi emitido até agora porque a plataforma ainda não está funcionando e que as empresas obrigadas não conhecem nem as metas de 2026. A posição foi enviada na consulta pública do ministério, e não há data marcada para a decisão do CNPE.",
+    "destaque": "0,5%",
+    "legenda": "é a meta de biometano pedida pelas entidades para 2027",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/combustiveis-e-bioenergia/biocombustiveis/ibp-e-grandes-consumidores-pedem-ao-cnpe-meta-de-biometano-de-05-em-2027/"
+      },
+      {
+        "nome": "Agência iNFRA",
+        "url": "https://agenciainfra.com/blog/entidades-defendem-manutencao-da-meta-de-biometano-em-05-para-2027/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1673208769691-e74104d853fd?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "Julia Koblitz / Unsplash",
+    "foto_link": "https://unsplash.com/photos/JJkwsqNv4d0",
+    "slug": "gas-industria-pede-meta-de-biometano-de-0-5-em-2027"
+  },
+  {
+    "data": "2026-12-03",
+    "setor": "luz",
+    "titulo": "Concessão da Enel Rio vence dia 9 sem renovação",
+    "resumo": "O ministro de Minas e Energia, Alexandre Silveira, disse que haverá uma reunião na terça-feira (8) para buscar uma solução para a renovação do contrato da Enel Rio. A concessão da distribuidora vence na quarta-feira (9).",
+    "explicacao": "A Aneel, a Agência Nacional de Energia Elétrica, já recomendou a renovação, mas a decisão final cabe ao ministério. Segundo a Reuters, as distribuidoras da Enel foram as únicas do último grupo de renovações que o governo ainda não chamou para assinar.\n\nNo caso da Enel em São Paulo, a renovação está suspensa enquanto a Aneel analisa a caducidade, que é a cassação da concessão.",
+    "destaque": "9/12",
+    "legenda": "é o dia em que vence a concessão da Enel Rio",
+    "fontes": [
+      {
+        "nome": "Terra (Reuters)",
+        "url": "https://www.terra.com.br/economia/governo-tera-reuniao-para-achar-solucao-para-renovacao-da-enel-rio-diz-silveira,7585cf77e1f91533d2ed5a2a87c26541o778ew7o.html"
+      },
+      {
+        "nome": "CanalEnergia",
+        "url": "https://www.canalenergia.com.br/noticias/53361828/reuniao-na-terca-define-destino-da-enel-rio"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/28900569/pexels-photo-28900569.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Paul Bill / Pexels",
+    "foto_link": "https://www.pexels.com/photo/complex-network-of-power-lines-and-transformers-28900569/",
+    "slug": "luz-concessao-da-enel-rio-vence-dia-9-sem-renovacao"
+  },
+  {
+    "data": "2026-12-02",
+    "setor": "petroleo",
+    "titulo": "Produção de petróleo cai 4,7% em outubro",
+    "resumo": "O Brasil produziu 4,488 milhões de barris de petróleo por dia em outubro, queda de 4,7% em relação a setembro, segundo dados da ANP divulgados na terça-feira (1º). Na comparação com outubro de 2025, a produção ainda cresceu 11,4%. O resultado interrompe a sequência de recordes mensais dos meses anteriores.",
+    "explicacao": "A produção de gás natural também recuou no mês, 7,6%, para 207,05 milhões de metros cúbicos por dia. O pré-sal respondeu por 82,1% de tudo o que foi produzido, somando petróleo e gás, e os campos operados pela Petrobras, sozinha ou em consórcio, por 85,62%.\n\nA ANP, Agência Nacional do Petróleo, Gás Natural e Biocombustíveis, não detalhou o motivo da queda de outubro. A agência costuma atribuir as oscilações de um mês para o outro a paradas para manutenção, entrada de novos poços e comissionamento de plataformas, que é a fase de testes antes da operação normal.",
+    "destaque": "4,488 mi",
+    "legenda": "de barris de petróleo por dia em outubro, segundo a ANP",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/petroleo-e-gas/producao-de-petroleo-cai-47-em-outubro-mas-cresce-114-em-um-ano/"
+      },
+      {
+        "nome": "InfoMoney (Reuters)",
+        "url": "https://www.infomoney.com.br/mercados/producao-de-petroleo-do-brasil-interrompe-sequencia-de-recordes-em-outubro-diz-anp/"
+      },
+      {
+        "nome": "The Rio Times",
+        "url": "https://www.riotimesonline.com/petrobras-oil-gas-output-october-anp-2026/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/3207531/pexels-photo-3207531.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Jan-Rune Smenes Reite / Pexels",
+    "foto_link": "https://www.pexels.com/photo/clouds-over-offshore-platform-3207531/",
+    "slug": "petroleo-producao-de-petroleo-cai-4-7-em-outubro"
+  },
+  {
+    "data": "2026-12-02",
+    "setor": "petroleo",
+    "titulo": "Opep+ mantém metas e adia decisão sobre 2027",
+    "resumo": "A Opep+, grupo formado pela Organização dos Países Exportadores de Petróleo e aliados como a Rússia, decidiu no domingo (29) manter as metas de produção atuais no primeiro trimestre de 2027. A definição das metas para o restante do ano ficou para a reunião de junho.",
+    "explicacao": "O grupo pretendia usar a primeira avaliação da capacidade de produção de cada país para fixar as metas de 2027, mas o Iraque e o Cazaquistão contestaram os resultados preliminares. A avaliação estimou a capacidade do Iraque em 4,9 milhões de barris por dia. Novas consultas sobre a capacidade devem seguir até o fim de março.\n\nParticiparam da reunião, por videoconferência, Arábia Saudita, Rússia, Iraque, Kuwait, Cazaquistão, Argélia e Omã. O Brent, referência internacional do preço do petróleo, estava na casa de US$ 95 por barril na virada de novembro para dezembro.",
+    "destaque": "4,9 mi",
+    "legenda": "de barris por dia foi a capacidade estimada para o Iraque, que contestou o número",
+    "fontes": [
+      {
+        "nome": "Investing.com (Reuters)",
+        "url": "https://br.investing.com/news/commodities-news/opep-deve-manter-producao-de-petroleo-inalterada-no-1o-tri-de-2027-2139669"
+      },
+      {
+        "nome": "TV Sim Brasil",
+        "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/11/30/opep-adia-decisao-cotas-petroleo-ate-junho"
+      },
+      {
+        "nome": "Jornal Mercado",
+        "url": "https://mercado.co.ao/opep-congela-producao-no-inicio-de-2027-e-adia-guerra-das-quotas-para-junho/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/16862261/pexels-photo-16862261.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Jan Zakelj / Pexels",
+    "foto_link": "https://www.pexels.com/photo/oil-well-at-sunset-16862261/",
+    "slug": "petroleo-opep-mantem-metas-e-adia-decisao-sobre-2027"
+  },
+  {
+    "data": "2026-12-02",
+    "setor": "gas",
+    "titulo": "Petrobras lança novos contratos de venda de gás",
+    "resumo": "A Petrobras atualizou na terça-feira (1º) sua política de venda de gás natural para os mercados cativo e livre não termelétrico. Os novos produtos têm contratos de até quatro anos, com início do fornecimento em 2027 ou 2028, e o cliente pode escolher indexar o preço ao petróleo Brent ou ao Henry Hub, referência do gás nos Estados Unidos.",
+    "explicacao": "O mercado cativo é o atendido pelas distribuidoras estaduais de gás canalizado, e o livre reúne consumidores que escolhem de quem comprar. Termelétricas ficam de fora desses produtos. A empresa também prorrogou incentivos comerciais de contratos que já estão em vigor e prevê produtos de até 12 anos para demandas novas, como novas fábricas.\n\nSegundo a Petrobras, a mudança se apoia no aumento da oferta nacional de gás esperado com projetos como Raia, no pré-sal da Bacia de Campos, e Sergipe Águas Profundas (SEAP). No plano de negócios 2027 a 2031, a primeira plataforma do SEAP está prevista para 2030.",
+    "destaque": "12 anos",
+    "legenda": "é o prazo máximo dos novos produtos para novas demandas industriais",
+    "fontes": [
+      {
+        "nome": "Agência iNFRA",
+        "url": "https://agenciainfra.com/blog/petrobras-lanca-novos-produtos-para-o-mercado-de-gas-natural/"
+      },
+      {
+        "nome": "Investing.com (Reuters)",
+        "url": "https://br.investing.com/news/commodities-news/petrobras-anuncia-ampliacao-de-opcoes-de-contratos-de-gas-natural-para-clientes-2141659"
+      },
+      {
+        "nome": "eixos (SEAP no plano)",
+        "url": "https://eixos.com.br/gas-natural/mercado-de-gas/petrobras-reafirma-seap-para-2030-e-quer-ser-escolha-no-1-no-mercado-de-gas/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/37589838/pexels-photo-37589838.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Dimas Rachmadan / Pexels",
+    "foto_link": "https://www.pexels.com/photo/industrial-gas-plant-in-lampung-indonesia-37589838/",
+    "slug": "gas-petrobras-lanca-novos-contratos-de-venda-de-gas"
+  },
+  {
+    "data": "2026-12-02",
+    "setor": "luz",
+    "titulo": "Primeiro leilão de baterias acontece nesta quarta",
+    "resumo": "A Aneel realiza nesta quarta-feira (2), às 10h, na sede da CCEE em São Paulo, o primeiro de dois leilões de reserva de capacidade para armazenamento de energia. O certame contrata potência de novos sistemas de armazenamento, com contratos de 15 anos e início do suprimento em 1º de agosto de 2028. O segundo leilão está marcado para sexta-feira (4).",
+    "explicacao": "O leilão desta quarta, com o produto Potência Armazenamento 2028 A, exige conteúdo nacional nos equipamentos, e o de sexta, com o produto B, aceita equipamentos importados. A EPE, Empresa de Pesquisa Energética, cadastrou 6.091 projetos, que somam 296.807 MW, e os preços-teto são de R$ 1,76 milhão por MW ao ano no primeiro leilão e de R$ 1,58 milhão no segundo.\n\nCada projeto precisa ter pelo menos 30 MW e sustentar a potência contratada por 4 horas seguidas, ficando à disposição do ONS, o Operador Nacional do Sistema Elétrico. A ABSAE, associação do setor de armazenamento, estima que os dois leilões contratem entre 2 GW e 5 GW. Em 25 de novembro, a Justiça Federal no Distrito Federal negou o pedido da ABEEólica para suspender as disputas.",
+    "destaque": "6.091",
+    "legenda": "projetos de armazenamento cadastrados para os dois leilões, segundo a EPE",
+    "fontes": [
+      {
+        "nome": "Aneel",
+        "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-realiza-leiloes-de-reserva-de-capacidade-para-armazenamento-de-energia-nos-dias-2-e-4-de-dezembro"
+      },
+      {
+        "nome": "Canal Solar",
+        "url": "https://canalsolar.com.br/leiloes-de-baterias-nesta-semana/"
+      },
+      {
+        "nome": "Engenharia É",
+        "url": "https://engenhariae.com.br/energia/leiloes-de-baterias-brasil-dezembro-2026"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1780445392417-68b9dccc45f2?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "Sergio Martins / Unsplash",
+    "foto_link": "https://unsplash.com/photos/7WzD2mTRWK8",
+    "slug": "luz-primeiro-leilao-de-baterias-acontece-nesta-quarta"
+  },
+  {
+    "data": "2026-12-02",
+    "setor": "luz",
+    "titulo": "Aneel adia decisão sobre a Tarifa Hora Certa",
+    "resumo": "A diretora relatora Ludimila Lima retirou da pauta da Aneel, na terça-feira (1º), o processo da Tarifa Hora Certa, proposta que faz o preço da energia variar conforme o horário para consumidores de baixa tensão. Segundo a Agência iNFRA, ela vai retomar o tema na próxima reunião da diretoria, no dia 8.",
+    "explicacao": "Pela proposta da área técnica da Aneel, a Agência Nacional de Energia Elétrica, consumidores de baixa tensão com consumo médio a partir de 500 kWh por mês passariam automaticamente para a tarifa horária, de forma gradual a partir de 2028 e com possibilidade temporária de saída. Hoje a tarifa por horário existe apenas como opção, a Tarifa Branca.\n\nA retirada veio depois das sustentações orais na reunião. Associações de geração distribuída, como Absolar e RED, pediram que quem gera a própria energia possa ficar fora da obrigatoriedade, e distribuidoras pediram para adiar o início de 2028 para 2029.",
+    "destaque": "500 kWh",
+    "legenda": "por mês é o consumo a partir do qual a mudança seria automática",
+    "fontes": [
+      {
+        "nome": "Agência iNFRA",
+        "url": "https://agenciainfra.com/blog/aneel-diretora-ludimila-retira-de-pauta-processo-sobre-tarifa-horaria"
+      },
+      {
+        "nome": "Canal Solar",
+        "url": "https://canalsolar.com.br/aneel-retira-de-pauta-votacao-tarifa-hora-certa/"
+      },
+      {
+        "nome": "O Povo",
+        "url": "https://www.opovo.com.br/noticias/economia/2026/12/01/tarifa-hora-certa-apos-ressalvas-do-setor-aneel-adia-votacao.html"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1604177420682-0c840feb01de?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "Jon Moore / Unsplash",
+    "foto_link": "https://unsplash.com/photos/0MKzwPmehRE",
+    "slug": "luz-aneel-adia-decisao-sobre-a-tarifa-hora-certa"
+  },
+  {
+    "data": "2026-11-29",
+    "setor": "luz",
+    "titulo": "Plano prevê R$ 127,1 bilhões em linhas de transmissão",
+    "resumo": "O caderno de transmissão do Plano Decenal de Expansão de Energia 2036, divulgado pelo MME e pela EPE na sexta-feira (27), projeta R$ 127,1 bilhões em investimentos entre 2027 e 2036 no cenário de referência. São 31,9 mil km de novas linhas, o que levaria a rede a 230,6 mil km, 16% acima da estimativa para dezembro de 2026.",
+    "explicacao": "O PDE é o plano de longo prazo do Ministério de Minas e Energia (MME) e da Empresa de Pesquisa Energética (EPE), e os valores são projeções. No cenário pessimista, o investimento em transmissão fica em R$ 72,8 bilhões, e no otimista chega a R$ 147,6 bilhões. Para os primeiros cinco anos, de 2027 a 2031, o plano prevê 20,7 mil km de linhas.\n\nEntre as recomendações está o Bipolo Nordeste II, uma linha em corrente contínua de alta tensão com 3 GW de capacidade e cerca de 2.500 km, saindo de Angicos, no Rio Grande do Norte. O documento também propõe uma solução por etapas para atender até 4 GW de carga adicional entre o Pecém (CE) e Parnaíba (PI), condicionada à contratação dessa demanda, e uma bateria de 100 MW e 200 MWh em Cruzeiro do Sul (AC), capaz de atender a demanda local por até duas horas em caso de falha.",
+    "destaque": "R$ 127,1 bi",
+    "legenda": "em transmissão até 2036 no cenário de referência do plano",
+    "fontes": [
+      {
+        "nome": "Ministério de Minas e Energia",
+        "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/pde-projeta-r-127-bilhoes-em-investimentos-na-transmissao-de-energia-e-ampliacao-da-rede-eletrica-ate-2036"
+      },
+      {
+        "nome": "Agência iNFRA",
+        "url": "https://agenciainfra.com/blog/pde-2036-projeta-r-1271-bi-em-investimentos-em-transmissao/"
+      },
+      {
+        "nome": "Cenário Energia",
+        "url": "https://cenarioenergia.com.br/2026/11/27/mme-e-epe-projetam-r-1271-bilhoes-e-319-mil-km-em-novas-linhas-de-transmissao-ate-2036/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/7574218/pexels-photo-7574218.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/power-lines-under-blue-sky-7574218/",
+    "slug": "luz-plano-preve-r-127-1-bilhoes-em-linhas-de-transmissao"
+  },
+  {
+    "data": "2026-11-29",
+    "setor": "luz",
+    "titulo": "Juro do Fundo Clima cai para 3% em baterias nacionais",
+    "resumo": "O Conselho Monetário Nacional (CMN) aprovou na quinta-feira (26) a redução de 6,5% para 3% ao ano da taxa do Fundo Clima para projetos de armazenamento de energia com baterias nacionais. A medida vale para os leilões de reserva de capacidade de dezembro e exige que os conjuntos de baterias sejam produzidos no Brasil, pelos critérios de nacionalização do BNDES.",
+    "explicacao": "O Fundo Nacional sobre Mudança do Clima é administrado pelo Ministério do Meio Ambiente e Mudança do Clima e operado pelo BNDES, e financia projetos de redução de emissões. Segundo a nota do governo, não basta importar as baterias ou apenas instalar o projeto no país. Os equipamentos precisam cumprir as exigências de conteúdo nacional do banco. A resolução vale a partir da publicação.\n\nOs leilões de 2 e 4 de dezembro vão contratar potência de novos sistemas de armazenamento, remunerada pela disponibilidade. Em junho, o BNDES informou que o Fundo Clima tinha R$ 27 bilhões no orçamento de 2026, valor que pode chegar a R$ 34 bilhões com autorização do governo e aprovação do Congresso.",
+    "destaque": "3% ao ano",
+    "legenda": "é a nova taxa do Fundo Clima para baterias produzidas no Brasil",
+    "fontes": [
+      {
+        "nome": "O Povo (Agência Brasil)",
+        "url": "https://www.opovo.com.br/noticias/economia/2026/11/27/cmn-reduz-juros-do-fundo-clima-para-baterias-nacionais.html"
+      },
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/newsletters/dialogos-da-transicao/reta-final-dos-leiloes-de-baterias-fosseis-no-tcu-e-o-primeiro-de-muitos-super-el-ninos"
+      },
+      {
+        "nome": "Cenário Energia (orçamento, junho)",
+        "url": "https://cenarioenergia.com.br/2026/06/16/bndes-garante-fundo-clima-para-financiar-baterias-no-lrcap-2026/"
+      },
+      {
+        "nome": "Canal Solar (orçamento, junho)",
+        "url": "https://canalsolar.com.br/bndes-confirma-apoio-financeiro-projetos-baterias-lrcap/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/36594160/pexels-photo-36594160.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/industrial-worker-inspecting-batteries-in-warehouse-36594160/",
+    "slug": "luz-juro-do-fundo-clima-cai-para-3-em-baterias-nacionais"
+  },
+  {
+    "data": "2026-11-29",
+    "setor": "petroleo",
+    "titulo": "Bloco do pré-sal tem 193 milhões de boe estimados, diz ANP",
+    "resumo": "A diretoria da ANP aprovou na sexta-feira (27) os estudos geológicos e econômicos do bloco Sudeste de Gato do Mato, na Bacia de Santos, dentro do Polígono do Pré-Sal. A área tem cerca de 1.400 km², e o volume médio total não arriscado é estimado em cerca de 193 milhões de barris de óleo equivalente.",
+    "explicacao": "Barril de óleo equivalente (boe) é a unidade que soma petróleo e gás natural numa mesma medida. O volume não arriscado é uma estimativa feita antes de descontar o risco geológico, ou seja, a chance de a perfuração não confirmar o que se espera, e por isso não equivale a reserva.\n\nOs estudos fazem parte do calendário de avaliações geológicas e econômicas de 2026 e 2027 e seguem para o Ministério de Minas e Energia. A área pode ser incluída no futuro na Oferta Permanente de Partilha, depois de proposta do ministério ao CNPE, o Conselho Nacional de Política Energética. Segundo a ANP, a aprovação não garante que toda a área será ofertada.",
+    "destaque": "193 milhões",
+    "legenda": "de barris de óleo equivalente estimados no bloco, segundo a ANP",
+    "fontes": [
+      {
+        "nome": "ANP",
+        "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-aprova-estudos-geologicos-e-economicos-do-bloco-sudeste-de-gato-do-mato"
+      },
+      {
+        "nome": "Cenário Energia",
+        "url": "https://cenarioenergia.com.br/2026/11/27/anp-aprova-estudos-do-bloco-sudeste-de-gato-do-mato-no-pre-sal-da-bacia-de-santos/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/3192669/pexels-photo-3192669.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/oil-platform-3192669/",
+    "slug": "petroleo-bloco-do-pre-sal-tem-193-milhoes-de-boe-estimados-diz-anp"
+  },
+  {
+    "data": "2026-11-29",
+    "setor": "petroleo",
+    "titulo": "ANP propõe ampliar uso de créditos de conteúdo local",
+    "resumo": "A ANP aprovou na sexta-feira (27) uma consulta pública de 15 dias sobre a apuração e a transferência de excedentes de conteúdo local em unidades estacionárias de produção, as plataformas. Pela proposta, os créditos poderão ser usados em outros contratos de exploração e produção que tenham ao menos uma empresa em comum no consórcio, inclusive concessões da Rodada Zero.",
+    "explicacao": "Conteúdo local é o percentual mínimo de bens e serviços nacionais que os contratos de exploração e produção exigem. O excedente aparece quando a empresa contrata no país mais do que o mínimo. Hoje, pela Resolução ANP 726, de 2018, esse saldo só pode ser usado nas fases seguintes do mesmo contrato.\n\nA proposta regulamenta pontos da Lei 15.075, de 2024. Na mesma reunião, a ANP aprovou outra consulta, de 45 dias, que obriga distribuidoras, revendedores, importadores e produtores de combustíveis a autorizar o compartilhamento de notas fiscais eletrônicas com a agência. Os textos completos saem depois da publicação no Diário Oficial da União.",
+    "destaque": "15 dias",
+    "legenda": "de consulta pública sobre os créditos de conteúdo local em plataformas",
+    "fontes": [
+      {
+        "nome": "Cenário Energia",
+        "url": "https://cenarioenergia.com.br/2026/11/27/anp-aprova-consultas-publicas-dados-fiscais-abastecimento-conteudo-local-ueps/"
+      },
+      {
+        "nome": "ANP",
+        "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/conteudo-local-anp-faz-consulta-e-audiencia-publicas-sobre-excedentes-de-conteudo-local"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/5833649/pexels-photo-5833649.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/ships-during-construction-on-shipyard-5833649/",
+    "slug": "petroleo-anp-propoe-ampliar-uso-de-creditos-de-conteudo-local"
+  },
+  {
+    "data": "2026-11-28",
+    "setor": "gas",
+    "titulo": "ANP abre consulta para endurecer regras de queima de gás",
+    "resumo": "A diretoria da ANP aprovou na sexta-feira (27) uma consulta pública de 60 dias, com audiência pública, para revisar a resolução que controla a queima e a perda de petróleo e gás natural na produção. A proposta acaba com a regularização posterior de volumes queimados acima do autorizado e proíbe a liberação intencional de gás na atmosfera, com exceções a definir.",
+    "explicacao": "Junto com o petróleo sai gás natural, e quando esse gás não é aproveitado ele pode ser queimado na tocha da plataforma, o chamado flare. A Resolução ANP 806, de 2020, define quanto pode ser queimado. Pela proposta, quem passar do limite autorizado fica sujeito de imediato às sanções previstas em lei, os pedidos de queima extraordinária ganham critérios mais rígidos e a ventilação intencional, que é soltar o gás direto no ar, passa a ser proibida.\n\nA revisão segue uma resolução do CNPE, o Conselho Nacional de Política Energética, sobre redução de emissões de metano na produção. O prazo de 60 dias começa a contar depois da publicação do aviso no Diário Oficial da União. Pelo cronograma apresentado pela agência em julho, a audiência pública fica para fevereiro e a norma final deve sair até maio de 2027.",
+    "destaque": "60 dias",
+    "legenda": "de consulta pública sobre as novas regras de queima de gás",
+    "fontes": [
+      {
+        "nome": "Cenário Energia",
+        "url": "https://cenarioenergia.com.br/2026/11/27/anp-abre-consulta-publica-para-endurecer-regras-de-queima-e-perda-de-gas-natural-no-ep/"
+      },
+      {
+        "nome": "Agência iNFRA (cronograma, julho)",
+        "url": "https://agenciainfra.com/blog/anp-fara-consulta-publica-sobre-regras-da-queima-de-gas-em-plataformas/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/1716008/pexels-photo-1716008.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/photo-of-oil-rig-platform-1716008/",
+    "slug": "gas-anp-abre-consulta-para-endurecer-regras-de-queima-de-gas"
+  },
+  {
+    "data": "2026-11-28",
+    "setor": "luz",
+    "titulo": "Aneel mantém bandeira verde na conta de luz de dezembro",
+    "resumo": "A Aneel anunciou na sexta-feira (27) que a bandeira tarifária de dezembro será verde, sem cobrança extra na conta de luz. É o terceiro mês seguido sem acréscimo. Segundo a agência, as chuvas recuperaram os reservatórios e reduziram a necessidade de acionar térmicas mais caras.",
+    "explicacao": "As bandeiras tarifárias foram criadas pela Aneel, a Agência Nacional de Energia Elétrica, em 2015. Elas sinalizam o custo de gerar energia no mês: na verde não há acréscimo, e nas outras cores a conta ganha uma cobrança extra para cobrir o uso de usinas mais caras, como as termelétricas.\n\nO efeito já apareceu na inflação. No IPCA-15 de novembro, a prévia da inflação oficial, a energia elétrica residencial caiu 0,85%, segundo o IBGE, com a bandeira verde mantida no mês. A bandeira é definida mês a mês, e a de janeiro ainda será anunciada.",
+    "destaque": "3º mês",
+    "legenda": "seguido sem cobrança extra de bandeira na conta de luz",
+    "fontes": [
+      {
+        "nome": "Agência iNFRA",
+        "url": "https://agenciainfra.com/blog/aneel-mantem-bandeira-tarifaria-verde-em-dezembro/"
+      },
+      {
+        "nome": "Metrópoles",
+        "url": "https://www.metropoles.com/brasil/aneel-mantem-bandeira-verde-na-conta-de-luz-de-dezembro-sem-custo-extra"
+      },
+      {
+        "nome": "CanalEnergia",
+        "url": "https://www.canalenergia.com.br/noticias/53361499/aneel-mantem-bandeira-verde-em-dezembro"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/12274476/pexels-photo-12274476.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/photo-of-a-smart-meters-of-electricity-12274476/",
+    "slug": "luz-aneel-mantem-bandeira-verde-na-conta-de-luz-de-dezembro"
+  },
+  {
+    "data": "2026-11-28",
+    "setor": "petroleo",
+    "titulo": "Petrobras deve ficar com 100% de bloco na Bacia de Campos",
+    "resumo": "Segundo o jornal O Globo, a Petrobras vai incorporar as fatias da ExxonMobil, de 40%, e da QatarEnergy, de 30%, em um bloco exploratório na Bacia de Campos, passando a deter 100% da área. O bloco foi arrematado em 2018 por R$ 2,82 bilhões. As ações da estatal caíram na sexta-feira (27) depois da notícia.",
+    "explicacao": "Bloco exploratório é uma área concedida pela ANP, a Agência Nacional do Petróleo, para que as empresas procurem petróleo e gás. Nesse caso, a área foi arrematada em 2018 por um consórcio em que a ExxonMobil era a maior sócia, e a Petrobras tinha os 30% restantes.\n\nCom a mudança, a estatal passaria a assumir sozinha os investimentos e os riscos da área. A informação foi publicada pelo O Globo e repercutida pelo mercado. O plano de negócios 2027-2031 da Petrobras já prevê aumentar o investimento em exploração de US$ 7,1 bilhões para US$ 10 bilhões.",
+    "destaque": "100%",
+    "legenda": "é a fatia que a Petrobras passaria a ter no bloco, segundo O Globo",
+    "fontes": [
+      {
+        "nome": "InfoMoney",
+        "url": "https://www.infomoney.com.br/mercados/por-que-petrobras-petr4-recua-em-dia-de-euforia-no-ibovespa/"
+      },
+      {
+        "nome": "El Fondo",
+        "url": "https://www.el-fondo.com/en/news/petrobras-to-take-100-of-campos-basin-block-c-m-789"
+      },
+      {
+        "nome": "Agência iNFRA (plano de exploração)",
+        "url": "https://agenciainfra.com/blog/investimento-da-petrobras-em-exploracao-deve-crescer-408-ate-2031/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/3216911/pexels-photo-3216911.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/offshore-drilling-rig-on-body-of-water-3216911/",
+    "slug": "petroleo-petrobras-deve-ficar-com-100-de-bloco-na-bacia-de-campos"
+  },
+  {
+    "data": "2026-11-28",
+    "setor": "petroleo",
+    "titulo": "Opep+ se reúne neste domingo para definir a produção",
+    "resumo": "A Opep+ se reúne neste domingo (29) para discutir os limites de produção depois que os acordos atuais vencerem. Segundo delegados ouvidos por agências internacionais, o grupo avalia manter os níveis atuais. A semana teve ataques a refinarias na Arábia Saudita atribuídos aos houthis.",
+    "explicacao": "A Opep+ reúne os países da Opep e outros produtores, como a Rússia, que combinam quanto cada um pode extrair. Um dos pontos difíceis é a revisão da capacidade de produção de cada membro, que deve servir de base para as cotas futuras. O Iraque contesta a avaliação que recebeu, e o vice-primeiro-ministro russo Alexander Novak disse que o grupo quer concluir essa auditoria até o fim do ano.\n\nNa quarta e na quinta, a Arábia Saudita relatou ataques ligados aos houthis, grupo armado do Iêmen, incluindo um que atingiu a refinaria de Jazan. Para o Brasil, a decisão mexe com o preço do barril, que pesa na receita das petroleiras, nos royalties e no custo dos combustíveis importados.",
+    "destaque": "29/11",
+    "legenda": "é o dia da reunião da Opep+ sobre os limites de produção",
+    "fontes": [
+      {
+        "nome": "IstoÉ Dinheiro (Bloomberg)",
+        "url": "https://istoedinheiro.com.br/opep-cotas-producao-petroleo-janeiro-2027"
+      },
+      {
+        "nome": "Click Petróleo e Gás (Reuters)",
+        "url": "https://clickpetroleoegas.com.br/petroleo-volta-a-subir-apos-ataque-a-refinaria-de-400-mil-barris-por-dia-e-decisao-da-opep-se-aproxima-ctl01/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/10407689/pexels-photo-10407689.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/oil-refinery-at-night-10407689/",
+    "slug": "petroleo-opep-se-reune-neste-domingo-para-definir-a-producao"
+  },
+  {
     "data": "2026-11-27",
     "setor": "luz",
     "titulo": "Linhas desligam e deixam Manaus e Roraima sem luz",
