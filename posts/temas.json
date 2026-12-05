@@ -304,5 +304,51 @@
         "Início do suprimento dos sistemas contratados"
       ]
     ]
+  },
+  {
+    "data": "2026-12-05",
+    "titulo": "As regras do hidrogênio saem do papel",
+    "autor": "Arilson Júnior",
+    "capa_numero": "31/12",
+    "capa_texto": "é o fim da janela do Rehidro para compras com PIS e Cofins suspensos. Na mesma semana, a ANP atualizou o manual de autorizações, e o país segue com só um projeto de indústria limpa com decisão final de investimento em 12 meses.",
+    "noticias": [
+      {
+        "slug": "hidrogenio-plantas-de-hidrogenio-tem-ate-2028-para-pedir-autorizacao",
+        "numero": "Ago/2028",
+        "legenda": "é o prazo para plantas em operação pedirem autorização à ANP",
+        "texto": "Projetos de pesquisa e produção para consumo próprio ficam dispensados e fazem só um registro. Quem entra no Rehidro aplica 1% do investimento em pesquisa e inovação."
+      },
+      {
+        "slug": "hidrogenio-governo-preve-regras-do-rehidro-ate-o-fim-do-ano",
+        "numero": "2026",
+        "legenda": "é o ano previsto para a portaria de habilitação ao Rehidro",
+        "texto": "O Ministério de Minas e Energia definiu o prazo na retomada do comitê do hidrogênio. A certificação da ANP tem conclusão prevista para outubro de 2027."
+      },
+      {
+        "slug": "hidrogenio-33-projetos-de-industria-limpa-so-um-saiu-do-papel",
+        "numero": "1 de 33",
+        "legenda": "projetos de indústria limpa chegou à decisão final de investimento",
+        "texto": "O levantamento da Mission Possible Partnership soma US$ 310 bilhões em potencial. A maioria é de amônia de baixa emissão."
+      }
+    ],
+    "leitura": "As regras do hidrogênio estão ficando mais claras, com decreto, manual da ANP e certificação a caminho. O incentivo tributário do Rehidro, porém, vale para compras feitas até 31 de dezembro de 2026, o que deixa pouco tempo entre a habilitação dos projetos e o fim da janela.",
+    "acompanhar": [
+      [
+        "Até 31/12",
+        "Portaria do MME com critérios de habilitação ao Rehidro"
+      ],
+      [
+        "31/12/2026",
+        "Fim da suspensão de PIS e Cofins nas compras pelo Rehidro"
+      ],
+      [
+        "Outubro de 2027",
+        "Conclusão prevista da regulamentação da certificação pela ANP"
+      ],
+      [
+        "Agosto de 2028",
+        "Prazo para plantas em operação pedirem autorização à ANP"
+      ]
+    ]
   }
 ]

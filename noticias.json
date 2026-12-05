@@ -1,5 +1,92 @@
 [
   {
+    "data": "2026-12-05",
+    "setor": "luz",
+    "titulo": "Segundo leilão de baterias contrata 824 MW",
+    "resumo": "O segundo leilão de reserva de capacidade para armazenamento de energia, realizado na sexta-feira (4), contratou 824,2 MW de potência em 24 sistemas, com investimento estimado de R$ 5,5 bilhões. O preço médio ficou em cerca de R$ 738 mil por MW ao ano, deságio de 53,28% em relação ao teto de R$ 1,58 milhão.",
+    "explicacao": "Diferente da disputa de quarta-feira, este leilão não exigia conteúdo nacional nos equipamentos. Somados, os dois leilões contrataram cerca de 3 GW em 93 projetos, com R$ 20,4 bilhões em investimento declarado. Os contratos são de 15 anos, com início do suprimento em 1º de agosto de 2028, e remuneram a potência que fica à disposição do ONS, o Operador Nacional do Sistema Elétrico.\n\nSegundo a eixos, o Nordeste ficou com 591,3 MW neste segundo leilão, cerca de 72% do total, com projetos em Pernambuco, Paraíba, Ceará e Bahia. Entre os vencedores citados pela Reuters estão EDF, Neoenergia, Alupar e Comerc. A regra sobre quem paga por esses contratos segue em discussão na Câmara, no PL 3.716/2026.",
+    "destaque": "824 MW",
+    "legenda": "de potência contratada no segundo leilão de baterias",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/energia-eletrica/segundo-leilao-de-baterias-contrata-824-mw-e-leva-total-a-3-gw/"
+      },
+      {
+        "nome": "Investing.com (Reuters)",
+        "url": "https://br.investing.com/news/commodities-news/segundo-leilao-de-baterias-contrata-mais-824-mw-e-r55-bi-em-investimentos-2145783"
+      },
+      {
+        "nome": "Canal Solar",
+        "url": "https://canalsolar.com.br/leilao-de-baterias-disponbilidade-potencia/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/33751638/pexels-photo-33751638.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/technician-installing-solar-power-system-in-australia-33751638/",
+    "slug": "luz-segundo-leilao-de-baterias-contrata-824-mw"
+  },
+  {
+    "data": "2026-12-05",
+    "setor": "hidrogenio",
+    "titulo": "Plantas de hidrogênio têm até 2028 para pedir autorização",
+    "resumo": "A ANP publicou na quinta-feira (3) uma nova versão do manual que orienta os pedidos de autorização para produzir hidrogênio de baixa emissão de carbono, segundo o Click Petróleo e Gás. Pelo Decreto 13.096/2026, as instalações que já operavam quando a norma saiu têm dois anos, até agosto de 2028, para pedir a autorização.",
+    "explicacao": "O manual tem caráter orientador e não cria regra nova. O decreto dispensa de autorização os projetos de pesquisa e a produção para consumo próprio ou para uso como insumo industrial, que precisam apenas de registro. No Rehidro, regime que suspende PIS/Pasep e Cofins, o benefício vale para compras feitas entre a habilitação do projeto e 31 de dezembro de 2026.\n\nOs projetos habilitados assumem contrapartidas: aplicar 1% do investimento em projetos de transição energética e 1% em pesquisa, desenvolvimento e inovação, em até cinco anos, e cumprir conteúdo nacional mínimo, que é de 15% nos sistemas de eletrólise e de 40% nas outras rotas de produção.",
+    "destaque": "Ago/2028",
+    "legenda": "é o prazo para plantas em operação pedirem autorização à ANP",
+    "fontes": [
+      {
+        "nome": "Click Petróleo e Gás",
+        "url": "https://clickpetroleoegas.com.br/hidrogenio-baixa-emissao-autorizacao-anp-prazo-2028-ctl01"
+      },
+      {
+        "nome": "Decreto 13.096/2026 (Câmara dos Deputados)",
+        "url": "https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13096-12-agosto-2026-799772-publicacaooriginal-180833-pe.html"
+      },
+      {
+        "nome": "Ministério da Fazenda",
+        "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/decreto-do-hidrogenio-e-publicado-e-marca-nova-etapa-em-regulamentacao"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/38305355/pexels-photo-38305355.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/industrial-gas-facility-in-rotterdam-at-dusk-38305355/",
+    "slug": "hidrogenio-plantas-de-hidrogenio-tem-ate-2028-para-pedir-autorizacao"
+  },
+  {
+    "data": "2026-12-05",
+    "setor": "petroleo",
+    "titulo": "Brent cai 1,41% e fecha a semana a US$ 91,63",
+    "resumo": "O Brent, referência internacional do petróleo, caiu 1,41% na sexta-feira (4) e fechou a US$ 91,63 por barril. O WTI, referência dos Estados Unidos, recuou 1,43%, a US$ 83,15. Pesaram a expectativa de oferta maior e a alta dos estoques nos Estados Unidos.",
+    "explicacao": "Segundo a Reuters, os Estados Unidos perderam 6 mil empregos em novembro, quando analistas esperavam alta de 90 mil, o que reforçou a leitura de economia mais fraca. A EIA, agência de informação de energia do governo americano, já tinha mostrado aumento dos estoques de petróleo e refinarias operando com mais intensidade.\n\nOs ataques a navios no Estreito de Ormuz continuaram, mas analistas ouvidos pela Agência Estado avaliam que os preços estão menos sensíveis a esses episódios. Para o Brasil, o barril mais barato reduz o custo dos combustíveis importados e também a receita das petroleiras e os royalties pagos a estados e municípios.",
+    "destaque": "US$ 91,63",
+    "legenda": "foi o fechamento do Brent na sexta-feira (4)",
+    "fontes": [
+      {
+        "nome": "O Povo (Agência Estado)",
+        "url": "https://www.opovo.com.br/noticias/economia/2026/12/04/petroleo-fecha-em-queda-com-alivio-nas-preocupacoes-com-a-oferta-e-oriente-medio-no-radar.html"
+      },
+      {
+        "nome": "Terra (Reuters)",
+        "url": "https://www.terra.com.br/economia/petroleo-cai-apos-queda-no-numero-de-empregos-e-aumento-nos-estoques-nos-eua,3570f39dc94aa5b59bd70e227589442ewc4hgltw.html"
+      },
+      {
+        "nome": "Jornal Económico (Lusa)",
+        "url": "https://jornaleconomico.sapo.pt/noticias/cotacao-do-brent-para-entrega-em-fevereiro-baixa-141-para-9163-dolares/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/32357268/pexels-photo-32357268.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Miron Gindin / Pexels",
+    "foto_link": "https://www.pexels.com/photo/aerial-view-of-industrial-oil-tanks-in-desert-landscape-32357268/",
+    "slug": "petroleo-brent-cai-1-41-e-fecha-a-semana-a-us-91-63"
+  },
+  {
     "data": "2026-12-04",
     "setor": "luz",
     "titulo": "Segundo leilão de baterias aceita equipamento importado",
