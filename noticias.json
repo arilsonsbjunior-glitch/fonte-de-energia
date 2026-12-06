@@ -1,5 +1,92 @@
 [
   {
+    "data": "2026-12-06",
+    "setor": "petroleo",
+    "titulo": "Subsídios aos combustíveis passam de R$ 20 bilhões",
+    "resumo": "A ANP liberou R$ 20,8 bilhões em subvenções a produtores e importadores de diesel, gasolina e gás de cozinha até 30 de novembro, segundo levantamento da eixos. A Petrobras recebeu R$ 18 bilhões, o equivalente a 87% do total.",
+    "explicacao": "O valor soma os pagamentos feitos desde junho com dinheiro da União, por quatro medidas provisórias de 2026, e 19 empresas de 16 grupos receberam alguma parte. Depois da Petrobras aparecem a Ream, a Royal FIC e a Oil Trading, do grupo Ultra. A própria Petrobras já havia informado em novembro que os pagamentos acumulados nos programas de diesel, gasolina e GLP chegavam a cerca de R$ 18 bilhões.\n\nA conta ainda deve crescer. O subsídio de R$ 2,12 por litro de diesel, previsto na MP 1.391/2026 e em vigor desde 27 de setembro, não tinha nenhum pagamento registrado até 30 de novembro. Para cobrir essa despesa, o governo abriu no fim de novembro um crédito extraordinário de R$ 11 bilhões, com R$ 9,8 bilhões para o diesel.",
+    "destaque": "87%",
+    "legenda": "dos subsídios pagos aos combustíveis foram para a Petrobras",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/combustiveis-e-bioenergia/subsidio-pago-aos-combustiveis-ultrapassa-r-20-bilhoes-ate-novembro/"
+      },
+      {
+        "nome": "Agência Petrobras",
+        "url": "https://agencia.petrobras.com.br/w/institucional/petrobras-recebe-pagamento-de-novas-parcelas-do-programa-de-subven%C3%A7%C3%A3o-econ%C3%B4mica-do-diesel"
+      },
+      {
+        "nome": "InfoMoney",
+        "url": "https://www.infomoney.com.br/mercados/petrobras-petr4-recebe-novas-parcelas-do-programa-de-subvencao-do-diesel/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/12377480/pexels-photo-12377480.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/gasoline-pumps-in-close-up-photography-12377480/",
+    "slug": "petroleo-subsidios-aos-combustiveis-passam-de-r-20-bilhoes"
+  },
+  {
+    "data": "2026-12-06",
+    "setor": "luz",
+    "titulo": "ONS reduz para 6,3% a alta prevista da carga em dezembro",
+    "resumo": "O ONS, Operador Nacional do Sistema Elétrico, passou a prever que a carga de energia de dezembro fique 6,3% acima da de dezembro de 2025, chegando a 89.616 MW médios. Na semana anterior, a previsão era de alta de 6,7%.",
+    "explicacao": "O Nordeste lidera o crescimento esperado, com alta de 14%, seguido pelo Norte, com 8,9%. O Sudeste e Centro-Oeste devem crescer 5,3%, e o Sul, 0,8%. Os números saíram na revisão semanal do Programa Mensal de Operação, o planejamento que o ONS refaz toda semana.\n\nAs chuvas seguem desiguais entre as regiões. A água que chega às hidrelétricas do Sudeste e Centro-Oeste foi revista para 132% da média histórica, e no Sul para 240%. No Nordeste a previsão caiu para 47% da média e no Norte para 44%, justamente nas regiões em que a carga mais cresce.",
+    "destaque": "+14%",
+    "legenda": "é a alta prevista da carga no Nordeste em dezembro",
+    "fontes": [
+      {
+        "nome": "Investing.com (Reuters)",
+        "url": "https://br.investing.com/news/commodities-news/ons-reduz-previsao-para-crescimento-da-carga-de-energia-eletrica-em-dezembro-2145737"
+      },
+      {
+        "nome": "Cenário Energia",
+        "url": "https://cenarioenergia.com.br/2026/12/04/ons-reduz-projecao-de-carga-em-dezembro-para-63-mas-preve-alta-de-14-no-nordeste/"
+      },
+      {
+        "nome": "CanalEnergia",
+        "url": "https://www.canalenergia.com.br/noticias/53362156/ons-ve-desaceleracao-no-ritmo-de-crescimento-da-carga-para-63"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/25469929/pexels-photo-25469929.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/transmission-towers-at-night-25469929/",
+    "slug": "luz-ons-reduz-para-6-3-a-alta-prevista-da-carga-em-dezembro"
+  },
+  {
+    "data": "2026-12-06",
+    "setor": "luz",
+    "titulo": "Plano prevê 370 GW de capacidade elétrica em 2036",
+    "resumo": "O Plano Decenal de Expansão de Energia 2036 (PDE 2036), do Ministério de Minas e Energia e da EPE, a Empresa de Pesquisa Energética, projeta que a capacidade instalada do sistema elétrico passe de 268 GW em 2026 para 370 GW em 2036. As fontes renováveis devem adicionar cerca de 76 GW no período.",
+    "explicacao": "Boa parte do acréscimo renovável vem da geração distribuída, os sistemas instalados perto de quem consome, principalmente solares. As hidrelétricas devem chegar a 114 GW de capacidade em 2036 e seguem como a principal base do sistema.\n\nCom mais sol e vento na rede, o plano dá peso à flexibilidade, isto é, a recursos que ajudam a ajustar a oferta ao horário do consumo. Estão previstos 7,2 GW em baterias, além de usinas hidrelétricas reversíveis e resposta da demanda. Os dois leilões de armazenamento desta semana contrataram cerca de 3 GW de potência, com entrega a partir de agosto de 2028.",
+    "destaque": "370 GW",
+    "legenda": "de capacidade instalada previstos para 2036",
+    "fontes": [
+      {
+        "nome": "CanalEnergia",
+        "url": "https://www.canalenergia.com.br/noticias/53362149/pde-2036-projeta-expansao-da-geracao-superior-a-100-gw"
+      },
+      {
+        "nome": "Cenário Energia",
+        "url": "https://cenarioenergia.com.br/2026/12/04/pde-2036-preve-expansao-de-102-gw-na-matriz-eletrica-e-72-gw-em-baterias/"
+      },
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/energia-eletrica/capacidade-instalada-do-sin-deve-chegar-a-370-gw-em-2036-e-demandara-flexibilidade-diz-pde/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/13598638/pexels-photo-13598638.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/large-hydroelectric-power-plant-13598638/",
+    "slug": "luz-plano-preve-370-gw-de-capacidade-eletrica-em-2036"
+  },
+  {
     "data": "2026-12-05",
     "setor": "luz",
     "titulo": "Segundo leilão de baterias contrata 824 MW",

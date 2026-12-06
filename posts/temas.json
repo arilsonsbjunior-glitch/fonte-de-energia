@@ -350,5 +350,47 @@
         "Prazo para plantas em operação pedirem autorização à ANP"
       ]
     ]
+  },
+  {
+    "data": "2026-12-06",
+    "titulo": "A Petrobras no diesel e no gás",
+    "autor": "Arilson Júnior",
+    "capa_numero": "87%",
+    "capa_texto": "dos R$ 20,8 bilhões em subsídios aos combustíveis pagos até novembro ficaram com a Petrobras. Na mesma semana, a empresa mudou os contratos de venda de gás para disputar clientes num mercado em abertura.",
+    "noticias": [
+      {
+        "slug": "petroleo-subsidios-aos-combustiveis-passam-de-r-20-bilhoes",
+        "numero": "R$ 20,8 bi",
+        "legenda": "em subvenções liberadas pela ANP até 30 de novembro",
+        "texto": "A Petrobras recebeu R$ 18 bilhões. O subsídio de R$ 2,12 por litro de diesel, em vigor desde 27 de setembro, ainda não tinha pagamento até o fim de novembro."
+      },
+      {
+        "slug": "petroleo-governo-abre-credito-de-r-11-bi-para-diesel-e-etanol",
+        "numero": "R$ 11 bi",
+        "legenda": "em crédito extraordinário para subsidiar diesel e etanol",
+        "texto": "São R$ 9,8 bilhões para o diesel rodoviário e R$ 1,2 bilhão para o etanol hidratado, com dinheiro do Orçamento."
+      },
+      {
+        "slug": "gas-petrobras-lanca-novos-contratos-de-venda-de-gas",
+        "numero": "12 anos",
+        "legenda": "é o prazo máximo dos novos contratos de gás para fábricas novas",
+        "texto": "Nos contratos de até quatro anos, o cliente escolhe indexar o preço ao Brent ou ao Henry Hub, e o take or pay fica em geral entre 70% e 90% ao mês."
+      }
+    ],
+    "leitura": "No diesel, a Petrobras concentra quase todo o dinheiro dos subsídios porque é a maior fornecedora do país. No gás, a empresa já divide o mercado com outros vendedores e passou a oferecer contratos mais flexíveis, enquanto a ANP discute regras para reduzir a concentração nesse setor.",
+    "acompanhar": [
+      [
+        "2027 ou 2028",
+        "Início do fornecimento nos novos contratos de gás da Petrobras"
+      ],
+      [
+        "Julho de 2027",
+        "Fim da extensão do piso e teto do Brent nos contratos de gás atuais"
+      ],
+      [
+        "Dezembro de 2027",
+        "Fim dos prêmios de desempenho e de incentivo à demanda"
+      ]
+    ]
   }
 ]
