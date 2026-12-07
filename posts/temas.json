@@ -392,5 +392,47 @@
         "Fim dos prêmios de desempenho e de incentivo à demanda"
       ]
     ]
+  },
+  {
+    "data": "2026-12-07",
+    "titulo": "Gás recorde que não chega à indústria",
+    "autor": "Arilson Júnior",
+    "capa_numero": "3%",
+    "capa_texto": "do aumento da produção de gás em um ano chegou ao mercado. O resto foi quase todo reinjetado nos reservatórios, enquanto a tarifa da indústria subiu e o Brent voltou a oscilar com a guerra.",
+    "noticias": [
+      {
+        "slug": "gas-gas-bate-recorde-mas-58-volta-para-os-reservatorios",
+        "numero": "58,2%",
+        "legenda": "do gás produzido no terceiro trimestre voltou para os reservatórios",
+        "texto": "A produção chegou ao recorde de 219,8 milhões de metros cúbicos por dia. A tarifa industrial média de 18 distribuidoras subiu para R$ 3,81 por metro cúbico, alta de 6,2% em um ano."
+      },
+      {
+        "slug": "petroleo-ataques-a-navios-tanque-fazem-o-petroleo-voltar-a-subir",
+        "numero": "US$ 92",
+        "legenda": "o Brent voltou a passar desse valor nesta segunda-feira",
+        "texto": "A alta veio com relatos de até seis possíveis ataques a navios-tanque na costa leste dos Emirados Árabes Unidos em cerca de 48 horas."
+      },
+      {
+        "slug": "gas-petrobras-lanca-novos-contratos-de-venda-de-gas",
+        "numero": "2 índices",
+        "legenda": "Brent ou Henry Hub, à escolha do cliente nos novos contratos",
+        "texto": "A Petrobras, que entrega cerca de 65% do gás das distribuidoras, lançou contratos de até quatro anos com fornecimento a partir de 2027 ou 2028."
+      }
+    ],
+    "leitura": "O Brasil nunca produziu tanto gás, mas quase todo o aumento voltou para os reservatórios. Como boa parte dos contratos segue o Brent, a tarifa da indústria acompanhou a alta do petróleo. A possibilidade de indexar o preço ao Henry Hub nos novos contratos da Petrobras é uma das mudanças a acompanhar.",
+    "acompanhar": [
+      [
+        "2027 ou 2028",
+        "Início do fornecimento nos novos contratos de gás da Petrobras"
+      ],
+      [
+        "Julho de 2027",
+        "Fim da extensão do piso e teto do Brent nos contratos de gás atuais"
+      ],
+      [
+        "Sem data",
+        "Versão final das regras do Gas Release na ANP"
+      ]
+    ]
   }
 ]

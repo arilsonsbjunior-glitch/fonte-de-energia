@@ -1,5 +1,121 @@
 [
   {
+    "data": "2026-12-07",
+    "setor": "gas",
+    "titulo": "Gás bate recorde, mas 58% volta para os reservatórios",
+    "resumo": "A produção de gás natural no Brasil chegou à média recorde de 219,8 milhões de metros cúbicos por dia no terceiro trimestre de 2026, segundo boletim do Ineep, instituto de pesquisa do setor. Mas 58,2% desse gás foi reinjetado nos reservatórios, a maior proporção da série iniciada em 2000.",
+    "explicacao": "Reinjetar é devolver o gás aos reservatórios de onde ele saiu, em vez de levá-lo até a costa para vender. Segundo o Ineep, a produção cresceu 29,67 milhões de metros cúbicos por dia em relação ao mesmo trimestre de 2025, e 92% desse aumento foi reinjetado. Só 3% chegou ao mercado.\n\nPara a indústria, o resultado foi gás mais caro. A tarifa industrial média de 18 distribuidoras subiu para R$ 3,81 por metro cúbico, alta de 6,2% em um ano e de 7,9% sobre o trimestre anterior. O boletim atribui a alta principalmente aos contratos com preço atrelado ao petróleo Brent, que subiu com a guerra no Oriente Médio.",
+    "destaque": "58,2%",
+    "legenda": "do gás produzido no 3º trimestre voltou para os reservatórios",
+    "fontes": [
+      {
+        "nome": "Ineep (Boletim do Gás Natural nº 7)",
+        "url": "https://ineep.org.br/wp-content/uploads/2026/11/Boletim-do-Gas-Natural-no-7.pdf"
+      },
+      {
+        "nome": "Abegás (PetróleoHoje)",
+        "url": "https://www.abegas.org.br/arquivos/103165"
+      },
+      {
+        "nome": "Brasil 247",
+        "url": "https://www.brasil247.com/economia/recorde-de-gas-natural-nao-amplia-oferta-e-tarifa-industrial-sobe-diz-ineep/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/9336586/pexels-photo-9336586.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/aerial-view-of-oil-rig-out-at-sea-9336586/",
+    "slug": "gas-gas-bate-recorde-mas-58-volta-para-os-reservatorios"
+  },
+  {
+    "data": "2026-12-07",
+    "setor": "petroleo",
+    "titulo": "Ataques a navios-tanque fazem o petróleo voltar a subir",
+    "resumo": "O Brent, referência internacional do petróleo, subia mais de 1% na manhã desta segunda-feira (7) e voltava a passar de US$ 92 o barril, depois de cair 1,4% na sexta. A alta veio com novos relatos de navios-tanque atingidos perto do porto de Fujairah, nos Emirados Árabes Unidos.",
+    "explicacao": "Segundo a Reuters, o serviço de inteligência marítima Marisks contou até seis possíveis ataques a navios-tanque na costa leste dos Emirados em cerca de 48 horas. Um deles foi o petroleiro indiano Desh Viraat, atingido no sábado (5) por um projétil não identificado no ancoradouro de Fujairah, segundo o ministro de navegação da Índia. No mesmo dia, a Saudi Aramco reduziu os preços de janeiro do seu petróleo para clientes da Ásia aos menores níveis em décadas.\n\nPara o Brasil, o Brent é a referência de preço do petróleo exportado e de parte dos contratos de gás natural vendidos à indústria. Por isso, as oscilações provocadas pela guerra chegam também ao custo da energia aqui dentro.",
+    "destaque": "US$ 92",
+    "legenda": "o barril de Brent voltou a passar desse valor na segunda-feira",
+    "fontes": [
+      {
+        "nome": "Arab News (Reuters)",
+        "url": "https://www.arabnews.com/energy/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks-3015509"
+      },
+      {
+        "nome": "Business Recorder (Reuters)",
+        "url": "https://www.brecorder.com/news/40452406/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks"
+      },
+      {
+        "nome": "Diário Económico (Bloomberg)",
+        "url": "https://www.diarioeconomico.co.mz/2026/12/07/commodities-3/petroleo-sobe-com-hostilidades-no-medio-oriente-a-pressionar-o-fornecimento/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/27275198/pexels-photo-27275198.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/default-27275198/",
+    "slug": "petroleo-ataques-a-navios-tanque-fazem-o-petroleo-voltar-a-subir"
+  },
+  {
+    "data": "2026-12-07",
+    "setor": "renovaveis",
+    "titulo": "Câmara estende juro menor do BNDES para inovação até 2030",
+    "resumo": "A Câmara dos Deputados aprovou o PL 3402/2026, que prorroga até 2030 a remuneração pela Taxa Referencial (TR) dos recursos do FAT repassados ao BNDES para linhas de inovação e digitalização. O texto segue para o Senado.",
+    "explicacao": "O FAT, Fundo de Amparo ao Trabalhador, repassa parte dos seus recursos ao BNDES, o Banco Nacional de Desenvolvimento Econômico e Social. Nas linhas de inovação, esse dinheiro é remunerado pela TR, hoje em 1,6% ao ano, em vez da TLP, a taxa de longo prazo, que equivale atualmente ao IPCA mais cerca de 7% ao ano. O relator, deputado André Figueiredo (PDT-CE), também elevou de 1,5% para 2,5% o limite do saldo do FAT que pode ir para essas linhas.\n\nSegundo a Agência Câmara, o programa BNDES Mais Inovação já aprovou R$ 30,93 bilhões em financiamentos, em 6.853 operações. No setor de energia, um dos projetos apoiados é a fábrica de sistemas de armazenamento em baterias da WEG em Itajaí (SC), que recebeu R$ 280 milhões do programa em fevereiro.",
+    "destaque": "R$ 30,93 bi",
+    "legenda": "em financiamentos aprovados pelo BNDES Mais Inovação",
+    "fontes": [
+      {
+        "nome": "Agência Câmara",
+        "url": "https://www.camara.leg.br/noticias/1325194-camara-aprova-prorrogacao-de-regra-que-facilita-financiamentos-a-inovacao-pelo-bndes"
+      },
+      {
+        "nome": "TeleSíntese",
+        "url": "https://telesintese.com.br/financiamento-a-inovacao-e-digitalizacao-com-tr-ate-2030-e-aprovado-pela-camara/"
+      },
+      {
+        "nome": "Agência Gov (WEG)",
+        "url": "https://agenciagov.ebc.com.br/noticias/202602/maior-fabrica-de-sistemas-de-armazenamento-de-energia-eletrica-do-brasil-recebe-investimento-de-r-280-milhoes-do-bndes"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/3862638/pexels-photo-3862638.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/photo-of-female-engineer-working-on-an-equipment-3862638/",
+    "slug": "renovaveis-camara-estende-juro-menor-do-bndes-para-inovacao-ate-2030"
+  },
+  {
+    "data": "2026-12-07",
+    "setor": "luz",
+    "titulo": "Subsídios a pequenas hidrelétricas somam R$ 2,37 bilhões",
+    "resumo": "Os subsídios e incentivos às pequenas centrais hidrelétricas, as PCHs, somaram R$ 2,37 bilhões em 2025, segundo estudo do WWF-Brasil. Desse total, 89,51% foram pagos pelos consumidores na conta de luz.",
+    "explicacao": "As PCHs são usinas hidrelétricas de pequeno porte. Em 2025, as 433 em operação tinham 6,07 gigawatts de potência outorgada. Os incentivos citados no estudo incluem financiamento do BNDES com juros menores, descontos tarifários, isenções fiscais e preços garantidos pelo Proinfa, o programa federal de incentivo às fontes alternativas.\n\nO WWF-Brasil também analisou 59 projetos previstos para a Bacia do Alto Paraguai e calculou uma perda líquida de R$ 2,2 bilhões para a sociedade, considerando efeitos sobre pesca, turismo e comunidades tradicionais. O estudo propõe critérios para novos projetos, entre eles transparência sobre subsídios e financiamentos.",
+    "destaque": "R$ 2,37 bi",
+    "legenda": "em subsídios às pequenas hidrelétricas em 2025",
+    "fontes": [
+      {
+        "nome": "Times Brasil (com Agência Brasil)",
+        "url": "https://timesbrasil.com.br/brasil/subsidios-a-pequenas-hidreletricas-somam-r-237-bilhoes/"
+      },
+      {
+        "nome": "((o))eco",
+        "url": "https://oeco.org.br/salada-verde/subsidios-as-pequenas-hidreletricas-custam-r-237-bilhoes-por-ano-a-sociedade/"
+      },
+      {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pequenas-centrais-hidreletricas-custam-r-237-bilhoes-em-subsidios"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/4500695/pexels-photo-4500695.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/hydroelectric-power-plant-in-forest-4500695/",
+    "slug": "luz-subsidios-a-pequenas-hidreletricas-somam-r-2-37-bilhoes"
+  },
+  {
     "data": "2026-12-06",
     "setor": "petroleo",
     "titulo": "Subsídios aos combustíveis passam de R$ 20 bilhões",
