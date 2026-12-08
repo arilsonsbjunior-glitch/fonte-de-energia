@@ -1,5 +1,92 @@
 [
   {
+    "data": "2026-12-08",
+    "setor": "petroleo",
+    "titulo": "Imposto zero na gasolina e no etanol vence nesta quarta",
+    "resumo": "O decreto que zera tributos federais sobre a gasolina e o etanol hidratado vale até esta quarta-feira (9). Na gasolina, a desoneração equivale a R$ 0,89 por litro de gasolina A, que é a gasolina antes da mistura com o etanol. Até esta segunda-feira (7), o governo não tinha anunciado se vai renovar a medida.",
+    "explicacao": "Pelo Decreto nº 13.159, de 9 de novembro, a gasolina está com PIS/Pasep e Cofins zerados, o que representa R$ 0,79 por litro, e com a Cide zerada, mais R$ 0,10 por litro. No etanol hidratado, o PIS/Pasep e a Cofins zerados equivalem a R$ 0,19 por litro, e os produtores recebem ainda uma subvenção de R$ 0,428 por litro. O Ministério da Fazenda estimou o custo dos 30 dias de prorrogação em R$ 2,76 bilhões, mais R$ 813,41 milhões da subvenção ao etanol, valores compensados pela arrecadação extraordinária do setor de petróleo.\n\nAs medidas são temporárias e foram adotadas para amortecer o efeito da alta do petróleo no mercado internacional sobre os combustíveis no Brasil. Sem uma nova prorrogação, os tributos federais voltam a ser cobrados.",
+    "destaque": "R$ 0,89",
+    "legenda": "por litro de gasolina A em tributos federais zerados até quarta",
+    "fontes": [
+      {
+        "nome": "Ministério da Fazenda",
+        "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/governo-federal-prorroga-ate-9-de-dezembro-a-desoneracao-da-gasolina-e-do-etanol"
+      },
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/newsletters/comece-seu-dia/subsidios-aos-combustiveis-chegam-a-2027-com-pagamentos-pendentes-e-sem-calendario-de-retirada"
+      },
+      {
+        "nome": "TV Sim Brasil (Agência Brasil)",
+        "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/07/desoneracao-gasolina-vale-ate-quarta-pode-nao-ser-renovada"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/20500733/pexels-photo-20500733.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/close-up-of-a-person-refueling-the-car-at-a-gas-station-20500733/",
+    "slug": "petroleo-imposto-zero-na-gasolina-e-no-etanol-vence-nesta-quarta"
+  },
+  {
+    "data": "2026-12-08",
+    "setor": "petroleo",
+    "titulo": "Plataforma P-80 chega ao campo de Búzios, no pré-sal",
+    "resumo": "A plataforma P-80, da Petrobras, chegou no sábado (5) ao campo de Búzios, no pré-sal da Bacia de Santos, a cerca de 180 quilômetros do litoral do Rio de Janeiro. Ela tem capacidade nominal para produzir 225 mil barris de petróleo e comprimir 12 milhões de metros cúbicos de gás por dia. A produção está prevista para começar em 2027.",
+    "explicacao": "A P-80 é um FPSO, sigla em inglês para unidade flutuante que produz, armazena e transfere petróleo. Ela será ligada a 14 poços, sete produtores e sete injetores, e saiu de Cingapura em 30 de setembro, depois de ter partes construídas em Angra dos Reis (RJ), na China e na Indonésia. Segundo a diretora de Engenharia, Tecnologia e Inovação da Petrobras, Renata Baruzzi, a empresa avalia um aumento temporário da capacidade nominal da unidade, como já fez em outras plataformas.\n\nBúzios é o maior campo produtor do país, de onde saem cerca de 25 de cada 100 barris produzidos no Brasil. O campo já tem oito plataformas em operação, e o projeto prevê 12 no total. A P-80 faz parte de uma série de unidades com o mesmo projeto, modelo que, segundo a Petrobras, reduz custos e acelera o desenvolvimento do campo.",
+    "destaque": "225 mil",
+    "legenda": "barris por dia de capacidade nominal de produção",
+    "fontes": [
+      {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-gigante-chega-ao-pre-sal-e-petrobras-quer-ampliar-producao"
+      },
+      {
+        "nome": "IstoÉ",
+        "url": "https://istoe.com.br/petrobras-plataforma-p80-buzios-pre-sal-producao-2027"
+      },
+      {
+        "nome": "Cenário Energia",
+        "url": "https://cenarioenergia.com.br/2026/12/07/plataforma-p-80-chega-ao-campo-de-buzios-e-abre-serie-de-unidades-gigantes-da-petrobras/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/16169309/pexels-photo-16169309.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/offshore-platform-on-the-sea-16169309/",
+    "slug": "petroleo-plataforma-p-80-chega-ao-campo-de-buzios-no-pre-sal"
+  },
+  {
+    "data": "2026-12-08",
+    "setor": "petroleo",
+    "titulo": "Brent fecha abaixo de US$ 90 com previsão de sobra de oferta",
+    "resumo": "O Brent, referência internacional do petróleo, caiu 1,9% nesta segunda-feira (7) e fechou a US$ 89,89 o barril, na terceira queda seguida. Segundo a Reuters, pesou a expectativa de oferta maior que a demanda, mesmo com novos ataques a navios-tanque na região do Golfo.",
+    "explicacao": "A Agência Internacional de Energia (IEA, na sigla em inglês) prevê a volta do excesso de oferta neste trimestre, porque as exportações do Oriente Médio estão se recuperando mais rápido que a demanda. Dados preliminares da consultoria Vortexa mostram que os embarques da região passaram de 80% do nível de antes da guerra em novembro. A Saudi Aramco também cortou em US$ 1 o preço de janeiro do petróleo Arab Light vendido à Ásia, que ficou US$ 8 abaixo da referência regional, o maior desconto nos registros da Reuters desde 2003.\n\nNo mesmo dia, a UKMTO, agência britânica de segurança marítima, informou que um navio-tanque foi atingido por um projétil no Estreito de Ormuz. Para o Brasil, o Brent é a referência de preço do petróleo exportado e de parte dos contratos de gás natural vendidos à indústria.",
+    "destaque": "US$ 89,89",
+    "legenda": "fechamento do barril de Brent nesta segunda-feira",
+    "fontes": [
+      {
+        "nome": "The Nation (Reuters)",
+        "url": "https://www.nationthailand.com/news/world/40074378"
+      },
+      {
+        "nome": "ProtoThema (Reuters)",
+        "url": "https://en.protothema.gr/2026/12/08/oil-brent-falls-below-90-as-oversupply-fears-overshadow-tanker-attacks/"
+      },
+      {
+        "nome": "Oilprice.com",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Crude-Slips-Below-90-as-Traders-Shrug-Off-Tanker-Attacks.html"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/4960438/pexels-photo-4960438.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/stock-exchange-charts-4960438/",
+    "slug": "petroleo-brent-fecha-abaixo-de-us-90-com-previsao-de-sobra-de-oferta"
+  },
+  {
     "data": "2026-12-07",
     "setor": "gas",
     "titulo": "Gás bate recorde, mas 58% volta para os reservatórios",
