@@ -1,5 +1,117 @@
 [
   {
+    "data": "2026-12-09",
+    "setor": "luz",
+    "titulo": "Governo renova contrato da Enel Rio até 2056",
+    "resumo": "O ministro de Minas e Energia, Alexandre Silveira, assinou na terça-feira (8) a renovação do contrato de concessão da Enel Distribuição Rio, que agora vale até 9 de dezembro de 2056. A distribuidora atende cerca de 3,1 milhões de unidades consumidoras no estado do Rio de Janeiro, fora a capital, e em uma localidade de Minas Gerais. O contrato anterior vencia nesta quarta-feira (9).",
+    "explicacao": "A renovação foi feita por um termo aditivo ao contrato, com base no Decreto nº 12.068/2024, e prevê investimento de cerca de R$ 5,94 bilhões até 2030, segundo o Ministério de Minas e Energia. Entre as exigências estão metas para restabelecer o fornecimento depois de eventos climáticos extremos, melhora no atendimento em áreas rurais, digitalização gradual da rede e dos medidores e a divulgação, por pelo menos cinco anos, dos indicadores de duração e frequência das interrupções.\n\nSe descumprir os indicadores de qualidade ou os critérios econômico-financeiros, a empresa só poderá distribuir dividendos e juros sobre capital próprio até o limite de 25% do lucro líquido ajustado. Dois anos seguidos de descumprimento levam à abertura de um processo que pode terminar na caducidade, que é a perda da concessão.",
+    "destaque": "2056",
+    "legenda": "novo prazo final do contrato da Enel Rio",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/energia-eletrica/governo-renova-concessao-da-enel-rio-por-30-anos-com-exigencias-de-digitalizacao-e-inclusao-energetica/"
+      },
+      {
+        "nome": "Agenda do Poder",
+        "url": "https://agendadopoder.com.br/enel-rio-tem-concessao-renovada-ate-2056-pelo-governo-lula/"
+      },
+      {
+        "nome": "Jornal Metropolitan (Poder360)",
+        "url": "https://jornalmetropolitan.com.br/governo-prorroga-concessao-enel-rio-30-anos/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/15233915/pexels-photo-15233915.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/electricity-wires-on-posts-15233915/",
+    "slug": "luz-governo-renova-contrato-da-enel-rio-ate-2056"
+  },
+  {
+    "data": "2026-12-09",
+    "setor": "luz",
+    "titulo": "Hidrelétrica que ampliar potência pode ganhar até 20 anos",
+    "resumo": "A diretoria da Aneel, a Agência Nacional de Energia Elétrica, aprovou na terça-feira (8) uma regra que permite estender por até 20 anos a concessão de hidrelétricas que ampliarem a capacidade instalada. O prazo extra serve para a empresa recuperar o investimento e é calculado caso a caso.",
+    "explicacao": "Segundo a CNN Brasil, a simples substituição ou modernização de equipamentos existentes não basta para obter a prorrogação, e o pedido precisa ser feito pelo menos 66 meses antes do fim da outorga. Usinas do regime de cotas ficam de fora. Segundo o Estadão, durante o período prorrogado a usina não poderá participar de leilões nem receber remuneração adicional por potência ou por serviços ancilares, que são serviços de apoio à operação da rede.\n\nUm dos pedidos que aguardavam a regra é o da Engie para a usina de Salto Santiago, no rio Iguaçu, no Paraná, onde a empresa quer investir R$ 2,6 bilhões para acrescentar 710 MW, segundo a Agência iNFRA. Na avaliação do diretor Gentil Nogueira, a regra pode resultar em preços abaixo dos contratados no leilão de baterias.",
+    "destaque": "20 anos",
+    "legenda": "prazo máximo de extensão da concessão",
+    "fontes": [
+      {
+        "nome": "Agência iNFRA",
+        "url": "https://agenciainfra.com/blog/aneel-permite-estender-concessao-de-uhes-que-ampliem-capacidade-instalada/"
+      },
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/infra/aneel-permite-estender-concessoes-de-hidreletricas-que-ampliem-potencia/"
+      },
+      {
+        "nome": "Estadão (Paiquerê FM)",
+        "url": "https://paiquerefm.com.br/estadao/aneel-resolucao-permitira-extensao-contratual-de-hidreletricas-para-amortizar-investimentos/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/6415966/pexels-photo-6415966.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/dam-of-river-between-green-hills-6415966/",
+    "slug": "luz-hidreletrica-que-ampliar-potencia-pode-ganhar-ate-20-anos"
+  },
+  {
+    "data": "2026-12-09",
+    "setor": "hidrogenio",
+    "titulo": "Fazenda desenha leilões de R$ 18,3 bi para o hidrogênio",
+    "resumo": "O Ministério da Fazenda avançou, com apoio do Banco Mundial, no desenho dos leilões do PHBC, o Programa de Desenvolvimento do Hidrogênio de Baixa Emissão de Carbono. O programa prevê até R$ 18,3 bilhões em créditos fiscais entre 2030 e 2034, distribuídos por procedimento concorrencial.",
+    "explicacao": "O segundo workshop técnico sobre o tema foi realizado na B3, em São Paulo, em 30 de novembro e 1º de dezembro, com apoio do ESMAP, programa do Banco Mundial para o setor de energia, e trabalho conduzido pela consultoria PSR. Para disputar os créditos, o projeto precisa estar habilitado no Rehidro, o regime especial de incentivos criado pela Lei nº 14.948/2024.\n\nO próximo passo é consolidar, em janeiro de 2027, o modelo conceitual e um guia prático do leilão. O edital deve passar por consulta pública no primeiro semestre de 2027, antes do primeiro leilão. Entre os setores citados estão petroquímica, transporte pesado de longa distância, siderurgia e fertilizantes verdes.",
+    "destaque": "R$ 18,3 bi",
+    "legenda": "em créditos fiscais previstos entre 2030 e 2034",
+    "fontes": [
+      {
+        "nome": "Canal Rural",
+        "url": "https://canalrural.com.br/economia/fazenda-avanca-com-banco-mundial-no-desenho-de-leiloes-do-hidrogenio-de-baixo-carbono"
+      },
+      {
+        "nome": "Boca Notícias",
+        "url": "https://boca.com.br/economia/ministerio-da-fazenda-leiloes-creditos-fiscais-hidrogenio-verde"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/38672257/pexels-photo-38672257.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/large-industrial-storage-tanks-at-sunset-38672257/",
+    "slug": "hidrogenio-fazenda-desenha-leiloes-de-r-18-3-bi-para-o-hidrogenio"
+  },
+  {
+    "data": "2026-12-09",
+    "setor": "gas",
+    "titulo": "Mitsui passa a ter 83% do capital da Bahiagás",
+    "resumo": "O governo da Bahia assinou com a Mitsui Gás e Energia do Brasil o contrato de venda de ações da Bahiagás, a distribuidora de gás canalizado do estado. Com a operação, a Mitsui passa a ter 83% do capital total da empresa, mas o estado mantém o controle, com 51% das ações com direito a voto.",
+    "explicacao": "Segundo o Bahia Notícias, o estado vai receber R$ 1,27 bilhão à vista, além de cerca de R$ 55 milhões em dividendos referentes a 2025. O contrato foi assinado em 1º de dezembro, mesmo dia em que o Tribunal de Justiça da Bahia derrubou a liminar que impedia a venda, e o extrato saiu no Diário Oficial do estado na terça-feira (8).\n\nA Mitsui exerceu o direito de preferência que tinha como sócia. A Bahiagás tem um plano de investimentos de R$ 1,86 bilhão entre 2026 e 2031, com 830 quilômetros de expansão da rede, segundo a eixos.",
+    "destaque": "83%",
+    "legenda": "do capital da Bahiagás passa a ser da Mitsui",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/gas-natural/mercado-de-gas/governo-da-bahia-assina-contrato-com-mitsui-para-venda-de-fatia-na-bahiagas-por-r-13-bi/"
+      },
+      {
+        "nome": "Bahia Notícias",
+        "url": "https://www.bahianoticias.com.br/noticia/324188-venda-de-acoes-da-bahiagas-deve-render-r-127-bilhao-ao-governo-da-bahia-saiba-detalhes"
+      },
+      {
+        "nome": "Blackridge Research",
+        "url": "https://www.blackridgeresearch.com/news-releases/mitsui-lift-stake-inbrazil-s-bahiagas-to-83-percentage-in-usd-225-million-deal"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/12194246/pexels-photo-12194246.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/valve-on-industrial-pipe-12194246/",
+    "slug": "gas-mitsui-passa-a-ter-83-do-capital-da-bahiagas"
+  },
+  {
     "data": "2026-12-08",
     "setor": "petroleo",
     "titulo": "Imposto zero na gasolina e no etanol vence nesta quarta",
