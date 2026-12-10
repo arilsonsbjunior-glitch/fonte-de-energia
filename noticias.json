@@ -1,5 +1,188 @@
 [
   {
+    "data": "2026-12-10",
+    "setor": "gas",
+    "titulo": "Governo antecipa 12 térmicas a gás para 2027",
+    "resumo": "O Comitê de Monitoramento do Setor Elétrico (CMSE) aprovou na quarta-feira (9) a antecipação de 12 termelétricas a gás natural contratadas no leilão de reserva de capacidade de 2026. Juntas, elas somam 1.797 MW. Onze delas só começariam a operar em outubro de 2028.",
+    "explicacao": "O motivo apontado pelo Ministério de Minas e Energia é o El Niño, considerado o mais forte desde o início das medições, em 1951. A preocupação está no segundo semestre de 2027, quando o calor nas principais capitais deve aumentar a necessidade de energia e de potência, que é a capacidade de atender ao consumo em um determinado momento.\n\nNa mesma reunião, o comitê aprovou as curvas de referência de armazenamento dos reservatórios para 2027. Os contratos das térmicas mantêm as demais cláusulas, inclusive as penalidades por atraso, e a nota desta semana não traz estimativa de custo para as 12 usinas.",
+    "destaque": "1.797 MW",
+    "legenda": "de térmicas a gás antecipadas para 2027",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/energia-eletrica/contra-o-el-nino-governo-antecipa-mais-12-termicas-para-2027/"
+      },
+      {
+        "nome": "Folha Estado (nota do MME)",
+        "url": "https://folhaestado.com.br/cmse-reforca-medidas-contra-impacto-do-el-nino-para-garantir-da-seguranca-eletroenergetica-do-pais-em-2027/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/9252122/pexels-photo-9252122.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/sunset-water-industry-river-9252122/",
+    "slug": "gas-governo-antecipa-12-termicas-a-gas-para-2027"
+  },
+  {
+    "data": "2026-12-10",
+    "setor": "luz",
+    "titulo": "Aneel fixa teto de R$ 48,7 bi para subsídios em 2027",
+    "resumo": "A Agência Nacional de Energia Elétrica (Aneel) aprovou na terça-feira (8), por unanimidade, as regras do teto da Conta de Desenvolvimento Energético (CDE). Para 2027, o limite é de R$ 48,7 bilhões. O que passar desse valor será pago pelos próprios beneficiários dos subsídios, por meio de um novo encargo, o ECR.",
+    "explicacao": "A CDE reúne os subsídios do setor elétrico, como os descontos dados às fontes incentivadas, à geração distribuída e ao carvão mineral, e boa parte dela é repassada para a conta de luz. O teto limita quanto desses subsídios pode chegar ao consumidor, e a Aneel fará uma apuração mensal a partir de janeiro de 2027.\n\nO setor de energia solar pediu que a cobrança sobre a geração distribuída esperasse os estudos de valoração de custos e benefícios previstos na Lei 14.300/2022, mas a diretoria não acolheu o pedido. O diretor-geral, Sandoval Feitosa, justificou a decisão pela necessidade de aplicar o limite já em janeiro.",
+    "destaque": "R$ 48,7 bi",
+    "legenda": "teto da CDE para 2027",
+    "fontes": [
+      {
+        "nome": "Canal Solar",
+        "url": "https://canalsolar.com.br/aneel-criacao-do-ecr-sem-discutir-valoracao-gd/"
+      },
+      {
+        "nome": "CanalEnergia",
+        "url": "https://www.canalenergia.com.br/noticias/53362357/aneel-regulamenta-teto-e-encargo-da-cde"
+      },
+      {
+        "nome": "InfoMoney (Estadão Conteúdo)",
+        "url": "https://www.infomoney.com.br/brasil/aneel-aprova-proposta-que-viabiliza-teto-subsidios-na-conta-de-luz/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/6678587/pexels-photo-6678587.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/abandoned-electricity-meter-boxes-on-a-wall-of-old-building-6678587/",
+    "slug": "luz-aneel-fixa-teto-de-r-48-7-bi-para-subsidios-em-2027"
+  },
+  {
+    "data": "2026-12-10",
+    "setor": "renovaveis",
+    "titulo": "Solar ampliado sem aviso tem até junho de 2027 para regularizar",
+    "resumo": "A Aneel aprovou na terça-feira (8) regras contra alterações irregulares em sistemas de geração distribuída, como placas solares em casas e empresas. Quem regularizar a instalação e quitar os débitos até 30 de junho de 2027 mantém a regra antiga, a GD I, para a potência aprovada originalmente.",
+    "explicacao": "A parte acrescentada sem autorização passa para as regras mais novas, a GD II ou a GD III. Depois de 30 de junho de 2027, a alteração irregular faz a instalação inteira perder a GD I. A potência dos sistemas solares passa a ser medida pela potência dos inversores, e a distribuidora poderá vistoriar e limitar ou bloquear a energia injetada na rede, como alternativa à suspensão do fornecimento.\n\nA regra também permite trocar equipamentos sem novo orçamento de conexão, desde que a potência não aumente. O Operador Nacional do Sistema Elétrico (ONS) terá até 180 dias para oferecer uma ferramenta ligada ao tema. A proposta passou por consulta pública que recebeu 392 contribuições.",
+    "destaque": "30/6/2027",
+    "legenda": "prazo para regularizar a geração distribuída",
+    "fontes": [
+      {
+        "nome": "Canal Solar",
+        "url": "https://canalsolar.com.br/aneel-novas-regras-retirar-beneficios-gd/"
+      },
+      {
+        "nome": "Energy Mix",
+        "url": "https://alexandrecanazio.substack.com/p/veja-as-decisoes-da-aneel-na-ultima"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/6233727/pexels-photo-6233727.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/houses-with-solar-panels-on-roofs-6233727/",
+    "slug": "renovaveis-solar-ampliado-sem-aviso-tem-ate-junho-de-2027-para-regularizar"
+  },
+  {
+    "data": "2026-12-10",
+    "setor": "petroleo",
+    "titulo": "ANP libera volta da P-77 depois de raio em Búzios",
+    "resumo": "A Agência Nacional do Petróleo (ANP) autorizou na noite de segunda-feira (7) o retorno da plataforma P-77, da Petrobras, no campo de Búzios, no pré-sal da Bacia de Santos. A unidade estava parada desde 25 de novembro, quando um raio provocou um princípio de incêndio. Em outubro, ela produziu em média 153.153 barris de petróleo por dia.",
+    "explicacao": "A P-77 é um FPSO, unidade flutuante que produz, armazena e transfere petróleo, e opera em Búzios desde 2019. Segundo a Petrobras, o incêndio foi controlado sem feridos e sem danos aos equipamentos, e a liberação veio depois de a ANP analisar os documentos entregues pela empresa.\n\nA data exata em que a plataforma volta a produzir não foi informada.",
+    "destaque": "153 mil",
+    "legenda": "barris por dia produzidos pela P-77 em outubro",
+    "fontes": [
+      {
+        "nome": "SBT News (Reuters)",
+        "url": "https://sbtnews.sbt.com.br/noticia/economia/anp-libera-retorno-da-plataforma-p-77-da-petrobras-em-buzios-rj"
+      },
+      {
+        "nome": "Click Petróleo e Gás",
+        "url": "https://clickpetroleoegas.com.br/apos-raio-interromper-producao-p-77-recebe-aval-da-anp-para-voltar-a-operar-no-pre-sal-de-buzios-onde-produzia-153-mil-barris-por-dia-fcmo87/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/33366290/pexels-photo-33366290.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/offshore-oil-rig-at-sunset-over-calm-sea-33366290/",
+    "slug": "petroleo-anp-libera-volta-da-p-77-depois-de-raio-em-buzios"
+  },
+  {
+    "data": "2026-12-10",
+    "setor": "petroleo",
+    "titulo": "Brent fecha a US$ 89,70 com estoques maiores nos EUA",
+    "resumo": "O petróleo Brent fechou a quarta-feira (9) em queda de 1,16%, a US$ 89,70 o barril, o menor fechamento em mais de duas semanas. O WTI, referência nos Estados Unidos, caiu 0,34%, para US$ 82,01.",
+    "explicacao": "A queda veio depois de os estoques de petróleo dos Estados Unidos subirem 2,4 milhões de barris na semana até 4 de dezembro, mais do que o mercado esperava. Os estoques de gasolina e de diesel também aumentaram.\n\nOs ataques à navegação perto do Estreito de Ormuz seguem no radar e ajudaram a segurar os preços. O Brent é a referência para o petróleo produzido no Brasil e para parte dos contratos de gás natural.",
+    "destaque": "US$ 89,70",
+    "legenda": "fechamento do Brent na quarta-feira",
+    "fontes": [
+      {
+        "nome": "Reuters (Investing.com)",
+        "url": "https://br.investing.com/news/commodities-news/petroleo-fecha-com-queda-de-us1-aposforte-aumento-nos-estoques-dos-eua-2149961"
+      },
+      {
+        "nome": "BM&C News",
+        "url": "https://bmcnews.com.br/economia/petroleo-fecha-em-baixa-com-brent-a-us-89-70/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/16133914/pexels-photo-16133914.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/a-pumpjack-extracting-oil-out-of-an-oil-well-16133914/",
+    "slug": "petroleo-brent-fecha-a-us-89-70-com-estoques-maiores-nos-eua"
+  },
+  {
+    "data": "2026-12-10",
+    "setor": "petroleo",
+    "titulo": "Lei dá à ANP acesso às notas fiscais dos combustíveis",
+    "resumo": "Foi sancionada na terça-feira (8) a Lei Complementar 241/2026, que permite à ANP acessar as notas fiscais eletrônicas e os conhecimentos de transporte das empresas do mercado de combustíveis. Liberar esses dados de forma permanente passa a ser condição para obter e manter a autorização de operação.",
+    "explicacao": "Os documentos serão compartilhados pela Receita Federal e pelas secretarias estaduais de Fazenda e continuam protegidos por sigilo fiscal. A lei já está em vigor, mas os órgãos têm até 180 dias para regulamentar os procedimentos e firmar os convênios.\n\nPara as distribuidoras, ouvidas pela Agência iNFRA, a agência terá mais condições de cruzar operações, combater práticas ilegais e reduzir distorções na concorrência. A medida se apoia na Pista, plataforma da ANP de supervisão do abastecimento que está em consulta pública.",
+    "destaque": "180 dias",
+    "legenda": "prazo para regulamentar o acesso aos dados",
+    "fontes": [
+      {
+        "nome": "Agência iNFRA",
+        "url": "https://agenciainfra.com/blog/distribuidoras-veem-avanco-em-lei-que-libera-notas-fiscais-a-anp/"
+      },
+      {
+        "nome": "O Hoje",
+        "url": "https://ohoje.com/2026/12/08/lula-sanciona-lei-que-permite-anp-acessar-dados-fiscais-de-empresas-de-combustiveis/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/14969818/pexels-photo-14969818.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/gas-station-at-night-time-14969818/",
+    "slug": "petroleo-lei-da-a-anp-acesso-as-notas-fiscais-dos-combustiveis"
+  },
+  {
+    "data": "2026-12-10",
+    "setor": "petroleo",
+    "titulo": "ANP apresenta nova edição do NAVE para startups",
+    "resumo": "A ANP apresenta nesta sexta-feira (11), às 16h, o edital da segunda edição do NAVE, seu programa de empreendedorismo que conecta petroleiras, startups e instituições de pesquisa. Cada projeto terá 24 meses de execução, o dobro da primeira edição.",
+    "explicacao": "O programa usa recursos da cláusula de pesquisa, desenvolvimento e inovação (PD&I), obrigatória nos contratos de exploração e produção de petróleo. Na primeira edição, nove petroleiras participaram e os repasses a 21 startups passaram de R$ 30 milhões.\n\nA nova edição terá 20 desafios em quatro grandes temas e dará prioridade na classificação a até duas startups do Norte, duas do Nordeste e duas do Centro-Oeste. Na primeira edição, nenhuma das startups selecionadas era do Nordeste ou do Centro-Oeste.",
+    "destaque": "24 meses",
+    "legenda": "de execução para cada projeto da nova edição",
+    "fontes": [
+      {
+        "nome": "Click Petróleo e Gás",
+        "url": "https://clickpetroleoegas.com.br/anp-da-prioridade-a-startups-do-norte-nordeste-e-centro-oeste-no-edital-do-nave-com-lancamento-em-11-de-dezembro-btl96"
+      },
+      {
+        "nome": "Energy Mix",
+        "url": "https://alexandrecanazio.substack.com/p/aneel-avanca-sobre-mercado-livre"
+      },
+      {
+        "nome": "TN Petróleo",
+        "url": "https://tnpetroleo.com.br/noticia/nave-anp-21-startups-aprovadas-para-contratacao/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/37371667/pexels-photo-37371667.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/young-engineer-working-in-research-laboratory-37371667/",
+    "slug": "petroleo-anp-apresenta-nova-edicao-do-nave-para-startups"
+  },
+  {
     "data": "2026-12-09",
     "setor": "luz",
     "titulo": "Governo renova contrato da Enel Rio até 2056",

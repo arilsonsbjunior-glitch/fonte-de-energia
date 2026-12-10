@@ -434,5 +434,51 @@
         "Versão final das regras do Gas Release na ANP"
       ]
     ]
+  },
+  {
+    "data": "2026-12-10",
+    "titulo": "El Niño, térmicas e o teto dos subsídios",
+    "autor": "Arilson Júnior",
+    "capa_numero": "R$ 48,7 bi",
+    "capa_texto": "é o teto dos subsídios da conta de luz em 2027. Na mesma semana, o governo antecipou 12 térmicas a gás por causa do El Niño e a Aneel apertou as regras da geração solar distribuída.",
+    "noticias": [
+      {
+        "slug": "gas-governo-antecipa-12-termicas-a-gas-para-2027",
+        "numero": "1.797 MW",
+        "legenda": "de térmicas a gás antecipadas para 2027",
+        "texto": "O CMSE aprovou a antecipação de 12 usinas do leilão de reserva de capacidade de 2026. Onze delas só começariam em outubro de 2028. O motivo é o El Niño, considerado o mais forte desde 1951."
+      },
+      {
+        "slug": "luz-aneel-fixa-teto-de-r-48-7-bi-para-subsidios-em-2027",
+        "numero": "R$ 48,7 bi",
+        "legenda": "limite da CDE para 2027",
+        "texto": "O que passar do teto será pago pelos beneficiários dos subsídios, como fontes incentivadas e geração distribuída, por meio de um novo encargo, o ECR. A apuração mensal começa em janeiro."
+      },
+      {
+        "slug": "renovaveis-solar-ampliado-sem-aviso-tem-ate-junho-de-2027-para-regularizar",
+        "numero": "30/6/2027",
+        "legenda": "prazo para regularizar sistemas ampliados sem autorização",
+        "texto": "Quem regularizar e quitar os débitos até essa data mantém a GD I para a potência aprovada originalmente. Depois, a instalação inteira perde esse enquadramento."
+      }
+    ],
+    "leitura": "O governo reforça a oferta de energia para atravessar um El Niño forte em 2027, enquanto a Aneel limita quanto dos subsídios chega à conta de luz e aperta a fiscalização da geração distribuída. A nota sobre as térmicas não traz estimativa de custo, e esse é um dos pontos a acompanhar.",
+    "acompanhar": [
+      [
+        "Janeiro de 2027",
+        "Início da apuração mensal do teto da CDE"
+      ],
+      [
+        "Segundo semestre de 2027",
+        "Período de maior atenção com o El Niño, segundo o MME"
+      ],
+      [
+        "30 de junho de 2027",
+        "Fim do prazo para regularizar a geração distribuída"
+      ],
+      [
+        "Até 2028",
+        "Previsão original de início de onze das 12 térmicas, agora antecipadas"
+      ]
+    ]
   }
 ]
