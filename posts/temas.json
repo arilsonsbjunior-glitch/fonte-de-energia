@@ -480,5 +480,47 @@
         "Previsão original de início de onze das 12 térmicas, agora antecipadas"
       ]
     ]
+  },
+  {
+    "data": "2026-12-11",
+    "titulo": "Petróleo, subsídio ao diesel e a gasolina sem tributo",
+    "autor": "Arilson Júnior",
+    "capa_numero": "2,5 mi b/d",
+    "capa_texto": "é a sobra de petróleo que a AIE prevê para 2027, abaixo dos 3,8 milhões do relatório anterior. Na mesma semana, o governo abriu R$ 15,4 bilhões para o diesel e estendeu a alíquota zero da gasolina e do etanol até 31 de dezembro.",
+    "noticias": [
+      {
+        "slug": "petroleo-aie-preve-sobra-menor-de-petroleo-em-2027",
+        "numero": "2,5 mi b/d",
+        "legenda": "de sobra de petróleo prevista para 2027",
+        "texto": "A AIE reduziu a sobra prevista de 3,8 para 2,5 milhões de barris por dia. Em novembro, as exportações do Golfo caíram quase 1 milhão de barris por dia e ficaram 28% abaixo do nível de antes da guerra."
+      },
+      {
+        "slug": "petroleo-governo-abre-credito-de-r-15-4-bi-para-subsidio-ao-diesel",
+        "numero": "R$ 15,4 bi",
+        "legenda": "de crédito para a subvenção ao diesel",
+        "texto": "A medida provisória publicada na quarta-feira (9) paga a subvenção de R$ 2,12 por litro a produtores e importadores, executada pela ANP. O texto não trata da continuidade do benefício em 2027."
+      },
+      {
+        "slug": "petroleo-tributo-zero-na-gasolina-e-no-etanol-vai-ate-31-de-dezembro",
+        "numero": "31/12",
+        "legenda": "fim da alíquota zero na gasolina e no etanol",
+        "texto": "O Decreto 13.200 manteve PIS/Pasep, Cofins e Cide zerados na gasolina e PIS/Pasep e Cofins zerados no etanol hidratado. O prazo anterior terminava em 9 de dezembro."
+      }
+    ],
+    "leitura": "O governo tem indicado que vai reduzir os incentivos aos combustíveis quando o preço internacional do petróleo recuar. A sobra prevista pela AIE para 2027 ficou menor, e as duas medidas desta semana valem por prazos curtos, sem definição para janeiro.",
+    "acompanhar": [
+      [
+        "31 de dezembro de 2026",
+        "Fim da alíquota zero na gasolina e no etanol"
+      ],
+      [
+        "1º de janeiro de 2027",
+        "Sem novo decreto, os tributos federais voltam a ser cobrados"
+      ],
+      [
+        "Até 2028",
+        "Prazo em que a AIE diz que os estoques mundiais podem ser recompostos"
+      ]
+    ]
   }
 ]
