@@ -1,5 +1,117 @@
 [
   {
+    "data": "2026-12-12",
+    "setor": "luz",
+    "titulo": "Aneel aprova tarifa de luz que muda conforme o horário",
+    "resumo": "A Agência Nacional de Energia Elétrica (Aneel) aprovou na sexta-feira (11), em reunião extraordinária, a Tarifa Hora Certa para consumidores de baixa tensão que usam em média 500 kWh por mês ou mais. A mudança será automática e escalonada entre abril de 2028 e abril de 2031, e deve alcançar cerca de 5,7 milhões de unidades consumidoras.",
+    "explicacao": "A tarifa terá três postos. O de ponta reúne três horas seguidas, em geral no início da noite, e é o mais caro. O intermediário cobre a hora anterior e a hora seguinte, e o fora de ponta vale para o resto do dia e para fins de semana e feriados nacionais. Em simulação da Aneel com dados da Cemig, o quilowatt-hora ficaria em cerca de R$ 0,75 fora da ponta e R$ 1,73 na ponta, contra R$ 0,90 da tarifa convencional.\n\nEntram primeiro as unidades com consumo a partir de 1.800 kWh por mês (abril de 2028), depois a partir de 1.000 kWh (abril de 2029) e por fim a partir de 500 kWh (abril de 2031). Antes da cobrança, o consumidor recebe por três meses uma conta informativa, sem efeito de cobrança. Ficam de fora a Tarifa Social, o Desconto Social, a iluminação pública e as unidades com pré-pagamento.",
+    "destaque": "5,7 mi",
+    "legenda": "de unidades de baixa tensão na Tarifa Hora Certa",
+    "fontes": [
+      {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo"
+      },
+      {
+        "nome": "Jornal do Comércio",
+        "url": "https://www.jornaldocomercio.com/economia/2026/12/1273761-aneel-aprova-tarifa-hora-certa-para-baixa-tensao.html"
+      },
+      {
+        "nome": "CanalEnergia",
+        "url": "https://www.canalenergia.com.br/noticias/53362699/tarifa-horaria-sera-aplicada-automaticamente-de-2028-ate-2031"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/18694289/pexels-photo-18694289.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/night-lighting-of-apartment-buildings-by-the-river-18694289/",
+    "slug": "luz-aneel-aprova-tarifa-de-luz-que-muda-conforme-o-horario"
+  },
+  {
+    "data": "2026-12-12",
+    "setor": "petroleo",
+    "titulo": "Petróleo cai 6% com troca de governo em Israel",
+    "resumo": "O Brent, referência internacional do petróleo, caiu 6% na sexta-feira (11) e fechou a US$ 84,77 o barril. Na semana, a queda foi de 7,48%. O mercado reagiu à posse de Gadi Eisenkot como primeiro-ministro de Israel e à aprovação, pela Câmara dos Estados Unidos, de uma resolução para limitar ações militares contra o Irã sem autorização do Congresso.",
+    "explicacao": "A resolução passou por margem apertada na Câmara dos Representantes, na quinta-feira (10). No mesmo dia, o Parlamento de Israel aprovou o novo governo, de minoria, que encerra o mandato de Benjamin Netanyahu. Segundo a Gazeta Mercantil, a queda reflete expectativas, sem confirmação de que a oferta da região vai se normalizar.\n\nNo Brasil, as ações de petroleiras recuaram com o petróleo. O preço internacional também pesa na política de combustíveis, já que o governo tem indicado que vai reduzir os incentivos à gasolina, ao etanol e ao diesel quando o petróleo cair.",
+    "destaque": "-6%",
+    "legenda": "foi a queda do Brent na sexta-feira",
+    "fontes": [
+      {
+        "nome": "eixos (Estadão Conteúdo)",
+        "url": "https://eixos.com.br/petroleo-e-gas/petroleo-fecha-em-queda-de-6-com-novo-governo-em-israel-e-desdobramentos-dos-eua-contra-guerra/"
+      },
+      {
+        "nome": "Gazeta Mercantil",
+        "url": "https://gazetamercantil.com/petroleo-brent-queda-netanyahu-israel-ira"
+      },
+      {
+        "nome": "Suno",
+        "url": "https://www.suno.com.br/noticias/ibovespa-hoje-11-dezembro-queda-semanal-petrobras/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/6546299/pexels-photo-6546299.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/heap-of-barrels-6546299/",
+    "slug": "petroleo-petroleo-cai-6-com-troca-de-governo-em-israel"
+  },
+  {
+    "data": "2026-12-12",
+    "setor": "renovaveis",
+    "titulo": "Conselho de minerais críticos passa para Minas e Energia",
+    "resumo": "O Decreto 13.203, publicado em edição extra do Diário Oficial da União na sexta-feira (11), transfere do Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) para o Ministério de Minas e Energia (MME) a secretaria-executiva do Conselho Nacional para Industrialização de Minerais Críticos e Estratégicos (Cimce). O decreto entra em vigor em 25 de dezembro.",
+    "explicacao": "O MME também passa a coordenar o comitê executivo do conselho, e o MDIC continua como membro. A secretaria mantém as três subsecretarias criadas em outubro, e o pleno do conselho segue com a Casa Civil.\n\nO Cimce foi criado pela lei que instituiu a Política Nacional de Minerais Críticos e Estratégicos, em setembro. Em novembro, o conselho aprovou a lista de 27 minerais da política, que inclui lítio, terras raras, grafite, níquel e cobre, insumos usados em baterias, motores elétricos e redes de energia.",
+    "destaque": "27",
+    "legenda": "minerais na lista da política nacional",
+    "fontes": [
+      {
+        "nome": "Agência iNFRA",
+        "url": "https://agenciainfra.com/blog/governo-transfere-para-mme-administracao-do-conselho-de-minerais-criticos/"
+      },
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/mineracao/lula-leva-secretaria-de-minerais-criticos-do-mdic-para-minas-e-energia/"
+      },
+      {
+        "nome": "MME",
+        "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/cimce-aprova-lista-de-minerais-criticos-e-estrategicos-da-pnmce"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/2892618/pexels-photo-2892618.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/mining-excavation-on-a-mountain-2892618/",
+    "slug": "renovaveis-conselho-de-minerais-criticos-passa-para-minas-e-energia"
+  },
+  {
+    "data": "2026-12-12",
+    "setor": "gas",
+    "titulo": "Confaz adia para março regras de ICMS do gás e do biometano",
+    "resumo": "O Conselho Nacional de Política Fazendária (Confaz) aprovou o Ajuste Sinief 45/2026, publicado no Diário Oficial da União na quinta-feira (10). O texto adia para 1º de março de 2027 a vigência de parte das novas regras de ICMS para o gás natural e o biometano que circulam por gasodutos.",
+    "explicacao": "O ajuste muda o Ajuste Sinief 19/2026, de julho, que criou um tratamento diferenciado para as operações e o transporte de gás natural e biometano pela rede de dutos. O ICMS é o imposto estadual sobre circulação de mercadorias, e as regras tratam de como os estados registram e cobram o imposto quando o gás passa por vários estados no mesmo sistema.\n\nA decisão foi tomada na 203ª reunião ordinária do Confaz, em Fortaleza, no dia 4 de dezembro. Segundo o Diário do Transporte, a mudança não reduz diretamente impostos nem o preço do gás nos postos.",
+    "destaque": "1º/3",
+    "legenda": "nova data de vigência das regras de ICMS",
+    "fontes": [
+      {
+        "nome": "Diário do Transporte",
+        "url": "https://diariodotransporte.com.br/2026/12/10/confaz-prorroga-prazo-de-transicao-para-novas-regras-fiscais-do-gas-natural-e-biometano-combustiveis-que-ganham-espaco-no-mercado-de-onibus/"
+      },
+      {
+        "nome": "Portal CPA",
+        "url": "https://netcpa.com.br/colunas/ajuste-sinief-no-452026-altera-o-ajuste-sinief-no-1926-que-concede-tratamento-diferenciado-as-operacoes-de-circulacao-e-prestacoes-de-servico-de-transporte-de-gas-natural-e-biometano/28822"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/16138946/pexels-photo-16138946.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/close-up-of-industrial-gas-pipes-outdoors-16138946/",
+    "slug": "gas-confaz-adia-para-marco-regras-de-icms-do-gas-e-do-biometano"
+  },
+  {
     "data": "2026-12-11",
     "setor": "petroleo",
     "titulo": "Tributo zero na gasolina e no etanol vai até 31 de dezembro",
