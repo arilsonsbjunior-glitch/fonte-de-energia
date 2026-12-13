@@ -1,5 +1,150 @@
 [
   {
+    "data": "2026-12-13",
+    "setor": "gas",
+    "titulo": "Projeto de R$ 12 bi quer usar gás argentino para fazer ureia",
+    "resumo": "A Gas Bridge Chemicals desenvolve o Fertilis Gas, um complexo gás-químico de R$ 12 bilhões em Uruguaiana (RS) que usaria gás natural de Vaca Muerta, na Argentina, para produzir 1,2 milhão de toneladas de ureia e 500 mil toneladas de metanol por ano. A operação está prevista para 2031.",
+    "explicacao": "A ureia é o principal fertilizante nitrogenado usado no campo, e o metanol é a matéria-prima do biodiesel. Segundo a consultoria MaxiQuim, citada pela eixos, o Brasil importa mais de 90% da ureia e todo o metanol que consome. O complexo usaria cerca de 3 milhões de metros cúbicos de gás por dia, trazidos pelo gasoduto que liga a Argentina a Uruguaiana.\n\nA empresa quer fechar até julho de 2027 um contrato de gás de 20 anos, com preço desvinculado do petróleo, e começar as obras em 2028. O plano é enquadrar o projeto no Profert, programa de incentivo aos fertilizantes criado pela Lei 15.496/2026, e depois repassá-lo a investidores. As conversas de financiamento incluem uma agência multilateral.",
+    "destaque": "R$ 12 bi",
+    "legenda": "é o investimento previsto no complexo de Uruguaiana",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/gas-natural/mercado-de-gas/gas-bridge-desenvolve-projeto-gas-quimico-no-rio-grande-do-sul-com-gas-da-argentina/"
+      },
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/agro/gas-bridge-preve-fabrica-de-fertilizantes-de-r-12-bilhoes-no-rs/"
+      },
+      {
+        "nome": "AgFeed",
+        "url": "https://agfeed.com.br/negocios/com-gas-argentino-projeto-de-r-12-bilhoes-para-producao-de-fertilizantes-no-rs-busca-investidores/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/12380628/pexels-photo-12380628.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/pipes-on-industrial-plant-12380628/",
+    "slug": "gas-projeto-de-r-12-bi-quer-usar-gas-argentino-para-fazer-ureia"
+  },
+  {
+    "data": "2026-12-13",
+    "setor": "hidrogenio",
+    "titulo": "Fertilizante feito com hidrogênio verde deve sair em MS em 2027",
+    "resumo": "A startup brasileira Green World Energy Hydrogen (GWE) e a chinesa Horizon, do grupo Ming Yang, anunciaram em Sidrolândia (MS) a primeira de dez fábricas modulares de fertilizante feito com hidrogênio verde. A unidade deve começar a operar em maio de 2027, produzindo 5 mil toneladas de amônia por ano.",
+    "explicacao": "Cada fábrica usa eletrolisadores, equipamentos que separam a água em hidrogênio e oxigênio com eletricidade renovável. O hidrogênio é combinado com o nitrogênio do ar para formar amônia, que vira cerca de 27 mil toneladas por ano de fertilizante nitrogenado líquido por unidade. O plano prevê dez unidades em cinco anos, com investimento total de cerca de US$ 200 milhões.\n\nA ideia é produzir perto do agricultor, em vez de depender de grandes fábricas ou de importação. O Brasil importa cerca de 95% do fertilizante nitrogenado que usa. O projeto tem parceria com a Finep, a Financiadora de Estudos e Projetos, e apoio do governo de Mato Grosso do Sul por meio da Fundect, a fundação estadual de apoio à ciência.",
+    "destaque": "5 mil t",
+    "legenda": "de amônia verde por ano em cada fábrica",
+    "fontes": [
+      {
+        "nome": "AgFeed",
+        "url": "https://agfeed.com.br/negocios/projeto-de-r-11-bilhao-preve-construir-10-fabricas-de-fertilizantes-verdes-on-farm-ate-2031"
+      },
+      {
+        "nome": "A Crítica de Campo Grande",
+        "url": "https://acritica.net/economia/sidrolandia-usina-fertilizante-verde-gwe-27-mil-toneladas-maio-2027/"
+      },
+      {
+        "nome": "Correio Braziliense",
+        "url": "https://newblogs.correiobraziliense.com.br/ecobraziliense/brasil-tera-primeira-usina-de-fertilizantes-verdes-da-america-latina-em-2027/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/14242188/pexels-photo-14242188.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/farm-tractor-used-in-a-cornfield-14242188/",
+    "slug": "hidrogenio-fertilizante-feito-com-hidrogenio-verde-deve-sair-em-ms-em-2027"
+  },
+  {
+    "data": "2026-12-13",
+    "setor": "gas",
+    "titulo": "Biometano tem o primeiro certificado de origem emitido",
+    "resumo": "A Cri Geo Biogás emitiu na sexta-feira (11) os primeiros 86 Certificados de Garantia de Origem de Biometano, os CGOBs, um dia depois de a ANP e o Serpro colocarem a plataforma de emissão em funcionamento. Cada certificado corresponde a 100 metros cúbicos de biometano.",
+    "explicacao": "O biometano é um gás renovável feito a partir de resíduos orgânicos e pode substituir o gás natural. Pela Lei do Combustível do Futuro (Lei 14.993/2024), produtores e importadores de gás natural têm metas anuais de descarbonização, definidas pelo CNPE, o Conselho Nacional de Política Energética, e comprovam o cumprimento retirando esses certificados de circulação.\n\nA primeira emissão saiu da usina da empresa em Elias Fausto (SP), que trata até 500 toneladas de resíduos por dia. A meta de 2027 ainda não foi fixada: o Ministério de Minas e Energia propõe 1%, enquanto entidades de produtores e grandes consumidores de gás pedem 0,5%.",
+    "destaque": "86",
+    "legenda": "certificados de biometano na primeira emissão",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/newsletters/dialogos-da-transicao/primeiro-cgob-da-partida-no-mercado-de-certificados-de-biometano/"
+      },
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/combustiveis-e-bioenergia/biocombustiveis/instituto-totum-anuncia-emissao-de-primeiro-cgob/"
+      },
+      {
+        "nome": "Portal Viu",
+        "url": "https://www.portalviu.com.br/economia/plataforma-cgob-biometano-entra-em-operacao"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/27404517/pexels-photo-27404517.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/a-large-steel-tank-with-red-stairs-and-a-blue-sky-27404517/",
+    "slug": "gas-biometano-tem-o-primeiro-certificado-de-origem-emitido"
+  },
+  {
+    "data": "2026-12-13",
+    "setor": "gas",
+    "titulo": "Aneel libera primeira turbina da térmica Portocém, no Pará",
+    "resumo": "A Agência Nacional de Energia Elétrica (Aneel) autorizou na sexta-feira (11) a operação comercial da primeira unidade geradora da usina termelétrica a gás Portocém I, em Barcarena (PA). A unidade tem 392,97 megawatts, e a usina terá quatro iguais, somando 1,57 gigawatt.",
+    "explicacao": "A térmica foi contratada no Leilão de Reserva de Capacidade de 2021, que paga usinas para ficarem disponíveis quando o sistema elétrico precisar de mais energia. Ela é operada pela Arxen, criada neste ano a partir da separação dos negócios da New Fortress Energy no Brasil, e recebe gás do terminal de gás natural liquefeito de Barcarena.\n\nEm janeiro de 2025, o BNDES aprovou R$ 3,8 bilhões para a obra, num investimento total de R$ 5,4 bilhões. Na época, a previsão de início da operação comercial era agosto de 2026.",
+    "destaque": "392,97 MW",
+    "legenda": "da primeira das quatro unidades da Portocém I",
+    "fontes": [
+      {
+        "nome": "Agência iNFRA",
+        "url": "https://agenciainfra.com/blog/aneel-autoriza-operacao-comercial-da-primeira-unidade-da-portocem-i/"
+      },
+      {
+        "nome": "Brasil Energia",
+        "url": "https://brasilenergia.com.br/energia/termicas-a-gas/aneel-autoriza-operacao-da-primeira-ug-da-ute-portocem-i"
+      },
+      {
+        "nome": "Agência Gov (BNDES)",
+        "url": "https://agenciagov.ebc.com.br/noticias/202501/com-r-3-8-bi-bndes-apoia-construcao-de-termeletrica-a-gas-natural-da-portocem"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/39300779/pexels-photo-39300779.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/industrial-power-plant-with-smokestack-39300779/",
+    "slug": "gas-aneel-libera-primeira-turbina-da-termica-portocem-no-para"
+  },
+  {
+    "data": "2026-12-13",
+    "setor": "luz",
+    "titulo": "Luz para Todos assina R$ 315,8 mi para 8,6 mil famílias",
+    "resumo": "O Ministério de Minas e Energia e a ENBPar assinaram na sexta-feira (11) sete contratos do Luz para Todos que somam R$ 315,8 milhões. O dinheiro vai levar energia elétrica a 8,6 mil famílias de regiões remotas em seis estados.",
+    "explicacao": "As novas ligações ficam no Acre, Ceará, Mato Grosso, Tocantins, Mato Grosso do Sul e Rondônia, e usam três soluções: extensão da rede com postes e cabos, sistemas individuais de geração e pequenas redes isoladas. Outros nove estados receberam termos e aditivos para concluir obras já iniciadas.\n\nCriado em 2003, o programa já atendeu cerca de 3,8 milhões de famílias. Hoje, 99,8% do país tem acesso à energia elétrica, e as comunidades que ainda esperam estão principalmente no Norte e no Nordeste.",
+    "destaque": "8,6 mil",
+    "legenda": "famílias que vão receber energia elétrica",
+    "fontes": [
+      {
+        "nome": "Agência iNFRA",
+        "url": "https://agenciainfra.com/blog/mme-e-enbpar-assinam-sete-novos-contratos-do-luz-para-todos/"
+      },
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/politica/mme-formaliza-contratos-de-r-3158-milhoes-para-ampliar-programa-luz-para-todos/"
+      },
+      {
+        "nome": "CanalEnergia",
+        "url": "https://www.canalenergia.com.br/noticias/53362690/mme-formaliza-aditivos-no-luz-para-todos"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/16449626/pexels-photo-16449626.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/utility-poles-near-dirt-road-16449626/",
+    "slug": "luz-luz-para-todos-assina-r-315-8-mi-para-8-6-mil-familias"
+  },
+  {
     "data": "2026-12-12",
     "setor": "luz",
     "titulo": "Aneel aprova tarifa de luz que muda conforme o horário",
