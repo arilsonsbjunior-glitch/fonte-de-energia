@@ -1,5 +1,213 @@
 [
   {
+    "data": "2026-12-16",
+    "setor": "petroleo",
+    "titulo": "Búzios passa de 1,3 milhão de barris por dia",
+    "resumo": "O campo de Búzios, no pré-sal da Bacia de Santos, produziu em média mais de 1,3 milhão de barris de petróleo por dia na segunda-feira (14). O recorde veio menos de seis meses depois da marca de 1,2 milhão, segundo a Petrobras.",
+    "explicacao": "Parte do resultado vem de plataformas que operam acima da capacidade para a qual foram projetadas. A P-78 chegou a 212 mil barris em 30 de novembro, contra 180 mil de capacidade nominal. A Almirante Tamandaré mantém cerca de 270 mil barris por dia há cerca de seis meses, com capacidade prevista de 225 mil.\n\nO campo tem oito plataformas em operação, e o projeto prevê 12. Outras três devem entrar em 2027, a P-80, a P-82 e a P-83, e a última está em licitação. A Petrobras atribui o recorde a ganhos de eficiência, à antecipação de projetos e à operação acima da capacidade nominal.",
+    "destaque": "1,3 mi",
+    "legenda": "de barris de petróleo por dia, em média, no campo de Búzios",
+    "fontes": [
+      {
+        "nome": "Agência iNFRA",
+        "url": "https://agenciainfra.com/blog/petrobras-campo-de-buzios-chega-a-13-milhao-de-barris-por-dia/"
+      },
+      {
+        "nome": "Terra (Reuters)",
+        "url": "https://www.terra.com.br/economia/petrobras-bate-novo-recorde-de-producao-em-buzios-com-13-mi-de-barris-por-dia,a72edf5c7c2f4c1fcce8d8061e20beb0zhckreqp.html"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1770099172083-724c91d9ccf6?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "Wilson Stratton / Unsplash",
+    "foto_link": "https://unsplash.com/photos/a-boat-sails-past-an-offshore-oil-rig-vwnNx0CQPzk",
+    "slug": "petroleo-buzios-passa-de-1-3-milhao-de-barris-por-dia"
+  },
+  {
+    "data": "2026-12-16",
+    "setor": "petroleo",
+    "titulo": "Petrobras volta a produzir em Albacora, na Bacia de Campos",
+    "resumo": "A Petrobras anunciou na segunda-feira (14) a retomada da produção no campo de Albacora, na Bacia de Campos, depois de recuperar as plataformas P-25 e P-31. A empresa espera acrescentar pelo menos 30 mil barris de óleo por dia, cerca de 10% da produção atual da bacia.",
+    "explicacao": "As duas plataformas estavam a caminho do descomissionamento, que é a retirada de uma unidade no fim da vida útil. A Petrobras desistiu de vender o campo em 2022 e incluiu as unidades em um programa de extensão de vida produtiva. O investimento previsto é de cerca de US$ 400 milhões e faz parte do plano de negócios 2027-2031.\n\nAlbacora foi descoberto em 1984 e é um campo maduro. A P-25 e a P-31 devem operar até a entrada da P-88, plataforma nova que tem o primeiro óleo previsto para 2031. A empresa não informou o dia exato da retomada.",
+    "destaque": "30 mil",
+    "legenda": "barris por dia é o acréscimo mínimo esperado em Albacora",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/petroleo-e-gas/petrobras-retoma-producao-em-albacora-e-estende-vida-util-da-p-25-e-p-31/"
+      },
+      {
+        "nome": "Terra (Reuters)",
+        "url": "https://www.terra.com.br/economia/petrobras-retoma-producao-em-albacora-e-preve-investir-us400-mi-em-plataformas,d622cb17993bd0226a8539154a76ec3bww68np1l.html"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1648555394313-494797ad48fc?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "Ben Wicks / Unsplash",
+    "foto_link": "https://unsplash.com/photos/a-group-of-oil-rigs-in-the-ocean-Ej2FQy1W7z4",
+    "slug": "petroleo-petrobras-volta-a-produzir-em-albacora-na-bacia-de-campos"
+  },
+  {
+    "data": "2026-12-16",
+    "setor": "petroleo",
+    "titulo": "Petróleo fecha no menor valor desde agosto",
+    "resumo": "O Brent, referência internacional do petróleo, caiu 1,9% na terça-feira (15) e fechou a US$ 83,17 o barril, o menor valor desde 6 de agosto. O WTI, referência dos Estados Unidos, também recuou 1,9%, para US$ 76,08.",
+    "explicacao": "O mercado está preocupado com a economia global e com o consumo de energia. O refino de petróleo na China diminuiu em novembro, e analistas esperam que os estoques mundiais cresçam em 2027, com a oferta avançando mais do que a demanda. Esses fatores pesaram mais do que as ameaças à navegação no Oriente Médio.\n\nNo Brasil, o preço internacional influencia a política de combustíveis. O governo tem indicado que vai reduzir os incentivos à gasolina, ao etanol e ao diesel quando o petróleo recuar, e a alíquota zero de tributos federais na gasolina e no etanol vale até 31 de dezembro.",
+    "destaque": "US$ 83,17",
+    "legenda": "foi o fechamento do barril do Brent na terça-feira",
+    "fontes": [
+      {
+        "nome": "SpaceMoney",
+        "url": "https://www.spacemoney.com.br/commodities/brent-cai-19-e-wti-fecha-7608/"
+      },
+      {
+        "nome": "Jornal de Brasília",
+        "url": "https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/petroleo-fecha-no-menor-valor-desde-agosto-e-cai-19/"
+      },
+      {
+        "nome": "BPMoney",
+        "url": "https://bpmoney.com.br/mercado/commodities/petroleo-cai-menor-nivel-quatro-meses-temor-demanda/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1516199423456-1f1e91b06f25?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "Zbynek Burival / Unsplash",
+    "foto_link": "https://unsplash.com/photos/oil-pump-jack-silhouette-against-red-sunset-GrmwVnVSSdU",
+    "slug": "petroleo-petroleo-fecha-no-menor-valor-desde-agosto"
+  },
+  {
+    "data": "2026-12-16",
+    "setor": "petroleo",
+    "titulo": "Petrobras recebe R$ 9,7 bi de subvenção a combustíveis",
+    "resumo": "A Petrobras informou que recebeu R$ 9,7 bilhões em novas parcelas da subvenção federal aos combustíveis. Foram R$ 8,647 bilhões pelo diesel e R$ 1,078 bilhão pela gasolina. No ano, o total recebido pela empresa com diesel, gasolina e gás de cozinha chega a cerca de R$ 28 bilhões.",
+    "explicacao": "A subvenção é um pagamento do governo a quem produz ou importa combustível, criado para amortecer a alta do petróleo com a guerra no Oriente Médio. A parcela do diesel se refere às vendas entre 1º de julho e 26 de setembro, com valor de R$ 1,12 por litro. A da gasolina usa R$ 0,44 por litro e cobre períodos de maio, agosto e setembro.\n\nAinda falta pagar a subvenção em vigor do diesel, de R$ 2,12 por litro, que tem um crédito de R$ 15,4 bilhões aberto por medida provisória. Segundo levantamento da eixos, a Petrobras ficou com 87% dos recursos liberados até 30 de novembro. Não há calendário definido para a retirada dos incentivos.",
+    "destaque": "R$ 9,7 bi",
+    "legenda": "em novas parcelas de subvenção ao diesel e à gasolina",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/petroleo-e-gas/petrobras-recebe-mais-r-97-bilhoes-em-subsidios-ao-diesel-e-a-gasolina/"
+      },
+      {
+        "nome": "InfoMoney (Estadão Conteúdo)",
+        "url": "https://www.infomoney.com.br/mercados/petrobras-recebe-r-97-bilhoes-de-programas-de-subvencao-ao-diesel-e-gasolina/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1629241290025-6bb716261f5f?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "Erik Mclean / Unsplash",
+    "foto_link": "https://unsplash.com/photos/person-fueling-car-at-gas-station-VtHK0R6sARg",
+    "slug": "petroleo-petrobras-recebe-r-9-7-bi-de-subvencao-a-combustiveis"
+  },
+  {
+    "data": "2026-12-16",
+    "setor": "luz",
+    "titulo": "Aneel vota tarifa de Itaipu 27,7% menor para 2027",
+    "resumo": "A Agência Nacional de Energia Elétrica (Aneel) marcou para esta quarta-feira (16) a decisão sobre a tarifa provisória da energia de Itaipu em 2027. A relatora, Agnes da Costa, votou por reduzir o valor de US$ 17,66 para US$ 12,76 por quilowatt por mês, queda de 27,7%.",
+    "explicacao": "As distribuidoras do Sul, do Sudeste e do Centro-Oeste são obrigadas a comprar energia de Itaipu, por isso a tarifa entra nos custos delas. O valor é provisório porque Brasil e Paraguai ainda não concluíram a revisão do Anexo C do tratado, que define as condições financeiras da usina.\n\nO entendimento de 2024 entre os dois países manteve o valor até o fim de 2026. A partir de 2027, a previsão é que a tarifa cubra apenas os custos de operação. A Aneel deve analisar o tema de novo quando o conselho de Itaipu aprovar o custo definitivo. As fontes não informam quanto a mudança representaria na conta de luz.",
+    "destaque": "−27,7%",
+    "legenda": "é a redução proposta para a tarifa de Itaipu em 2027",
+    "fontes": [
+      {
+        "nome": "Agência iNFRA",
+        "url": "https://agenciainfra.com/blog/aneel-decide-sobre-tarifa-de-itaipu-na-quarta-16-e-relatora-vota-por-reducao/"
+      },
+      {
+        "nome": "A Crítica (Agência Estado)",
+        "url": "https://acritica.net/economia/aneel-area-tecnica-tarifa-itaipu-2027-27-7-menor/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1705747894609-6a7d17a8cfb7?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "Tahamie Farooqui / Unsplash",
+    "foto_link": "https://unsplash.com/photos/a-large-dam-with-water-pouring-out-of-it-kMHBf1h4pU8",
+    "slug": "luz-aneel-vota-tarifa-de-itaipu-27-7-menor-para-2027"
+  },
+  {
+    "data": "2026-12-16",
+    "setor": "renovaveis",
+    "titulo": "Senado aprova crédito mais barato para inovação até 2030",
+    "resumo": "O Senado aprovou na terça-feira (15) o projeto que prorroga de 2026 para 2030 a regra que barateia o dinheiro usado pelo BNDES em linhas de inovação e digitalização. O texto, que já tinha passado pela Câmara, segue para sanção presidencial.",
+    "explicacao": "O dinheiro vem do Fundo de Amparo ao Trabalhador (FAT), que repassa recursos ao BNDES. Nessas linhas, o banco remunera o fundo pela Taxa Referencial, a TR, em vez da TLP, a taxa de longo prazo, que é mais alta. O projeto também eleva de 1,5% para 2,5% a parcela do saldo do FAT que pode ser usada assim.\n\nDesde 2023, o programa BNDES Mais Inovação aprovou R$ 30,93 bilhões em 6.853 operações, segundo o parecer do projeto. No setor de energia, a linha já apoiou projetos de baterias, terras raras e uso de etanol em motores a diesel.",
+    "destaque": "2030",
+    "legenda": "é o novo prazo da regra para o crédito à inovação",
+    "fontes": [
+      {
+        "nome": "Agência Senado",
+        "url": "https://www12.senado.leg.br/noticias/materias/2026/12/15/aprovada-prorrogacao-de-regra-que-facilita-financiamentos-a-inovacao-pelo-bndes"
+      },
+      {
+        "nome": "Atlas Público",
+        "url": "https://atlaspublico.com.br/senado/noticias/senado-aprova-limite-de-2-5pct-sobre-recursos-do-fat-111308"
+      },
+      {
+        "nome": "PT no Senado",
+        "url": "https://ptnosenado.org.br/senado-aprova-prorrogacao-ate-2030-de-regra-que-facilita-financiamento-a-inovacao-pelo-bndes/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1581091007718-0c50d599bfd0?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "ThisisEngineering / Unsplash",
+    "foto_link": "https://unsplash.com/photos/microscope-with-petri-dish-in-laboratory-bcqDxjddPGk",
+    "slug": "renovaveis-senado-aprova-credito-mais-barato-para-inovacao-ate-2030"
+  },
+  {
+    "data": "2026-12-16",
+    "setor": "hidrogenio",
+    "titulo": "Projeto de metanol verde no Maranhão faz audiência na sexta",
+    "resumo": "A H2X, controlada pela Nexsolar, apresenta na sexta-feira (18) em Bacabeira (MA) o estudo ambiental de uma fábrica de metanol feito com hidrogênio verde. O projeto prevê 150 megawatts de eletrólise e cerca de 109,5 mil toneladas por ano, com operação estimada para 2029.",
+    "explicacao": "Na eletrólise, a eletricidade separa a água em hidrogênio e oxigênio. O hidrogênio seria combinado com gás carbônico da produção de etanol e de resíduos de babaçu e açaí para formar o metanol, usado na fabricação de biodiesel. O Brasil importa cerca de 1,1 milhão de toneladas de metanol fóssil por ano, segundo a eixos.\n\nA fábrica ficaria em uma zona de processamento de exportação, área com regras próprias para empresas exportadoras. A empresa participa de um leilão na Alemanha que subsidia combustíveis feitos com hidrogênio e acompanha o primeiro leilão brasileiro de incentivos ao setor, ainda sem consulta pública. A decisão final de investimento é esperada para o primeiro trimestre de 2027, e a licença ambiental não foi emitida.",
+    "destaque": "150 MW",
+    "legenda": "de eletrólise previstos na fábrica de Bacabeira",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/newsletters/dialogos-da-transicao/projeto-de-e-metanol-no-maranhao-disputa-mercado-europeu-e-mira-biodiesel-brasileiro/"
+      },
+      {
+        "nome": "BiodieselBR",
+        "url": "https://www.biodieselbr.com/noticias/usinas/insumo/projeto-de-e-metanol-no-maranhao-avanca-para-fase-de-licenciamento-ambiental"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1758978911880-5e50cf2c9988?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "Luo Jin Hong / Unsplash",
+    "foto_link": "https://unsplash.com/photos/industrial-stainless-steel-tanks-in-a-long-hallway-clLHgqSV3Pw",
+    "slug": "hidrogenio-projeto-de-metanol-verde-no-maranhao-faz-audiencia-na-sexta"
+  },
+  {
+    "data": "2026-12-16",
+    "setor": "petroleo",
+    "titulo": "Goldman Sachs prevê pico do petróleo no Brasil em 2028",
+    "resumo": "O banco Goldman Sachs projeta que a produção de petróleo do Brasil cresça 16% em 2026 e 10% em 2027, chegue ao pico por volta de 2028 e depois se estabilize. O relatório foi noticiado na quinta-feira (10).",
+    "explicacao": "O crescimento próximo vem de plataformas novas no pré-sal da Bacia de Santos, como a P-80, a P-82 e a P-83. Na Bacia de Campos, mais antiga, o banco estima queda média de 4% ao ano entre 2027 e 2031.\n\nA conta não inclui projetos de revitalização que ainda dependem de contrato, como os de Albacora e Marlim. Para o prazo mais longo, o banco aponta a Margem Equatorial e a Bacia de Pelotas como áreas que podem compensar o declínio. São projeções, sujeitas a mudança conforme investimentos e descobertas.",
+    "destaque": "2028",
+    "legenda": "é quando a produção brasileira chegaria ao pico, segundo o banco",
+    "fontes": [
+      {
+        "nome": "InfoMoney",
+        "url": "https://www.infomoney.com.br/mercados/producao-de-petroleo-no-brasil-pode-atingir-pico-em-2028-preve-goldman-sachs/"
+      },
+      {
+        "nome": "BPMoney",
+        "url": "https://bpmoney.com.br/mercado/commodities/producao-petroleo-brasil-pico-2028-goldman-sachs/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1779906913183-61b34b096667?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "Julia Taubitz / Unsplash",
+    "foto_link": "https://unsplash.com/photos/offshore-oil-rig-in-rough-black-and-white-ocean-kSRgiubbwJw",
+    "slug": "petroleo-goldman-sachs-preve-pico-do-petroleo-no-brasil-em-2028"
+  },
+  {
     "data": "2026-12-13",
     "setor": "gas",
     "titulo": "Projeto de R$ 12 bi quer usar gás argentino para fazer ureia",

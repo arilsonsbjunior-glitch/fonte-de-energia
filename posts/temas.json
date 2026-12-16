@@ -522,5 +522,47 @@
         "Prazo em que a AIE diz que os estoques mundiais podem ser recompostos"
       ]
     ]
+  },
+  {
+    "data": "2026-12-16",
+    "titulo": "O recorde do pré-sal e a volta de um campo antigo",
+    "autor": "Arilson Júnior",
+    "capa_numero": "1,3 mi b/d",
+    "capa_texto": "foi a produção média de Búzios na segunda-feira (14). No mesmo dia, a Petrobras anunciou a volta de Albacora, na Bacia de Campos, e o Goldman Sachs projeta o pico da produção brasileira por volta de 2028.",
+    "noticias": [
+      {
+        "slug": "petroleo-buzios-passa-de-1-3-milhao-de-barris-por-dia",
+        "numero": "1,3 mi b/d",
+        "legenda": "de produção média no campo de Búzios",
+        "texto": "O recorde veio com plataformas acima da capacidade nominal. A P-78 chegou a 212 mil barris por dia em 30 de novembro, contra 180 mil previstos no projeto."
+      },
+      {
+        "slug": "petroleo-petrobras-volta-a-produzir-em-albacora-na-bacia-de-campos",
+        "numero": "30 mil b/d",
+        "legenda": "é o acréscimo mínimo esperado em Albacora",
+        "texto": "A P-25 e a P-31 estavam a caminho do descomissionamento. A Petrobras prevê cerca de US$ 400 milhões para estender a vida útil das duas plataformas."
+      },
+      {
+        "slug": "petroleo-goldman-sachs-preve-pico-do-petroleo-no-brasil-em-2028",
+        "numero": "2028",
+        "legenda": "é o pico projetado pelo Goldman Sachs",
+        "texto": "O banco prevê alta de 10% na produção do país em 2027 e queda média de 4% ao ano na Bacia de Campos entre 2027 e 2031. A conta não inclui revitalizações sem contrato."
+      }
+    ],
+    "leitura": "O pré-sal da Bacia de Santos sustenta o crescimento da produção nos próximos anos. Recuperar campos maduros, como Albacora, pode ajudar a compensar o declínio da Bacia de Campos depois desse período.",
+    "acompanhar": [
+      [
+        "2027",
+        "Entrada prevista da P-80, da P-82 e da P-83 em Búzios"
+      ],
+      [
+        "Por volta de 2028",
+        "Pico da produção brasileira, na projeção do Goldman Sachs"
+      ],
+      [
+        "2031",
+        "Primeiro óleo previsto da P-88, em Albacora"
+      ]
+    ]
   }
 ]
