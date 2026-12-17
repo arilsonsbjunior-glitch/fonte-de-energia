@@ -564,5 +564,47 @@
         "Primeiro óleo previsto da P-88, em Albacora"
       ]
     ]
+  },
+  {
+    "data": "2026-12-17",
+    "titulo": "O petróleo e o caixa do governo em três decisões",
+    "autor": "Arilson Júnior",
+    "capa_numero": "12%",
+    "capa_texto": "é o imposto sobre a exportação de petróleo bruto, mantido na quarta-feira (16) por até 60 dias. Na mesma semana, a União leva 5 milhões de barris a leilão e a ANP aprova os estudos de quatro blocos no pré-sal.",
+    "noticias": [
+      {
+        "slug": "petroleo-governo-prorroga-imposto-de-12-sobre-petroleo-exportado",
+        "numero": "12%",
+        "legenda": "de imposto sobre o petróleo bruto exportado",
+        "texto": "A cobrança acabaria em 31 de dezembro e foi mantida por até 60 dias. O imposto foi criado em março para compensar a redução de tributos sobre o diesel."
+      },
+      {
+        "slug": "petroleo-uniao-leiloa-5-milhoes-de-barris-do-pre-sal-nesta-quinta",
+        "numero": "5 mi",
+        "legenda": "de barris da União em leilão na quinta-feira (17)",
+        "texto": "A PPSA oferta cinco lotes de 1 milhão de barris, quatro de Búzios e um de Bacalhau, com carregamento entre o fim de janeiro e a primeira quinzena de fevereiro."
+      },
+      {
+        "slug": "petroleo-anp-aprova-estudos-de-quatro-novos-blocos-no-pre-sal",
+        "numero": "17,3 bi",
+        "legenda": "de barris equivalentes estimados no subsolo",
+        "texto": "A ANP aprovou os estudos de quatro blocos na Bacia de Campos. O volume não desconta os riscos da exploração, e só uma parte poderia ser retirada."
+      }
+    ],
+    "leitura": "O imposto gera receita imediata, o leilão vende um petróleo que já está em produção e os blocos são uma possibilidade de longo prazo. Se forem licitados, os quatro blocos seguirão o regime de partilha, o mesmo que dá à União o óleo vendido pela PPSA.",
+    "acompanhar": [
+      [
+        "17 de dezembro",
+        "Leilão da PPSA, às 13h"
+      ],
+      [
+        "31 de dezembro",
+        "Fim do prazo anterior do imposto de exportação"
+      ],
+      [
+        "Sem data definida",
+        "Avaliação dos quatro blocos pelo Ministério de Minas e Energia"
+      ]
+    ]
   }
 ]
