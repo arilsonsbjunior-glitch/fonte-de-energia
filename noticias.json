@@ -1,5 +1,113 @@
 [
   {
+    "data": "2026-12-18",
+    "setor": "luz",
+    "titulo": "Aneel aprova R$ 56,4 bi de encargo na conta de luz em 2027",
+    "resumo": "A Agência Nacional de Energia Elétrica (Aneel) aprovou na quarta-feira (16) o orçamento de 2027 da Conta de Desenvolvimento Energético (CDE), de R$ 56,4 bilhões, R$ 3,8 bilhões acima de 2026. É o primeiro ano com teto de despesas: R$ 47,8 bilhões serão pagos pelos consumidores em geral e R$ 7,6 bilhões pelos próprios beneficiários.",
+    "explicacao": "A CDE é o principal encargo cobrado na conta de luz e financia políticas do setor elétrico, como a Tarifa Social, os descontos dados às fontes incentivadas e a geração térmica nos sistemas isolados, regiões que não estão ligadas à rede nacional. A parte que passa do teto será cobrada por um novo encargo, o Encargo Complementar de Recursos (ECR), pago por geradores e consumidores de fontes incentivadas e por quem tem geração distribuída, como painéis solares em telhados.\n\nO teto foi criado por lei aprovada em 2025. Segundo as estimativas divulgadas, o efeito da CDE na tarifa de baixa tensão cai 0,71% no Sul, no Sudeste e no Centro-Oeste e sobe 0,67% no Norte e no Nordeste. Esses números consideram só o encargo e não equivalem ao reajuste de cada distribuidora.",
+    "destaque": "R$ 56,4 bi",
+    "legenda": "é o orçamento da CDE para 2027",
+    "fontes": [
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/infra/aneel-aprova-r-564-bilhoes-para-subsidios-a-energia-em-2027/"
+      },
+      {
+        "nome": "Terra (Reuters)",
+        "url": "https://www.terra.com.br/economia/principal-encargo-na-conta-de-luz-alcancara-r564-bi-em-2027-mas-com-teto-de-despesas,ef43da5c737eece41ffbc17d5d62409airy8fchh.html"
+      },
+      {
+        "nome": "Canal Energia",
+        "url": "https://www.canalenergia.com.br/noticias/53363188/aneel-aprova-por-unanimidade-o-orcamento-da-cde-e-a-tarifa-provisoria-de-itaipu"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1648888509397-f5b2c72a564f?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "Yana Petkova / Unsplash",
+    "foto_link": "https://unsplash.com/photos/the-sun-is-setting-over-a-field-with-power-lines-FUYuOdykp6Q",
+    "slug": "luz-aneel-aprova-r-56-4-bi-de-encargo-na-conta-de-luz-em-2027"
+  },
+  {
+    "data": "2026-12-18",
+    "setor": "renovaveis",
+    "titulo": "ANP aprova regras do combustível sustentável de aviação",
+    "resumo": "A diretoria da Agência Nacional do Petróleo (ANP) aprovou por unanimidade, na quarta-feira (16), as regras para certificar o combustível sustentável de aviação (SAF) e emitir o Certificado de Sustentabilidade do SAF (CS-SAF). A norma regulamenta o ProBioQAV, programa da Lei do Combustível do Futuro.",
+    "explicacao": "A partir de 2027, as companhias aéreas brasileiras terão de reduzir as emissões dos voos domésticos, começando em 1% e chegando a 10% em 2037. O cálculo considera o ciclo de vida do combustível, da matéria-prima à queima, e compara o resultado com uma referência fóssil de 89 gramas de CO2 equivalente por megajoule, a mesma usada pelo Corsia, programa de carbono da aviação internacional.\n\nO programa permite separar a compra do combustível físico do seu atributo ambiental, registrado no certificado. A ANP recebeu 680 contribuições de 42 agentes do setor durante a consulta pública. As normas complementares tinham prazo até 18 de dezembro para sair no Diário Oficial da União.",
+    "destaque": "10%",
+    "legenda": "é a meta de redução de emissões dos voos domésticos em 2037",
+    "fontes": [
+      {
+        "nome": "Agência iNFRA",
+        "url": "https://agenciainfra.com/blog/anp-aprova-norma-que-incentiva-o-uso-do-combustivel-sustentavel-de-aviacao/"
+      },
+      {
+        "nome": "Canal Rural (Estadão Conteúdo)",
+        "url": "https://www.canalrural.com.br/politica/anp-aprova-regras-para-certificacao-do-combustivel-sustentavel-de-aviacao/"
+      },
+      {
+        "nome": "Agência Gov",
+        "url": "https://agenciagov.ebc.com.br/noticias/202608/programa-de-combustivel-sustentavel-de-aviacao-e-regulamentado"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1671756251742-32f55cda598f?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "H. Kamran / Unsplash",
+    "foto_link": "https://unsplash.com/photos/an-airplane-is-parked-on-the-tarmac-at-an-airport-p7dbY5mwmtY",
+    "slug": "renovaveis-anp-aprova-regras-do-combustivel-sustentavel-de-aviacao"
+  },
+  {
+    "data": "2026-12-18",
+    "setor": "luz",
+    "titulo": "Aneel estende até 2028 programa de resposta da demanda",
+    "resumo": "A diretoria da Aneel aprovou na quarta-feira (16) a vigência até 31 de dezembro de 2028 do programa de resposta da demanda. Ele permite contratar com antecedência a redução do consumo de energia nos horários em que o sistema elétrico fica mais pressionado.",
+    "explicacao": "Os participantes recebem um valor fixo por ficarem disponíveis para reduzir o consumo quando forem chamados e um valor variável pela redução que de fato entregam. O Operador Nacional do Sistema Elétrico (ONS) aciona as reduções e a Câmara de Comercialização de Energia Elétrica (CCEE) mede o resultado.\n\nO programa foi criado em 2017 para que consumidores industriais pudessem reduzir a demanda de forma voluntária e remunerada, como alternativa ao acionamento de usinas térmicas. A prorrogação veio na mesma semana em que o país registrou recorde de demanda por energia com o calor.",
+    "destaque": "2028",
+    "legenda": "é o novo prazo do programa de resposta da demanda",
+    "fontes": [
+      {
+        "nome": "eixos (Estadão Conteúdo)",
+        "url": "https://eixos.com.br/energia-eletrica/aneel-prorroga-ate-fim-de-2028-programa-que-permite-contratar-reducao-de-demanda-por-energia/"
+      },
+      {
+        "nome": "Jornal do Comércio",
+        "url": "https://www.jornaldocomercio.com/economia/2026/12/1274387-aneel-prorroga-ate-fim-de-2028-programa-que-permite-contratar-reducao-de-demanda-por-energia.html"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1654703680091-010855f522e8?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "Siddharth Govindan / Unsplash",
+    "foto_link": "https://unsplash.com/photos/a-room-filled-with-lots-of-machines-and-lights-Cr8aKbdQJsw",
+    "slug": "luz-aneel-estende-ate-2028-programa-de-resposta-da-demanda"
+  },
+  {
+    "data": "2026-12-18",
+    "setor": "luz",
+    "titulo": "MME abre consulta sobre o cálculo do carbono da rede elétrica",
+    "resumo": "O Ministério de Minas e Energia (MME) abriu na quarta-feira (16) consulta pública sobre a portaria que define como coletar, calcular e publicar os fatores de emissão de CO2 do Sistema Interligado Nacional. As contribuições vão até 4 de janeiro de 2027.",
+    "explicacao": "Os fatores de emissão são a referência técnica para calcular quanto gás de efeito estufa um projeto renovável ou de eficiência energética evita. Eles são usados em inventários de emissões de empresas e em projetos do mercado de carbono.\n\nPela proposta, a portaria será assinada em conjunto com o Ministério da Ciência, Tecnologia e Inovação (MCTI). O ONS coleta os dados e faz o cálculo, e o MCTI faz a verificação técnica e a publicação oficial. A consulta também trata da coleta de dados dos sistemas isolados.",
+    "destaque": "4/1",
+    "legenda": "é o último dia para enviar contribuições à consulta",
+    "fontes": [
+      {
+        "nome": "Agência iNFRA",
+        "url": "https://agenciainfra.com/blog/mme-abre-consulta-sobre-fatores-de-emissao-de-co%e2%82%82-no-setor-eletrico/"
+      },
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/energia-eletrica/mme-abre-consulta-publica-sobre-calculo-dos-fatores-de-emissao-de-co%E2%82%82-do-sistema-eletrico/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1765493532700-b80f296d2749?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "Alexey / Unsplash",
+    "foto_link": "https://unsplash.com/photos/smoke-billowing-from-a-factory-chimney-against-a-clear-sky-S5EZvXpcRk0",
+    "slug": "luz-mme-abre-consulta-sobre-o-calculo-do-carbono-da-rede-eletrica"
+  },
+  {
     "data": "2026-12-17",
     "setor": "petroleo",
     "titulo": "Governo prorroga imposto de 12% sobre petróleo exportado",

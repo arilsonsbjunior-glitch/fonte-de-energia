@@ -606,5 +606,47 @@
         "Avaliação dos quatro blocos pelo Ministério de Minas e Energia"
       ]
     ]
+  },
+  {
+    "data": "2026-12-18",
+    "titulo": "As réguas do carbono que o Brasil está criando",
+    "autor": "Arilson Júnior",
+    "capa_numero": "89",
+    "capa_texto": "gramas de CO2 equivalente por megajoule é a referência fóssil fixada pela ANP para o combustível sustentável de aviação. Na mesma semana, o governo abriu consulta sobre o carbono da rede elétrica e a Petrobras anunciou uma pesquisa de SAF com resíduo agrícola.",
+    "noticias": [
+      {
+        "slug": "renovaveis-anp-aprova-regras-do-combustivel-sustentavel-de-aviacao",
+        "numero": "10%",
+        "legenda": "de redução de emissões nos voos domésticos em 2037",
+        "texto": "A ANP aprovou as regras para certificar o SAF e emitir o CS-SAF. A meta das companhias aéreas começa em 1% em 2027, e o certificado separa o atributo ambiental do combustível físico."
+      },
+      {
+        "slug": "luz-mme-abre-consulta-sobre-o-calculo-do-carbono-da-rede-eletrica",
+        "numero": "4/1",
+        "legenda": "é o prazo da consulta sobre os fatores de emissão",
+        "texto": "O MME quer definir como o ONS calcula e o MCTI publica os fatores de emissão de CO2 da rede, usados para medir quanto um projeto renovável ou de eficiência evita."
+      },
+      {
+        "slug": "renovaveis-petrobras-poe-r-30-mi-em-pesquisa-de-combustivel-de-aviao",
+        "numero": "R$ 30 mi",
+        "legenda": "para pesquisar SAF a partir de resíduo agrícola",
+        "texto": "O projeto SAFira, coordenado pelo CNPEM com universidades e uma empresa, vai usar enzimas e microrganismos para transformar resíduos como o bagaço de cana em óleo para refinaria."
+      }
+    ],
+    "leitura": "As três notícias tratam de medir emissão. A regra da ANP e os fatores de emissão da rede criam a referência para calcular quanto carbono um combustível ou um projeto evita, e é essa referência que permite emitir certificados e créditos. A pesquisa do SAFira mostra a tecnologia que pode usar essa régua mais adiante.",
+    "acompanhar": [
+      [
+        "18 de dezembro",
+        "Prazo para as normas do ProBioQAV saírem no Diário Oficial"
+      ],
+      [
+        "4 de janeiro de 2027",
+        "Fim da consulta sobre os fatores de emissão da rede"
+      ],
+      [
+        "2027",
+        "Início da meta de redução de emissões na aviação doméstica"
+      ]
+    ]
   }
 ]
