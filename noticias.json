@@ -1,5 +1,121 @@
 [
   {
+    "data": "2026-12-19",
+    "setor": "gas",
+    "titulo": "ANP forma maioria para o gas release, e vista adia decisão",
+    "resumo": "Quatro dos cinco diretores da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) anteciparam votos a favor do gas release, programa que obriga a Petrobras a ofertar volumes de gás em leilões. Na sexta-feira (18), o diretor-geral, Artur Watt, pediu vista e a decisão foi adiada.",
+    "explicacao": "O gas release é um programa de desconcentração do mercado de gás natural. Em 2025, a Petrobras respondeu por 59% da comercialização no mercado que a ANP usa como referência, a venda no atacado pela malha de gasodutos sem contar as termelétricas. Pelo programa, ela teria de vender em leilões anuais parte do gás que comercializa, sem incluir a produção própria nem o gás natural liquefeito importado, com preço mínimo definido pela ANP.\n\nWatt quer ouvir o Conselho Administrativo de Defesa Econômica (Cade) e o Ministério da Fazenda antes de votar, e a Petrobras, que é contra o programa, chegou a ameaçar ir à Justiça. Na mesma reunião, a diretoria suspendeu a decisão sobre as tarifas de transporte dos gasodutos para 2027, e a sessão continua na segunda-feira (21).",
+    "destaque": "4 de 5",
+    "legenda": "diretores da ANP anteciparam voto a favor",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/gas-natural/mercado-de-gas/anp-forma-maioria-para-aprovar-gas-release-vista-de-watt-adia-decisao/"
+      },
+      {
+        "nome": "Jornal do Comércio",
+        "url": "https://jornaldocomercio.com/economia/2026/12/1274640-anp-tem-maioria-para-reduzir-poder-da-petrobras-no-gas-mas-pedido-de-vista-adia-decisao.html"
+      },
+      {
+        "nome": "eixos (Cade e Fazenda)",
+        "url": "https://eixos.com.br/politica/cade-e-fazenda-levam-quatro-meses-para-nao-opinar-sobre-o-gas-release"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/36794533/pexels-photo-36794533.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/industrial-gas-pipeline-at-cement-factory-in-saudi-arabia-36794533/",
+    "slug": "gas-anp-forma-maioria-para-o-gas-release-e-vista-adia-decisao"
+  },
+  {
+    "data": "2026-12-19",
+    "setor": "luz",
+    "titulo": "Conta de luz subiu 9,3% em média em 2026, diz Aneel",
+    "resumo": "A Agência Nacional de Energia Elétrica (Aneel) estimou em 9,3% o aumento médio das tarifas em 2026, segundo a quarta edição do boletim InfoTarifas, divulgada na sexta-feira (18). O índice fica acima das projeções de inflação para o ano, de 5,2% pelo IPCA e de 6,8% pelo IGP-M.",
+    "explicacao": "A maior parte da alta veio dos componentes financeiros, ajustes que cobram diferenças entre o custo previsto e o custo real de períodos anteriores, com 4,6 pontos percentuais. Depois vêm os encargos setoriais, com 1,6 ponto, e a compra de energia, com 1,1 ponto. Segundo a Aneel, a Conta de Desenvolvimento Energético (CDE), que financia subsídios do setor, e a parcela ligada à geração distribuída tiveram efeito de 1,4% na tarifa.\n\nO número seria maior sem a repactuação do Uso do Bem Público (UBP), pagamento feito por hidrelétricas, que levou a uma redução média de 2% nas tarifas das distribuidoras das regiões atendidas pela Sudam e pela Sudene. O índice é uma média nacional e não equivale ao reajuste de cada distribuidora.",
+    "destaque": "9,3%",
+    "legenda": "de aumento médio nas tarifas de energia em 2026",
+    "fontes": [
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/infra/conta-de-luz-sobe-93-em-2026-quase-o-dobro-da-inflacao-aponta-aneel/"
+      },
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/energia-eletrica/tarifa-de-energia-sobe-93-em-2026-e-fica-acima-da-inflacao-pressionada-pela-cde/"
+      },
+      {
+        "nome": "Canal Energia",
+        "url": "https://www.canalenergia.com.br/noticias/53363298/tarifas-tem-aumento-medio-de-93-em-2026"
+      },
+      {
+        "nome": "Diário do Grande ABC",
+        "url": "https://www.dgabc.com.br/Noticia/4375240/aneel-aumento-tarifario-medio-de-2026-foi-estimado-em-9-3-com-impacto-de-subsidios"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/14270010/pexels-photo-14270010.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/black-and-white-photo-of-electric-lines-14270010/",
+    "slug": "luz-conta-de-luz-subiu-9-3-em-media-em-2026-diz-aneel"
+  },
+  {
+    "data": "2026-12-19",
+    "setor": "luz",
+    "titulo": "Câmara aprova dividir custo das baterias com consumidores",
+    "resumo": "A Câmara dos Deputados aprovou na quarta-feira (16) o texto original do projeto de lei 3.716/2026, que tira dos geradores a responsabilidade exclusiva pelo custo das baterias contratadas como reserva de capacidade. Com a mudança, o custo passa a ser dividido entre os consumidores dos mercados livre e regulado. O texto segue para o Senado.",
+    "explicacao": "O leilão de reserva de capacidade em baterias contrata potência de novos sistemas de armazenamento, remunerada pela disponibilidade, para dar mais segurança à rede. A reforma do setor elétrico de 2025 colocou esse custo apenas nos geradores. O autor do projeto, o deputado Arnaldo Jardim, argumenta que as baterias beneficiam todo o sistema e que os geradores repassariam o custo ao preço da energia.\n\nO texto original foi votado depois que um destaque do partido Novo, com apoio do governo, derrubou por 245 votos a 206 o substitutivo do relator Danilo Forte. A versão do relator incluía outros temas, como a ampliação do ressarcimento a usinas por cortes de geração determinados pelo Operador Nacional do Sistema Elétrico (ONS).",
+    "destaque": "245 a 206",
+    "legenda": "votos para levar ao plenário o texto original",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/energia-eletrica/com-apoio-do-governo-camara-reduz-pl-das-baterias-a-divisao-do-custo-das-baterias/"
+      },
+      {
+        "nome": "Canal Solar",
+        "url": "https://canalsolar.com.br/camara-rateio-baterias-pl-senado/"
+      },
+      {
+        "nome": "O Setor Elétrico",
+        "url": "https://www.osetoreletrico.com.br/camara-aprova-projeto-que-preve-compartilhamento-dos-custos-de-armazenamento-de-energia-em-baterias/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/698485/pexels-photo-698485.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/close-up-photo-of-batteries-698485/",
+    "slug": "luz-camara-aprova-dividir-custo-das-baterias-com-consumidores"
+  },
+  {
+    "data": "2026-12-19",
+    "setor": "petroleo",
+    "titulo": "Petrobras vence terceira arbitragem movida por minoritários",
+    "resumo": "A Petrobras informou na sexta-feira (18) que recebeu a terceira sentença arbitral final favorável em processos na Câmara de Arbitragem do Mercado (CAM) da B3. O caso foi aberto por acionistas minoritários que pediam indenização por perdas atribuídas a falhas na divulgação de informações.",
+    "explicacao": "Arbitragem é uma forma de resolver conflitos fora da Justiça comum, em que um tribunal escolhido pelas partes dá a decisão. Nesse caso, o tribunal afastou a responsabilidade da companhia pelas perdas alegadas, com base na lei das sociedades anônimas e na jurisprudência.\n\nOs procedimentos são sigilosos e outros seguem em andamento. A Petrobras disse que vai continuar se defendendo e que vai informar o mercado sobre fatos relevantes.",
+    "destaque": "3ª",
+    "legenda": "sentença arbitral final favorável à Petrobras",
+    "fontes": [
+      {
+        "nome": "Petrobras (comunicado à SEC)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001119639/000129281426005582/pbr20261218_6k.htm"
+      },
+      {
+        "nome": "TipRanks",
+        "url": "https://www.tipranks.com/news/company-announcements/petrobras-receives-third-final-favorable-arbitration-award-on-dec-18-2026"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/6077422/pexels-photo-6077422.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/person-holding-a-gavel-6077422/",
+    "slug": "petroleo-petrobras-vence-terceira-arbitragem-movida-por-minoritarios"
+  },
+  {
     "data": "2026-12-18",
     "setor": "luz",
     "titulo": "Aneel aprova R$ 56,4 bi de encargo na conta de luz em 2027",
