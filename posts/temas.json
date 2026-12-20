@@ -648,5 +648,47 @@
         "Início da meta de redução de emissões na aviação doméstica"
       ]
     ]
+  },
+  {
+    "data": "2026-12-20",
+    "titulo": "As três decisões do gás que ficaram para 2027",
+    "autor": "Arilson Júnior",
+    "capa_numero": "39%",
+    "capa_texto": "era a alta proposta na tarifa da TBG, dona do gasoduto Bolívia-Brasil, na rota Corumbá–SP2. A ANP suspendeu a reunião, adiou o gas release e o Congresso abriu o Fundo Clima para o gás com biometano.",
+    "noticias": [
+      {
+        "slug": "gas-tarifa-do-gasbol-trava-reuniao-da-anp-que-volta-na-segunda",
+        "numero": "39,35%",
+        "legenda": "de alta proposta na tarifa da TBG para 2027",
+        "texto": "O voto do diretor-geral sobre investimentos aprovados sob condição travou a revisão das tarifas de transporte de gás. A reunião continua na segunda-feira (21), às 10h."
+      },
+      {
+        "slug": "gas-anp-forma-maioria-para-o-gas-release-e-vista-adia-decisao",
+        "numero": "4 de 5",
+        "legenda": "diretores da ANP anteciparam voto a favor",
+        "texto": "O gas release obriga a Petrobras a vender em leilões parte do gás que comercializa. O pedido de vista do diretor-geral adiou a decisão para depois de pelo menos 30 dias."
+      },
+      {
+        "slug": "gas-congresso-abre-fundo-clima-para-gas-com-biometano",
+        "numero": "LDO 2027",
+        "legenda": "inclui o gás com biometano no Fundo Clima",
+        "texto": "Projetos de transporte com gás natural e biometano certificado poderão ser financiados pelo fundo, com foco em caminhões e ônibus. O trecho depende da sanção presidencial."
+      }
+    ],
+    "leitura": "As três notícias tratam do custo do gás em pontas diferentes. A tarifa define quanto custa transportar, o gas release mexe em quem vende e o Fundo Clima abre uma fonte de financiamento para quem usa. Duas dessas decisões ficaram em aberto na virada do ano.",
+    "acompanhar": [
+      [
+        "21 de dezembro",
+        "ANP retoma a reunião sobre as tarifas de transporte de gás de 2027"
+      ],
+      [
+        "22 de janeiro de 2027",
+        "Próxima reunião da diretoria da ANP"
+      ],
+      [
+        "Sanção da LDO 2027",
+        "Presidente decide sobre o trecho do gás no Fundo Clima"
+      ]
+    ]
   }
 ]

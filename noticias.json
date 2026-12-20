@@ -1,5 +1,171 @@
 [
   {
+    "data": "2026-12-20",
+    "setor": "gas",
+    "titulo": "Tarifa do Gasbol trava reunião da ANP, que volta na segunda",
+    "resumo": "A diretoria da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) suspendeu na sexta-feira (18) a reunião que revisava as tarifas de transporte de gás para 2027. A proposta da área técnica previa alta de 39,35% na tarifa da TBG, dona do gasoduto Bolívia-Brasil, na rota Corumbá–SP2. A reunião continua na segunda-feira (21), às 10h.",
+    "explicacao": "A tarifa de transporte é o valor que as transportadoras cobram para levar o gás pelos gasodutos, e ela entra no preço final do gás. Na rota Corumbá–SP2, a proposta subia a tarifa da TBG de R$ 8,7 para R$ 12,1 por milhão de BTU, a unidade de energia usada no mercado de gás. Para a NTS e a TAG, a proposta era manter os parâmetros de 2025 em janeiro e fevereiro.\n\nOs diretores acompanhavam o relator, Pietro Mendes, até o voto do diretor-geral, Artur Watt, que defendeu incluir na tarifa do ciclo 2026–2030 investimentos aprovados sob condição. A TBG e a acionista Fluxys pedem que a remuneração da obra comece nos desembolsos, enquanto a resolução 991 da ANP prevê o início depois da autorização de operação. Mendes chegou a propor retirar o tema de pauta.",
+    "destaque": "39,35%",
+    "legenda": "de alta proposta na tarifa da TBG na rota Corumbá–SP2",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/gas-natural/anp-suspende-reuniao-apos-impasse-em-tarifa-de-transporte-de-gas/"
+      },
+      {
+        "nome": "Agência iNFRA",
+        "url": "https://agenciainfra.com/blog/diretoria-da-anp-suspende-reuniao-e-retoma-pauta-na-segunda-feira/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1744113627248-8c9ba859be91?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "Gez Xavier Mansfield / Unsplash",
+    "foto_link": "https://unsplash.com/photos/pipes-and-valves-are-visible-in-this-industrial-image-P9igDaOnlJ0",
+    "slug": "gas-tarifa-do-gasbol-trava-reuniao-da-anp-que-volta-na-segunda"
+  },
+  {
+    "data": "2026-12-20",
+    "setor": "luz",
+    "titulo": "ONS prevê carga de energia 6,2% maior em dezembro",
+    "resumo": "O Operador Nacional do Sistema Elétrico (ONS) elevou para 6,2% a previsão de crescimento da carga de energia em dezembro, na comparação com dezembro de 2025, para 89.490 megawatts médios. Uma semana antes, a projeção era de 4,6%. No Nordeste, a alta prevista é de 19%.",
+    "explicacao": "A carga é a quantidade de energia que o sistema precisa entregar para atender o consumo. Pelo boletim da semana de 19 a 25 de dezembro, a previsão é de alta de 10,7% no Norte, 3,3% no Sudeste/Centro-Oeste e 0,5% no Sul, além dos 19% no Nordeste.\n\nOs reservatórios do Sudeste/Centro-Oeste, que concentram a maior parte do armazenamento, devem terminar o mês com 56,5% da capacidade. No Sul, a previsão é de 86,8%, no Nordeste de 55,3% e no Norte de 43%. O diretor-geral do ONS, Marcio Rea, disse que as projeções estão de acordo com o volume de chuva previsto para o fim de 2026.",
+    "destaque": "6,2%",
+    "legenda": "de alta prevista na carga de energia de dezembro",
+    "fontes": [
+      {
+        "nome": "Reuters (Investing.com)",
+        "url": "https://br.investing.com/news/commodities-news/ons-eleva-previsao-para-carga-de-energia-no-brasil-em-dezembro-2157733"
+      },
+      {
+        "nome": "Canal Energia",
+        "url": "https://www.canalenergia.com.br/noticias/53363311/ons-carga-do-sin-devera-terminar-dezembro-com-aumento-de-62"
+      },
+      {
+        "nome": "Paranoá Energia",
+        "url": "https://www.paranoaenergia.com.br/manchete/2026/12/20/carga-no-nordeste-tem-forte-expectativa-de-crescimento-de-19-diz-ons/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/236089/pexels-photo-236089.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/236089/",
+    "slug": "luz-ons-preve-carga-de-energia-6-2-maior-em-dezembro"
+  },
+  {
+    "data": "2026-12-20",
+    "setor": "petroleo",
+    "titulo": "Brent sobe 6,19% na semana e volta aos US$ 90",
+    "resumo": "O petróleo Brent para fevereiro fechou a sexta-feira (18) em alta de 0,40%, a US$ 90,02 o barril, e acumulou ganho de cerca de 6,19% na semana. O WTI, referência nos Estados Unidos, caiu 0,27% no dia, para US$ 80,69, e subiu cerca de 4,8% na semana.",
+    "explicacao": "A alta veio com o aumento dos ataques a navios comerciais no Golfo Pérsico e no Mar Negro. Na sexta, um petroleiro ligado à Arábia Saudita ainda pegava fogo no Golfo de Áden, perto de Djibuti. O ministro das Relações Exteriores da Alemanha, Johann Wadephul, atribuiu os ataques à Rússia, ao Irã e aos rebeldes houthis.\n\nO banco JPMorgan avaliou que fatores macroeconômicos, em especial o Federal Reserve (Fed), o banco central americano, podem ter pesado mais no movimento do que uma mudança no equilíbrio entre oferta e demanda. O Brent é a principal referência internacional de preço do petróleo.",
+    "destaque": "US$ 90,02",
+    "legenda": "foi o fechamento do Brent na sexta-feira",
+    "fontes": [
+      {
+        "nome": "Canal Rural (Estadão Conteúdo)",
+        "url": "https://www.canalrural.com.br/economia/brent-fecha-acima-de-us-90-e-acumula-alta-de-619-na-semana/"
+      },
+      {
+        "nome": "Jornal do Comércio",
+        "url": "https://www.jornaldocomercio.com/economia/2026/12/1274612-petroleo-fecha-misto-mas-brent-avanca-6-na-semana-com-fluxos-do-oriente-medio-ameacados.html"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1768754599378-29ed13dec846?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "Vladimir Pazmino / Unsplash",
+    "foto_link": "https://unsplash.com/photos/JUQnQUeM_v4",
+    "slug": "petroleo-brent-sobe-6-19-na-semana-e-volta-aos-us-90"
+  },
+  {
+    "data": "2026-12-20",
+    "setor": "luz",
+    "titulo": "WEG vence Prêmio Finep com projeto de célula de bateria",
+    "resumo": "A WEG venceu o Prêmio Finep de Inovação 2026 na categoria de bioeconomia, descarbonização, transição e segurança energéticas, com um projeto de células de bateria de íon-lítio. A cerimônia foi na quinta-feira (17), em Brasília. O projeto recebeu R$ 4,5 milhões em subvenção econômica da Financiadora de Estudos e Projetos (Finep).",
+    "explicacao": "O projeto premiado desenvolve células de bateria de íon-lítio e os processos industriais para produzi-las no Brasil, com um laboratório e uma minifábrica para células prismáticas de alta potência. Hoje essas células são importadas, e a empresa aponta a baixa disponibilidade de baterias de lítio como um obstáculo para projetos de armazenamento de energia.\n\nA subvenção econômica é um recurso não reembolsável, ou seja, a empresa não devolve o dinheiro, mas precisa aplicá-lo no projeto aprovado. A Finep é uma empresa pública ligada ao Ministério da Ciência, Tecnologia e Inovação (MCTI), e, segundo a coluna da NSC Total, o recurso veio da chamada Inovações Radicais Setor Elétrico.",
+    "destaque": "R$ 4,5 mi",
+    "legenda": "em subvenção da Finep para o projeto da WEG",
+    "fontes": [
+      {
+        "nome": "NSC Total",
+        "url": "https://www.nsctotal.com.br/colunista/estela-benetti/gigante-weg-vence-o-premio-finep-de-inovacao-com-projeto-estrategico-de-baterias"
+      },
+      {
+        "nome": "Petronotícias",
+        "url": "https://petronoticias.com.br/a-finep-vai-divulgar-ainda-hoje-os-nomes-escolhidos-para-ficar-com-o-premio-inovacao-2026/"
+      },
+      {
+        "nome": "Click Petróleo e Gás",
+        "url": "https://clickpetroleoegas.com.br/premio-finep-de-inovacao-2026-premia-projetos-em-dez-categorias-de-bioeconomia-e-saude-a-defesa-e-transformacao-digital-mhbb01"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1783614368820-3aa128c89855?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "Ashes Sitoula / Unsplash",
+    "foto_link": "https://unsplash.com/photos/rows-of-golden-topped-batteries-with-circular-symbols-X-L_8P0Zggg",
+    "slug": "luz-weg-vence-premio-finep-com-projeto-de-celula-de-bateria"
+  },
+  {
+    "data": "2026-12-20",
+    "setor": "gas",
+    "titulo": "Congresso abre Fundo Clima para gás com biometano",
+    "resumo": "O Congresso aprovou na quinta-feira (17) a Lei de Diretrizes Orçamentárias (LDO) de 2027, que inclui entre as diretrizes do Fundo Clima projetos que usem gás natural com biometano certificado. A prioridade é a descarbonização do transporte, com foco em cargas pesadas e ônibus. O texto vai à sanção presidencial.",
+    "explicacao": "O Fundo Clima financia projetos ligados à redução de emissões e à adaptação às mudanças climáticas. A inclusão do gás foi feita pelo relator da LDO, o senador Eduardo Gomes, e foi articulada pela associação das distribuidoras de gás canalizado, a Abegás.\n\nA diretriz não reserva dinheiro para o segmento, apenas permite que esses projetos disputem os recursos do fundo. O presidente pode sancionar ou vetar esse trecho, e uma proposta parecida sobre o gás já enfrentou resistência do Ministério do Meio Ambiente no debate do programa Paten.",
+    "destaque": "LDO 2027",
+    "legenda": "inclui gás com biometano nas diretrizes do Fundo Clima",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/newsletters/dialogos-da-transicao/gas-no-fundo-clima-pl-das-baterias-e-a-reta-final-do-saf/"
+      },
+      {
+        "nome": "eixos (relatório da LDO)",
+        "url": "https://eixos.com.br/gas-natural/mercado-de-gas/congresso-abre-caminho-para-gas-no-transporte-ter-apoio-do-fundo-clima/"
+      },
+      {
+        "nome": "Abegás",
+        "url": "https://www.abegas.org.br/arquivos/103267"
+      },
+      {
+        "nome": "Agência Câmara",
+        "url": "https://www.camara.leg.br/noticias/1331308-congresso-aprova-os-projetos-da-ldo-e-do-orcamento-de-2027"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1761789083764-cb5e1c0ee4e0?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "Selena Jiménez / Unsplash",
+    "foto_link": "https://unsplash.com/photos/bus-passes-classical-building-with-large-columns-JAF26C0ebTI",
+    "slug": "gas-congresso-abre-fundo-clima-para-gas-com-biometano"
+  },
+  {
+    "data": "2026-12-20",
+    "setor": "petroleo",
+    "titulo": "Mancha de óleo deve chegar ao litoral sul da Paraíba",
+    "resumo": "O Ministério do Meio Ambiente informou na sexta-feira (18) que uma mancha de óleo identificada por satélite deve atingir o litoral sul da Paraíba, provavelmente no fim de semana. Cerca de cinco toneladas de óleo já foram recolhidas em Pitimbu, o ponto mais afetado.",
+    "explicacao": "Segundo o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama), a mancha monitorada desde 4 de dezembro tinha 4,5 quilômetros de extensão e se dividiu em partes menores. Também houve registros no Rio Grande do Norte e em Pernambuco. A Marinha coletou amostras de duas das 30 embarcações que passaram pela região, mas diz que não há indício de que elas sejam responsáveis.\n\nO grupo formado por Ibama, Marinha e Agência Nacional do Petróleo (ANP) avaliou que, por enquanto, não é preciso acionar o Plano Nacional de Contingência. A ANP informou que não recebeu comunicado de incidente ligado à mancha, e a origem do óleo ainda é apurada.",
+    "destaque": "5 t",
+    "legenda": "de óleo recolhidas em Pitimbu, na Paraíba",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/politica/meio-ambiente/mancha-de-oleo-de-45-km-vai-atingir-o-litoral-da-paraiba-no-final-de-semana/"
+      },
+      {
+        "nome": "Agência Brasil (via Brasil de Fato)",
+        "url": "https://www.brasildefato.com.br/2026/12/18/novas-manchas-de-oleo-devem-chegar-ao-litoral-da-paraiba/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1720993314582-8b90809d28b2?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "Rafael Macedo / Unsplash",
+    "foto_link": "https://unsplash.com/photos/6PjPvwWsO1g",
+    "slug": "petroleo-mancha-de-oleo-deve-chegar-ao-litoral-sul-da-paraiba"
+  },
+  {
     "data": "2026-12-19",
     "setor": "gas",
     "titulo": "ANP forma maioria para o gas release, e vista adia decisão",
