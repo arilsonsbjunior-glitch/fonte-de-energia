@@ -1,5 +1,138 @@
 [
   {
+    "data": "2026-12-21",
+    "setor": "luz",
+    "titulo": "ONS prepara corte automático de 3 GW de minigeração",
+    "resumo": "O Operador Nacional do Sistema Elétrico (ONS) concluiu o relatório do Esquema Regional de Alívio de Geração (Erag), que vai permitir cortar de forma automática a minigeração distribuída em situações de excesso de geração. O esquema abrange 3 gigawatts (GW) de capacidade instalada em 15 distribuidoras e deve estar implantado até 31 de março de 2027.",
+    "explicacao": "Geração distribuída é a energia produzida perto de onde é consumida e ligada à rede das distribuidoras, como os painéis solares em telhados e terrenos. O Erag trata da minigeração, a faixa de maior porte dessa modalidade, e vai atuar em três estágios automáticos em situações excepcionais, quando o excesso de geração elevar de forma sustentada a frequência do Sistema Interligado Nacional (SIN).\n\nAs distribuidoras têm até 15 de janeiro de 2027 para enviar ao ONS seus planos de ação e informar os montantes já implantados. Para o diretor-geral do ONS, Marcio Rea, o esquema é mais um avanço na adaptação do sistema elétrico às mudanças da matriz.",
+    "destaque": "3 GW",
+    "legenda": "de minigeração distribuída no esquema de corte automático",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/energia-eletrica/ons-define-diretrizes-para-corte-automatico-de-geracao-distribuida/"
+      },
+      {
+        "nome": "Agência iNFRA",
+        "url": "https://agenciainfra.com/blog/ons-preve-mecanismo-para-corte-de-3-gw-de-gd-solar-ate-marco-de-2027/"
+      },
+      {
+        "nome": "Canal Solar",
+        "url": "https://canalsolar.com.br/ons-regras-corte-automatico-minigeracao-distribuida/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/12224996/pexels-photo-12224996.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/solar-panels-installed-on-roofs-12224996/",
+    "slug": "luz-ons-prepara-corte-automatico-de-3-gw-de-minigeracao"
+  },
+  {
+    "data": "2026-12-21",
+    "setor": "petroleo",
+    "titulo": "Subsídio de R$ 2,12 ao diesel vence no fim de dezembro",
+    "resumo": "A subvenção federal de R$ 2,12 por litro de diesel, paga a produtores e importadores, vence no fim de dezembro, e até o dia 14 não havia confirmação de nova prorrogação. A corrida para importar enquanto o subsídio vale pode deixar o mercado com sobra de diesel em janeiro.",
+    "explicacao": "A subvenção é um valor que o governo repassa por litro para conter o preço do diesel. A Associação Brasileira dos Importadores de Combustíveis (Abicom) diz que o mercado está bem abastecido e estima uma sobra de cerca de 800 mil metros cúbicos em janeiro. A Petrobras liberou cotas extras de cerca de 200 mil metros cúbicos para retirada em janeiro.\n\nSegundo a ANP, o diesel S10 custou em média R$ 7,11 por litro nos postos entre 6 e 12 de dezembro, queda de 1,11% em relação à semana anterior. A partir de 1º de fevereiro, a alíquota fixa de ICMS sobre o diesel sobe R$ 0,13 por litro, por decisão do Confaz, o conselho dos secretários estaduais de Fazenda.",
+    "destaque": "R$ 2,12",
+    "legenda": "por litro de subsídio ao diesel, que vence no fim do mês",
+    "fontes": [
+      {
+        "nome": "Agência iNFRA",
+        "url": "https://agenciainfra.com/blog/corrida-por-subsidio-pode-levar-a-excesso-de-diesel-em-janeiro/"
+      },
+      {
+        "nome": "Minaspetro",
+        "url": "https://minaspetro.com.br/diesel-ficara-mais-caro-no-fim-de-dezembro-com-vencimento-de-subsidio-federal/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/14437598/pexels-photo-14437598.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/photo-of-a-fuel-pump-14437598/",
+    "slug": "petroleo-subsidio-de-r-2-12-ao-diesel-vence-no-fim-de-dezembro"
+  },
+  {
+    "data": "2026-12-21",
+    "setor": "luz",
+    "titulo": "Associações pressionam Senado a votar o PL das baterias",
+    "resumo": "Sete associações do setor elétrico enviaram cartas aos senadores pedindo prioridade para o projeto de lei 3.716/2026, o PL das Baterias, aprovado pela Câmara na quarta-feira (16). O texto muda a divisão do custo da contratação de armazenamento de energia. A expectativa é que o Senado só analise o projeto em 2027.",
+    "explicacao": "A Câmara aprovou o texto original do deputado Arnaldo Jardim (Cidadania-SP) e rejeitou a versão do relator, Danilo Forte (PP-CE), que incluía uma compensação ampliada por curtailment, o corte de geração das usinas, e mudanças na tarifa de transmissão. As cartas foram lideradas pela Absae, do setor de armazenamento, com ABEEólica, Abihv, Abrage, Abragel, Absolar e Apine.\n\nNo Senado, Eduardo Braga (MDB-AM), relator da lei de 2025 que reformou o setor elétrico, disse que vai trabalhar pela rejeição do projeto. Os leilões realizados em 2 e 4 de dezembro seguem as regras que estavam em vigor.",
+    "destaque": "7",
+    "legenda": "associações pediram aos senadores prioridade para o PL",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/newsletters/dialogos-da-transicao/renovaveis-pressionam-senado-para-aprovar-pl-das-baterias/"
+      },
+      {
+        "nome": "Agência iNFRA",
+        "url": "https://agenciainfra.com/blog/camara-aprova-pl-das-baterias-sem-curtailment-e-tarifas-de-transmissao/"
+      },
+      {
+        "nome": "Canal Energia",
+        "url": "https://www.canalenergia.com.br/noticias/53363257/associacoes-pedem-a-senadores-prioridade-para-o-pl-das-baterias"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/30440447/pexels-photo-30440447.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/efficient-rooftop-solar-panel-installation-30440447/",
+    "slug": "luz-associacoes-pressionam-senado-a-votar-o-pl-das-baterias"
+  },
+  {
+    "data": "2026-12-21",
+    "setor": "petroleo",
+    "titulo": "Magda se diz disposta a seguir na Petrobras em 2027",
+    "resumo": "A presidente da Petrobras, Magda Chambriard, disse na quarta-feira (16), em evento da Federação das Indústrias do Estado do Rio de Janeiro (Firjan), que está disposta a continuar no comando da estatal a partir de 2027. Ela atribuiu à correção de ineficiências a alta de 37% na produção de petróleo em sua gestão.",
+    "explicacao": "Segundo a executiva, a produção cresceu 37% até setembro de 2026, sendo 30% nos últimos dois anos, e a empresa está agora no que chamou de fase dois da redução de custos. No mesmo evento, ela apresentou o plano de negócios 2027-2031.\n\nMagda também comentou a parceria com a mexicana Pemex. A Petrobras recebeu levantamentos sísmicos do Golfo do México e está verificando e reprocessando os dados, dentro de um memorando de entendimento não vinculante assinado em junho de 2026, com validade inicial de dois anos.",
+    "destaque": "37%",
+    "legenda": "de alta na produção de petróleo na gestão de Magda, até setembro",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/empresas/magda-se-poe-a-disposicao-para-seguir-no-comando-da-petrobras-em-2027/"
+      },
+      {
+        "nome": "Folha de Pernambuco (Estadão Conteúdo)",
+        "url": "https://www.folhape.com.br/economia/enquanto-nao-me-expulsarem-da-empresa-eu-estou-por-aqui-diz/530260/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/3207536/pexels-photo-3207536.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/oil-platfrom-rig-in-the-middle-of-the-ocean-3207536/",
+    "slug": "petroleo-magda-se-diz-disposta-a-seguir-na-petrobras-em-2027"
+  },
+  {
+    "data": "2026-12-21",
+    "setor": "luz",
+    "titulo": "Brasil ganha 15,5% em eficiência energética em 20 anos",
+    "resumo": "O Brasil teve um ganho de 15,5% em eficiência energética entre 2005 e 2025, segundo o Atlas da Eficiência Energética Brasil 2026, da Empresa de Pesquisa Energética (EPE). Os maiores ganhos acumulados vieram do setor residencial e dos transportes.",
+    "explicacao": "Eficiência energética mede quanto de energia é preciso para fazer o mesmo trabalho, como iluminar uma casa ou transportar uma carga. A EPE usa o indicador ODEX, com base 100 em 2005, e calculou ganho de 26,4% no setor residencial, 25,4% nos transportes e cerca de 1,2% na indústria.\n\nO atlas registra que os veículos eletrificados passaram de 395 mil em 2024 para 617 mil em 2025, o equivalente a 0,9% da frota leve de passageiros. Em 2025, os transportes responderam por 34% do consumo de energia do país, e a indústria por 32%.",
+    "destaque": "15,5%",
+    "legenda": "de ganho em eficiência energética entre 2005 e 2025",
+    "fontes": [
+      {
+        "nome": "O Setor Elétrico",
+        "url": "https://www.osetoreletrico.com.br/brasil-registra-ganho-de-155-em-eficiencia-energetica-em-20-anos-aponta-atlas-da-epe/"
+      },
+      {
+        "nome": "Canal Energia",
+        "url": "https://www.canalenergia.com.br/noticias/53363286/brasil-ganha-155-em-eficiencia-energetica-desde-2005-aponta-epe"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/3946153/pexels-photo-3946153.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/white-light-bulbs-on-yellow-surface-3946153/",
+    "slug": "luz-brasil-ganha-15-5-em-eficiencia-energetica-em-20-anos"
+  },
+  {
     "data": "2026-12-20",
     "setor": "gas",
     "titulo": "Tarifa do Gasbol trava reunião da ANP, que volta na segunda",
