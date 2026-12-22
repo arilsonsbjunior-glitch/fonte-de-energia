@@ -690,5 +690,47 @@
         "Presidente decide sobre o trecho do gás no Fundo Clima"
       ]
     ]
+  },
+  {
+    "data": "2026-12-22",
+    "titulo": "O dinheiro da energia saiu das usinas e foi para a rede",
+    "autor": "Arilson Júnior",
+    "capa_numero": "55%",
+    "capa_texto": "do investimento do setor elétrico foi para transmissão e distribuição em 2025, contra 30% em 2010. A EPE somou cerca de R$ 1,6 trilhão investidos entre 2010 e 2025.",
+    "noticias": [
+      {
+        "slug": "luz-redes-ja-recebem-55-do-investimento-do-setor-eletrico",
+        "numero": "24%",
+        "legenda": "do investimento anual foi para grandes usinas em 2025",
+        "texto": "Em 2010 eram 66%. A energia solar somou R$ 281 bilhões no período e passou a eólica, com R$ 232 bilhões, puxada pelos painéis em casas e empresas."
+      },
+      {
+        "slug": "luz-governo-prorroga-por-30-anos-duas-hidreletricas-da-cemig",
+        "numero": "1.702 MW",
+        "legenda": "nas duas hidrelétricas da Cemig com concessão prorrogada",
+        "texto": "O Ministério de Minas e Energia prorrogou por 30 anos as concessões de Emborcação e Nova Ponte, no Triângulo Mineiro. Os novos prazos começam em 2027."
+      },
+      {
+        "slug": "renovaveis-governo-envia-a-casa-civil-decreto-das-eolicas-no-mar",
+        "numero": "1 declaração",
+        "legenda": "substitui as autorizações separadas de cada órgão",
+        "texto": "A minuta do decreto das eólicas offshore dá à Aneel a cessão das áreas marítimas da União e cria a Declaração de Interferência Prévia, emitida pelo MME."
+      }
+    ],
+    "leitura": "As três notícias mostram o setor elétrico mudando de fase. O investimento migrou das grandes usinas para as redes, as hidrelétricas existentes ganham mais 30 anos de operação e a próxima fronteira de geração, o vento no mar, ainda espera o decreto que define as regras.",
+    "acompanhar": [
+      [
+        "Sem data definida",
+        "Edição do decreto das eólicas offshore pela Presidência"
+      ],
+      [
+        "28 de maio de 2027",
+        "Começa o novo prazo da concessão de Emborcação"
+      ],
+      [
+        "15 de agosto de 2027",
+        "Começa o novo prazo da concessão de Nova Ponte"
+      ]
+    ]
   }
 ]

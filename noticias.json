@@ -1,5 +1,146 @@
 [
   {
+    "data": "2026-12-22",
+    "setor": "gas",
+    "titulo": "ANP mantém tarifas de 2026 dos gasodutos até março",
+    "resumo": "A diretoria da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) decidiu nesta segunda-feira (21), por unanimidade, adiar a revisão das tarifas da TBG, dona do Gasoduto Bolívia-Brasil (Gasbol), e das transportadoras GOM e TSB. De 1º de janeiro a 31 de março de 2027 valem as tarifas de 2026, sem novo reajuste, regra que também se aplica à NTS e à TAG.",
+    "explicacao": "A tarifa de transporte é o valor pago para levar o gás pelos gasodutos até distribuidoras e indústrias. A proposta em discussão previa alta de 39% em 2027 na tarifa do trecho entre Corumbá (MS) e São Paulo, e o impasse veio de questionamentos do diretor-geral, Artur Watt, sobre quando os investimentos das transportadoras entram na base de ativos usada no cálculo da tarifa.\n\nO relator, diretor Pietro Mendes, pediu à área técnica que reavalie o tema, inclusive a possibilidade de alongar a curva de depreciação dos ativos para suavizar os aumentos. A NTS e a TAG entram na regra transitória porque têm recursos administrativos pendentes. A próxima reunião da diretoria está marcada para 22 de janeiro, quando deve ser concluída a votação do gas release.",
+    "destaque": "3 meses",
+    "legenda": "de tarifas de 2026 mantidas nos gasodutos, até 31 de março",
+    "fontes": [
+      {
+        "nome": "Agência iNFRA",
+        "url": "https://agenciainfra.com/blog/anp-adia-revisao-tarifaria-da-tbg-apos-questionamentos-de-artur-watt/"
+      },
+      {
+        "nome": "Petronotícias",
+        "url": "https://petronoticias.com.br/apos-impasse-na-ultima-reuniao-anp-aprova-tarifa-transitoria-para-gasodutos-ate-marco/"
+      },
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/newsletters/newsletter-gas-week/o-ano-que-nao-terminou-para-a-agenda-do-gas-natural-na-anp/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/8581897/pexels-photo-8581897.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/close-up-photo-of-steel-pipes-8581897/",
+    "slug": "gas-anp-mantem-tarifas-de-2026-dos-gasodutos-ate-marco"
+  },
+  {
+    "data": "2026-12-22",
+    "setor": "luz",
+    "titulo": "Redes já recebem 55% do investimento do setor elétrico",
+    "resumo": "Levantamento da Empresa de Pesquisa Energética (EPE) divulgado nesta segunda-feira (21) mostra que o setor elétrico investiu cerca de R$ 1,6 trilhão entre 2010 e 2025, em valores reais. A fatia das redes de transmissão e distribuição subiu de 30% do investimento anual em 2010 para 55% em 2025, enquanto a das grandes usinas caiu de 66% para 24%.",
+    "explicacao": "A energia solar somou R$ 281 bilhões no período e passou a eólica, com R$ 232 bilhões, puxada pela geração distribuída, os painéis instalados em casas e empresas. Essa modalidade chegou a 26% do investimento total em 2022 e ficou em 19% em 2025. Na transmissão, a média anual passou de R$ 11,5 bilhões entre 2010 e 2017 para R$ 21 bilhões entre 2018 e 2025.\n\nPara o presidente da EPE, Thiago Prado, o planejamento precisa se antecipar a novas cargas que consomem muita energia, como data centers e a eletromobilidade, já que um data center pode ficar pronto antes da linha que vai atendê-lo. Ele defende um conjunto de soluções para dar flexibilidade ao sistema no fim da tarde, e não apenas baterias.",
+    "destaque": "55%",
+    "legenda": "do investimento do setor elétrico foi para as redes em 2025",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/energia-eletrica/investimentos-no-setor-eletrico-somam-r-16-trilhao-em-16-anos-e-migram-de-grandes-usinas-para-redes-e-geracao-distribuida/"
+      },
+      {
+        "nome": "Reuters (via Terra)",
+        "url": "https://www.terra.com.br/economia/solar-supera-eolica-em-investimentos-em-geracao-no-brasil-nos-ultimos-15-anos,989f2411819d8de0aa2c25cc9ed662bbyviv9b2u.html"
+      },
+      {
+        "nome": "CanalEnergia",
+        "url": "https://www.canalenergia.com.br/noticias/53363391/redes-concentram-55-dos-investimentos-do-setor-eletrico-aponta-epe"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/9452569/pexels-photo-9452569.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/photo-of-transmission-lines-9452569/",
+    "slug": "luz-redes-ja-recebem-55-do-investimento-do-setor-eletrico"
+  },
+  {
+    "data": "2026-12-22",
+    "setor": "renovaveis",
+    "titulo": "Governo envia à Casa Civil decreto das eólicas no mar",
+    "resumo": "O Ministério de Minas e Energia (MME) enviou nesta segunda-feira (21) à Casa Civil a minuta do decreto que regulamenta a Lei 15.097/2025, o marco legal das eólicas offshore, usinas de vento instaladas no mar. A proposta dá à Agência Nacional de Energia Elétrica (Aneel) a competência para conceder o uso de áreas marítimas da União e cria uma consulta única aos órgãos envolvidos.",
+    "explicacao": "Pela minuta, o MME emite uma Declaração de Interferência Prévia (DIP), e a Aneel colhe ao mesmo tempo os pareceres de órgãos de defesa, navegação, meio ambiente, pesca, petróleo e gás, portos e outras áreas. A falta de resposta de um órgão sem impedimento legal fica registrada na declaração e não interrompe o processo por si só.\n\nAs áreas poderão ser oferecidas de duas formas: por oferta permanente, a partir do interesse das empresas, ou por oferta planejada, com análise de atratividade submetida ao Conselho Nacional de Política Energética (CNPE) antes da licitação. A cessão da área é só uma etapa, porque o projeto ainda precisa de licenciamento ambiental e de autorização da Aneel para gerar energia. O texto depende da edição do decreto, ainda sem data.",
+    "destaque": "2025",
+    "legenda": "foi o ano da lei das eólicas no mar, que agora ganha proposta de decreto",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/eolica/proposta-de-decreto-das-eolicas-offshore-cria-declaracao-unica-e-simplifica-outorgas/"
+      },
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/infra/governo-envia-a-casa-civil-decreto-para-regulamentar-eolicas-em-alto-mar/"
+      },
+      {
+        "nome": "Petronotícias",
+        "url": "https://petronoticias.com.br/ministerio-de-minas-e-energia-encaminha-regulamentacao-das-eolicas-offshore-a-casa-civil/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/11001079/pexels-photo-11001079.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/wind-turbines-in-the-sea-11001079/",
+    "slug": "renovaveis-governo-envia-a-casa-civil-decreto-das-eolicas-no-mar"
+  },
+  {
+    "data": "2026-12-22",
+    "setor": "luz",
+    "titulo": "Governo prorroga por 30 anos duas hidrelétricas da Cemig",
+    "resumo": "O Ministério de Minas e Energia prorrogou por 30 anos as concessões das usinas de Emborcação, oficialmente Theodomiro Carneiro Santiago, e Nova Ponte, da Cemig, no Triângulo Mineiro. O despacho é de 19 de dezembro e foi publicado no Diário Oficial da União nesta segunda-feira (21). Juntas, as usinas somam 1.702 megawatts (MW).",
+    "explicacao": "Emborcação tem 1.192 MW e Nova Ponte, 510 MW. Os novos prazos contam a partir de 28 de maio de 2027, para Emborcação, e de 15 de agosto de 2027, para Nova Ponte, com base na Lei 12.783/2013. A mudança de regime vale na assinatura de um termo aditivo ao contrato de concessão ou nessas datas, o que vier por último.\n\nA Agência Nacional de Energia Elétrica (Aneel) havia recomendado a prorrogação em junho. Em agosto, a hidrelétrica de Sá Carvalho, também da Cemig, já tinha tido a concessão prorrogada por 30 anos.",
+    "destaque": "1.702 MW",
+    "legenda": "somam as duas usinas da Cemig com concessão prorrogada",
+    "fontes": [
+      {
+        "nome": "Atlas Público (fato relevante da Cemig)",
+        "url": "https://atlaspublico.com.br/cvm/noticias/mme-prorroga-por-30-anos-as-concessoes-das-usinas-113589"
+      },
+      {
+        "nome": "Reuters (via Terra)",
+        "url": "https://www.terra.com.br/economia/cemig-diz-que-concessoes-de-theodomiro-carneiro-santiago-e-nova-ponte-foram-prorrogadas-por-30-anos,c1e70974b062aae926071c5960500fddau3yuelp.html"
+      },
+      {
+        "nome": "O Tempo",
+        "url": "https://www.otempo.com.br/economia/2026/12/21/governo-prorroga-concessao-de-duas-hidreletricas-da-cemig-veja-quais"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/14594593/pexels-photo-14594593.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/aerial-view-of-the-water-dam-in-vacha-reservoir-bulgaria-14594593/",
+    "slug": "luz-governo-prorroga-por-30-anos-duas-hidreletricas-da-cemig"
+  },
+  {
+    "data": "2026-12-22",
+    "setor": "petroleo",
+    "titulo": "Brent fecha a US$ 90,61 com ataques a navios no Golfo",
+    "resumo": "O petróleo Brent, referência internacional, fechou nesta segunda-feira (21) a US$ 90,61 o barril, alta de 0,66%, depois de ficar em queda durante parte do pregão. O mercado pesou a expectativa de sobra de oferta em 2027 contra ataques a navios-tanque no Oriente Médio e ataques dos houthis, grupo armado do Iêmen, a instalações de petróleo e gás da Arábia Saudita.",
+    "explicacao": "Segundo o UKMTO, centro britânico que monitora a navegação na região, ao menos três navios foram atingidos por projéteis perto da costa de Omã e do Estreito de Ormuz na segunda-feira. Na semana anterior, o barril chegou a operar abaixo de US$ 85, o menor nível desde agosto.\n\nNo ano, o Brent acumula alta de quase 49%, segundo a Reuters. Goldman Sachs e Bank of America projetam o barril perto de US$ 80 no ano que vem, e analistas citados pela agência apontam a incerteza no transporte, mais do que a falta de petróleo, como o fator que sustenta o preço.",
+    "destaque": "US$ 90,61",
+    "legenda": "o barril de Brent no fechamento de segunda-feira",
+    "fontes": [
+      {
+        "nome": "Reuters (via Investing.com)",
+        "url": "https://br.investing.com/news/commodities-news/petroleo-fecha-em-alta-com-ataques-no-oriente-medio-se-sobrepondo-a-preocupacoes-com-excesso-de-oferta-2159144"
+      },
+      {
+        "nome": "EFE (via Gazeta do Povo)",
+        "url": "https://www.gazetadopovo.com.br/economia/por-que-o-barril-de-petroleo-insiste-em-rondar-os-us-90-em-meio-a-ataques-no-oriente-medio/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/41071398/pexels-photo-41071398.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/oil-tanker-ship-navigating-calm-waters-41071398/",
+    "slug": "petroleo-brent-fecha-a-us-90-61-com-ataques-a-navios-no-golfo"
+  },
+  {
     "data": "2026-12-21",
     "setor": "luz",
     "titulo": "ONS prepara corte automático de 3 GW de minigeração",
