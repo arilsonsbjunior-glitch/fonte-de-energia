@@ -1,5 +1,150 @@
 [
   {
+    "data": "2026-12-23",
+    "setor": "petroleo",
+    "titulo": "Petrobras dá mais seis meses à estratégia de preço do diesel",
+    "resumo": "A Petrobras aprovou, em caráter excepcional e temporário, estender por até seis meses o período de apuração da sua estratégia comercial de diesel e gasolina referente a 2026, que agora pode ir até 30 de junho de 2027. A empresa informou que a medida, por si só, não representa reajuste nos preços.",
+    "explicacao": "A estratégia comercial foi aprovada em maio de 2023, no lugar da paridade de importação, e se baseia no custo das alternativas de fornecimento que o cliente tem e no valor marginal para a Petrobras. O resultado de cada combustível é apurado com valores acumulados desde 1º de janeiro de 2026, com verificações mensais, e a apuração pode ser encerrada antes para o combustível que atingir o seu parâmetro de comparação.\n\nNo fato relevante divulgado na terça-feira (22), a empresa justificou a decisão com o choque extraordinário e inédito nos preços internacionais em 2026 e com os riscos geopolíticos. A apuração regular de 2027, feita com a média acumulada de janeiro a dezembro de cada derivado, não muda.",
+    "destaque": "6 meses",
+    "legenda": "a mais para apurar a estratégia de preço de diesel e gasolina de 2026",
+    "fontes": [
+      {
+        "nome": "Petrobras (fato relevante, via SEC)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001119639/000129281426005600/pbr20261222_6k1.htm"
+      },
+      {
+        "nome": "Diário do Grande ABC",
+        "url": "https://www.dgabc.com.br/Noticia/4375963/petrobras-estende-prazo-para-avaliar-defasagem-de-precos-do-diesel-e-da-gasolina"
+      },
+      {
+        "nome": "Suno",
+        "url": "https://www.suno.com.br/noticias/petrobras-petr4-estrategia-precos-combustiveis-novo-diretor/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/11116153/pexels-photo-11116153.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/photo-of-gas-pumps-11116153/",
+    "slug": "petroleo-petrobras-da-mais-seis-meses-a-estrategia-de-preco-do-diesel"
+  },
+  {
+    "data": "2026-12-23",
+    "setor": "hidrogenio",
+    "titulo": "Pecém recebe aval para amônia de baixo carbono de R$ 5,5 bi",
+    "resumo": "O Conselho Nacional das Zonas de Processamento de Exportação (CZPE), ligado ao Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), aprovou na sexta-feira (18) o projeto H2 Cumbuco, da FRV, para produzir amônia de baixo carbono na ZPE do Pecém, no Ceará. O investimento é de R$ 5,5 bilhões, e toda a produção será exportada.",
+    "explicacao": "A amônia do projeto será produzida com hidrogênio obtido por eletrólise, processo que separa a molécula da água usando eletricidade, com energia de fontes renováveis. A Zona de Processamento de Exportação (ZPE) é uma área com regime tributário e cambial especial para empresas que vendem ao exterior.\n\nNa mesma reunião, o conselho autorizou a instalação de dois projetos já aprovados na ZPE de Bacabeira, no Maranhão: R$ 2 bilhões da H2X para e-metanol renovável e hidrogênio verde, e R$ 18,5 bilhões da Hyfarm para ferro-esponja briquetado a quente, o chamado HBI verde. Em novembro, uma reportagem do Diário do Nordeste mostrava que os pré-contratos de hidrogênio verde no Pecém ainda não tinham virado obra.",
+    "destaque": "R$ 5,5 bi",
+    "legenda": "no projeto de amônia de baixo carbono H2 Cumbuco, no Pecém",
+    "fontes": [
+      {
+        "nome": "O Povo",
+        "url": "https://opovo.com.br/noticias/economia/2026/12/22/czpe-aprova-quase-rs-200-bi-em-projetos-para-o-pecem.html"
+      },
+      {
+        "nome": "Broadcast (via Investalk BB)",
+        "url": "https://investalk.bb.com.br/radar/conselho-do-mdic-aprova-projeto-de-hidrogenio-verde-de-r-55-bi-em-pecem-no-ceara"
+      },
+      {
+        "nome": "Notícia e Fatos (com informações do MDIC)",
+        "url": "https://noticiaefatos.com.br/czpe-aprova-projeto-de-r-55-bi-em-hidrogenio-verde-e-autoriza-instalacao-de-empreendimentos-que-somam-r-202-bi/"
+      },
+      {
+        "nome": "Diário do Nordeste",
+        "url": "https://diariodonordeste.verdesmares.com.br/negocios/o-que-se-sabe-sobre-a-multinacional-espanhola-que-vai-investir-r-55-bilhoes-na-zpe-do-pecem-1.3813587"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/10514729/pexels-photo-10514729.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/steel-pipes-and-valves-10514729/",
+    "slug": "hidrogenio-pecem-recebe-aval-para-amonia-de-baixo-carbono-de-r-5-5-bi"
+  },
+  {
+    "data": "2026-12-23",
+    "setor": "renovaveis",
+    "titulo": "Governo abre consulta para exportar energia solar e eólica",
+    "resumo": "O Ministério de Minas e Energia (MME) abriu consulta pública de 45 dias, pela Portaria nº 952, para receber propostas técnicas de exportação de excedentes de energia eólica e solar. As portarias foram divulgadas na segunda-feira (21), junto com a atualização das regras de exportação de energia hidrelétrica.",
+    "explicacao": "Excedente é a energia que as usinas poderiam produzir, mas que fica sem uso porque a rede não consegue escoar ou porque falta consumo naquele momento, fenômeno conhecido como curtailment. A consulta retoma uma discussão aberta em 2020, na Consulta Pública nº 97, e pode servir de base para um futuro pool de exportação, que organizaria a venda dessa energia a países vizinhos.\n\nA Portaria nº 148 atualiza as regras da Energia Vertida Turbinável, a energia da água que passaria pelos vertedouros das hidrelétricas sem gerar eletricidade. A Portaria nº 147 muda uma norma de 2024 para evitar dupla compensação financeira por um mesmo fato gerador, o que afeta termelétricas com contratos de energia de reserva.",
+    "destaque": "45 dias",
+    "legenda": "de consulta para propostas de exportação de energia eólica e solar",
+    "fontes": [
+      {
+        "nome": "Canal Solar",
+        "url": "https://canalsolar.com.br/mme-consulta-publica-exportacao-excedentes-solar-eolica/"
+      },
+      {
+        "nome": "Brasil 247",
+        "url": "https://www.brasil247.com/brasil-sustentavel/governo-lula-avanca-para-exportar-energia-solar-e-eolica-e-evitar-desperdicio/"
+      },
+      {
+        "nome": "Click Petróleo e Gás",
+        "url": "https://clickpetroleoegas.com.br/ministerio-de-minas-e-energia-atualiza-regras-para-exportacao-hidreletrica-e-abre-consulta-sobre-excedentes-eolicos-e-solares-mvncs"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/9800092/pexels-photo-9800092.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/wind-turbines-and-solar-panels-during-daytime-9800092/",
+    "slug": "renovaveis-governo-abre-consulta-para-exportar-energia-solar-e-eolica"
+  },
+  {
+    "data": "2026-12-23",
+    "setor": "petroleo",
+    "titulo": "Brent sobe 3,6% e fecha a US$ 93,90 com ataques no Golfo",
+    "resumo": "O petróleo Brent, referência internacional, subiu US$ 3,29 na terça-feira (22), alta de 3,6%, e fechou a US$ 93,90 o barril. O movimento acompanhou a escalada de ataques a navios petroleiros e a instalações de petróleo no Oriente Médio.",
+    "explicacao": "Pelo menos quatro petroleiros foram atingidos nesta semana perto da costa do Iraque e dos Emirados Árabes Unidos, segundo a Reuters e a agência Interfax. Os houthis, grupo armado do Iêmen, afirmaram ter atacado instalações de petróleo e gás da Arábia Saudita. Na semana anterior, o barril tinha caído ao menor nível desde o início de agosto.\n\nO preço do barril influencia a arrecadação de royalties no Brasil e o custo dos combustíveis importados. Por isso, a oscilação do Brent pesa nas decisões de preço de diesel e gasolina no país.",
+    "destaque": "US$ 93,90",
+    "legenda": "o barril de Brent no fechamento de terça-feira",
+    "fontes": [
+      {
+        "nome": "Reuters (via Terra)",
+        "url": "https://www.terra.com.br/economia/petroleo-fecha-com-alta-de-mais-de-3-com-escalada-dos-ataques-no-oriente-medio,adf610a91a26a93e5f68f757c1dc93b48n1iihe7.html"
+      },
+      {
+        "nome": "Interfax",
+        "url": "https://www.interfax.ru/world/1138354"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/17973960/pexels-photo-17973960.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/oil-rig-platform-on-the-sea-17973960/",
+    "slug": "petroleo-brent-sobe-3-6-e-fecha-a-us-93-90-com-ataques-no-golfo"
+  },
+  {
+    "data": "2026-12-23",
+    "setor": "luz",
+    "titulo": "Data center de R$ 181,7 bi recebe aval para obra no Pecém",
+    "resumo": "O Conselho Nacional das Zonas de Processamento de Exportação autorizou a instalação do data center de hiperescala da Voltalia Energia do Brasil na ZPE do Pecém, no Ceará, com investimento de R$ 181,7 bilhões. Com dois projetos no Maranhão, a autorização de instalação somou R$ 202,2 bilhões na mesma reunião.",
+    "explicacao": "Data center de hiperescala é uma instalação de grande porte que reúne milhares de servidores para serviços de nuvem e consome muita energia elétrica. O projeto prevê 2,3 mil empregos na implantação e 400 na operação.\n\nGrandes consumidores como esse dependem de conexão à rede elétrica, ponto que a Empresa de Pesquisa Energética (EPE) apontou nesta semana como um dos desafios do setor, ao lembrar que um data center pode ficar pronto antes da linha de transmissão que vai atendê-lo.",
+    "destaque": "R$ 181,7 bi",
+    "legenda": "no data center autorizado na ZPE do Pecém",
+    "fontes": [
+      {
+        "nome": "O Povo",
+        "url": "https://mais.opovo.com.br/jornal/economia/2026/12/23/pecem-tera-investimentos-de-quase-rs-200-bi-para-data-center-h2v-e-laminadora.html"
+      },
+      {
+        "nome": "Notícia e Fatos (com informações do MDIC)",
+        "url": "https://noticiaefatos.com.br/czpe-aprova-projeto-de-r-55-bi-em-hidrogenio-verde-e-autoriza-instalacao-de-empreendimentos-que-somam-r-202-bi/"
+      },
+      {
+        "nome": "Diário do Nordeste",
+        "url": "https://diariodonordeste.verdesmares.com.br/negocios/o-que-se-sabe-sobre-a-multinacional-espanhola-que-vai-investir-r-55-bilhoes-na-zpe-do-pecem-1.3813587"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/4508751/pexels-photo-4508751.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/server-racks-on-data-center-4508751/",
+    "slug": "luz-data-center-de-r-181-7-bi-recebe-aval-para-obra-no-pecem"
+  },
+  {
     "data": "2026-12-22",
     "setor": "gas",
     "titulo": "ANP mantém tarifas de 2026 dos gasodutos até março",

@@ -732,5 +732,47 @@
         "Começa o novo prazo da concessão de Nova Ponte"
       ]
     ]
+  },
+  {
+    "data": "2026-12-23",
+    "titulo": "Hidrogênio e data center no Pecém, e a energia que sobra vai para fora",
+    "autor": "Arilson Júnior",
+    "capa_numero": "R$ 202,2 bi",
+    "capa_texto": "em empreendimentos tiveram a instalação autorizada pelo conselho das ZPEs na mesma reunião em que o projeto de amônia de baixo carbono do Pecém foi aprovado.",
+    "noticias": [
+      {
+        "slug": "hidrogenio-pecem-recebe-aval-para-amonia-de-baixo-carbono-de-r-5-5-bi",
+        "numero": "R$ 5,5 bi",
+        "legenda": "no projeto H2 Cumbuco, da FRV, no Pecém",
+        "texto": "A amônia será feita com hidrogênio obtido por eletrólise com energia renovável, e toda a produção será exportada. O projeto foi aprovado pelo CZPE na sexta-feira (18)."
+      },
+      {
+        "slug": "luz-data-center-de-r-181-7-bi-recebe-aval-para-obra-no-pecem",
+        "numero": "R$ 181,7 bi",
+        "legenda": "no data center de hiperescala da Voltalia",
+        "texto": "O projeto prevê 2,3 mil empregos na implantação e 400 na operação. Grandes consumidores como esse dependem de conexão à rede elétrica."
+      },
+      {
+        "slug": "renovaveis-governo-abre-consulta-para-exportar-energia-solar-e-eolica",
+        "numero": "45 dias",
+        "legenda": "de consulta pública sobre exportação de excedentes",
+        "texto": "O Ministério de Minas e Energia quer propostas para exportar a energia eólica e solar que fica sem uso quando a rede não consegue escoar ou falta consumo."
+      }
+    ],
+    "leitura": "O Nordeste reúne energia eólica e solar que às vezes fica sem uso e projetos que precisam de muita eletricidade, como eletrolisadores e data centers. As aprovações desta semana são um passo, e a obra ainda depende de conexão à rede, de compradores e de financiamento.",
+    "acompanhar": [
+      [
+        "Início de fevereiro de 2027",
+        "Fim da consulta do MME sobre exportação de excedentes"
+      ],
+      [
+        "Sem data definida",
+        "Prazos de obra do H2 Cumbuco e do data center da Voltalia"
+      ],
+      [
+        "Sem data definida",
+        "Proposta de pool de exportação de energia renovável"
+      ]
+    ]
   }
 ]
