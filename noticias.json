@@ -1,5 +1,130 @@
 [
   {
+    "data": "2026-12-24",
+    "setor": "petroleo",
+    "titulo": "Petrobras contrata a P-88 para revitalizar Albacora",
+    "resumo": "A Petrobras anunciou na quarta-feira (23) o contrato com a Yinson para construir a P-88, plataforma do tipo FPSO que vai revitalizar o campo de Albacora, na Bacia de Campos. A unidade deve adicionar cerca de 400 milhões de barris de óleo equivalente e tem início de operação previsto para 2031.",
+    "explicacao": "O FPSO é uma plataforma flutuante que produz, armazena e transfere petróleo. A P-88 poderá produzir até 120 mil barris de petróleo por dia e processar até 6 milhões de metros cúbicos de gás natural por dia, com 22 poços interligados, e vai substituir as plataformas P-31 e P-25, que operam hoje no campo.\n\nO projeto inclui o desenvolvimento inicial do reservatório de Forno, no pré-sal, e novas etapas no pós-sal. A contratação foi feita no modelo BOT, em que a Yinson projeta, constrói e opera a unidade nos primeiros seis anos, e a Petrobras informou que a revisão do projeto reduziu em 13% o peso dos módulos de processo, com redução proporcional do investimento.",
+    "destaque": "400 milhões",
+    "legenda": "de barris de óleo equivalente a mais em Albacora",
+    "fontes": [
+      {
+        "nome": "Petrobras (comunicado à SEC)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001119639/000129281426005610/pbr20261223_6k1.htm"
+      },
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/petroleo-e-gas/petrobras-contrata-yinson-para-construir-plataforma-da-revitalizacao-de-albacora/"
+      },
+      {
+        "nome": "CNN Brasil (Reuters)",
+        "url": "https://www.cnnbrasil.com.br/infra/petrobras-assina-contrato-com-a-yinson-para-construcao-de-plataforma-p-88/"
+      }
+    ],
+    "video": "",
+    "foto": "https://images.pexels.com/photos/13199843/pexels-photo-13199843.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Jeff Stapleton / Pexels",
+    "foto_link": "https://www.pexels.com/photo/13199843/",
+    "slug": "petroleo-petrobras-contrata-a-p-88-para-revitalizar-albacora"
+  },
+  {
+    "data": "2026-12-24",
+    "setor": "luz",
+    "titulo": "Aneel mantém bandeira verde na conta de luz de janeiro",
+    "resumo": "A Agência Nacional de Energia Elétrica (Aneel) anunciou na quarta-feira (23) que a bandeira tarifária continua verde em janeiro de 2027, sem cobrança extra na conta de luz. A bandeira verde está em vigor desde outubro.",
+    "explicacao": "As bandeiras tarifárias indicam o custo de gerar energia no mês. Segundo a Aneel, o volume de chuvas e o nível dos reservatórios das hidrelétricas permitem manter a geração sem acionar tantas usinas térmicas, que são mais caras. Na bandeira amarela, o acréscimo seria de R$ 1,885 a cada 100 quilowatts-hora consumidos.\n\nA bandeira verde não reduz a conta, apenas deixa de somar a cobrança adicional. O valor final continua incluindo o consumo, as tarifas de distribuição e transmissão, os encargos do setor e os impostos.",
+    "destaque": "R$ 0",
+    "legenda": "de cobrança extra na conta de luz em janeiro",
+    "fontes": [
+      {
+        "nome": "Metrópoles",
+        "url": "https://www.metropoles.com/brasil/conta-de-luz-aneel-anuncia-bandeira-tarifaria-verde-para-janeiro"
+      },
+      {
+        "nome": "Brasil 247",
+        "url": "https://www.brasil247.com/economia/aneel-define-bandeira-verde-e-conta-de-luz-segue-sem-taxa-extra-em-janeiro/"
+      }
+    ],
+    "video": "",
+    "foto": "https://images.pexels.com/photos/1108572/pexels-photo-1108572.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Singkham / Pexels",
+    "foto_link": "https://www.pexels.com/photo/clear-light-bulb-planter-on-gray-rock-1108572/",
+    "slug": "luz-aneel-mantem-bandeira-verde-na-conta-de-luz-de-janeiro"
+  },
+  {
+    "data": "2026-12-24",
+    "setor": "gas",
+    "titulo": "ANP dá mais um mês à exceção do gás de Mexilhão",
+    "resumo": "A diretoria da Agência Nacional do Petróleo (ANP) aprovou por unanimidade prorrogar até 31 de janeiro de 2027 a autorização especial para a Petrobras processar em Caraguatatuba (SP) o gás do campo de Mexilhão fora da especificação. A empresa tem até 15 de janeiro para dizer se consegue antecipar em dois anos as obras de adequação da unidade.",
+    "explicacao": "O gás de Mexilhão, na Bacia de Santos, chega pela Rota 1 com no mínimo 80% de metano, abaixo dos 85% exigidos pela regra geral. A exceção segue limitada a situações de falta de gás nas Rotas 2 e 3, e a área técnica da ANP tem até 22 de janeiro para propor que a autorização dependa dessas obras.\n\nSegundo o Instituto Brasileiro de Petróleo e Gás (IBP), essa flexibilidade acrescentou cerca de 3 milhões de metros cúbicos por dia entre novembro de 2020 e julho de 2026, perto de 5% da oferta nacional. A ANP rejeitou o cronograma apresentado pela Petrobras, que levava o início da solução definitiva para junho de 2032.",
+    "destaque": "15 de janeiro",
+    "legenda": "é o prazo da Petrobras para o plano de Caraguatatuba",
+    "fontes": [
+      {
+        "nome": "Agência iNFRA",
+        "url": "https://agenciainfra.com/blog/gas-anp-quer-plano-de-adequacao-de-unidade-da-petrobras-em-janeiro/"
+      },
+      {
+        "nome": "Click Petróleo e Gás",
+        "url": "https://clickpetroleoegas.com.br/gas-de-mexilhao-ganha-mais-um-mes-de-excecao-e-anp-cobra-da-petrobras-plano-para-antecipar-obras-em-caraguatatuba-afch"
+      }
+    ],
+    "video": "",
+    "foto": "https://images.pexels.com/photos/13199841/pexels-photo-13199841.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Jeff Stapleton / Pexels",
+    "foto_link": "https://www.pexels.com/photo/13199841/",
+    "slug": "gas-anp-da-mais-um-mes-a-excecao-do-gas-de-mexilhao"
+  },
+  {
+    "data": "2026-12-24",
+    "setor": "gas",
+    "titulo": "Edge vai fornecer gás por 15 anos a térmica em Pernambuco",
+    "resumo": "A Edge, empresa da Compass, e a Aggreko assinaram contrato de 15 anos para o fornecimento exclusivo de gás natural à usina termelétrica Tacaimbó, no Agreste de Pernambuco. O volume contratado é de até 530 mil metros cúbicos por dia, com início previsto para outubro de 2028.",
+    "explicacao": "A Tacaimbó foi contratada no Leilão de Reserva de Capacidade (LRCAP) de março de 2026, em que usinas recebem uma remuneração fixa para ficar disponíveis e gerar quando o sistema elétrico precisar. A Aggreko vai construir, operar e manter a usina e diz investir mais de R$ 400 milhões no projeto.\n\nComo essas térmicas são acionadas conforme a necessidade do sistema, o consumo de gás varia ao longo do tempo. Segundo o presidente da Edge, Demétrio Magalhães, o desafio é criar formas de suprimento que acompanhem esse ritmo de despacho.",
+    "destaque": "530 mil m³",
+    "legenda": "de gás por dia contratados para a térmica Tacaimbó",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/gas-natural/mercado-de-gas/edge-e-aggreko-firmam-contrato-de-15-anos-para-fornecimento-de-gas-a-termica-do-lrcap/"
+      },
+      {
+        "nome": "Cenário Energia",
+        "url": "https://cenarioenergia.com.br/2026/06/12/aggreko-investimento-ute-tacaimbo-leilao-capacidade-2026/"
+      }
+    ],
+    "video": "",
+    "foto": "https://images.pexels.com/photos/3634730/pexels-photo-3634730.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Marcin Jozwiak / Pexels",
+    "foto_link": "https://www.pexels.com/photo/white-smoke-coming-out-from-a-building-3634730/",
+    "slug": "gas-edge-vai-fornecer-gas-por-15-anos-a-termica-em-pernambuco"
+  },
+  {
+    "data": "2026-12-24",
+    "setor": "luz",
+    "titulo": "Lula confirma Rui Costa no Ministério de Minas e Energia",
+    "resumo": "O presidente Luiz Inácio Lula da Silva confirmou na quarta-feira (23) que Rui Costa, senador eleito e ex-chefe da Casa Civil, vai comandar o Ministério de Minas e Energia (MME) a partir de janeiro. Ele substitui Alexandre Silveira, no cargo desde 2023.",
+    "explicacao": "A confirmação veio depois de uma reunião no Palácio da Alvorada que marcou o início formal da transição no ministério. Em vídeo, Lula disse que a troca é uma circunstância política e que ainda vai trabalhar com Silveira, que entregou um livro sobre sua gestão e destacou os programas Gás do Povo e Luz do Povo e a reforma do setor elétrico.\n\nO MME define a política de petróleo, gás, energia elétrica e mineração e acompanha a Petrobras e as agências reguladoras do setor. A mudança chega num momento com decisões pendentes, como o programa de venda de gás da ANP e o projeto de lei das baterias no Senado.",
+    "destaque": "Janeiro",
+    "legenda": "é quando Rui Costa assume o ministério",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/politica/lula-diz-que-ainda-vai-trabalhar-com-silveira-e-atribui-troca-no-mme-a-circunstancia-politica/"
+      },
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/lula-confirma-rui-costa-no-comando-do-ministerio-de-minas-e-energia/"
+      }
+    ],
+    "video": "",
+    "foto": "",
+    "foto_credito": "",
+    "foto_link": "",
+    "arte": "<path d=\"M20 190h170\"/><path d=\"M40 190v-70h50v70M120 190v-70h50v70\"/><path d=\"M30 120h70M110 120h70\"/><path d=\"M65 60a40 22 0 0 1 80 0\"/><path d=\"M105 38v-18\"/><path d=\"M55 140h20M55 160h20M135 140h20M135 160h20\"/>",
+    "slug": "luz-lula-confirma-rui-costa-no-ministerio-de-minas-e-energia"
+  },
+  {
     "data": "2026-12-23",
     "setor": "petroleo",
     "titulo": "Petrobras dá mais seis meses à estratégia de preço do diesel",

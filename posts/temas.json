@@ -774,5 +774,51 @@
         "Proposta de pool de exportação de energia renovável"
       ]
     ]
+  },
+  {
+    "data": "2026-12-24",
+    "titulo": "Plataforma nova, gás fora do padrão e térmica com gás garantido",
+    "autor": "Arilson Júnior",
+    "capa_numero": "400 milhões",
+    "capa_texto": "de barris de óleo equivalente é o que a Petrobras espera adicionar ao campo de Albacora com a P-88, que também vai processar gás natural.",
+    "noticias": [
+      {
+        "slug": "petroleo-petrobras-contrata-a-p-88-para-revitalizar-albacora",
+        "numero": "6 milhões de m³",
+        "legenda": "de gás por dia é a capacidade de processamento da P-88",
+        "texto": "A plataforma vai substituir a P-31 e a P-25 na Bacia de Campos, com 22 poços interligados e início de operação previsto para 2031."
+      },
+      {
+        "slug": "gas-anp-da-mais-um-mes-a-excecao-do-gas-de-mexilhao",
+        "numero": "31 de janeiro",
+        "legenda": "é o novo limite da exceção para o gás de Mexilhão",
+        "texto": "O gás chega com no mínimo 80% de metano, abaixo dos 85% da regra. Segundo o IBP, a flexibilidade acrescentou cerca de 3 milhões de metros cúbicos por dia à oferta."
+      },
+      {
+        "slug": "gas-edge-vai-fornecer-gas-por-15-anos-a-termica-em-pernambuco",
+        "numero": "15 anos",
+        "legenda": "de fornecimento exclusivo de gás à térmica Tacaimbó",
+        "texto": "A usina foi contratada no leilão de reserva de capacidade e deve receber até 530 mil metros cúbicos de gás por dia a partir de outubro de 2028."
+      }
+    ],
+    "leitura": "A oferta de gás nacional depende de plataformas novas e de unidades de tratamento adequadas, enquanto as térmicas contratadas para dar segurança ao sistema precisam de gás disponível quando forem acionadas.",
+    "acompanhar": [
+      [
+        "15 de janeiro de 2027",
+        "Prazo da Petrobras para o plano de obras em Caraguatatuba"
+      ],
+      [
+        "31 de janeiro de 2027",
+        "Fim da exceção para o gás de Mexilhão"
+      ],
+      [
+        "Outubro de 2028",
+        "Início do fornecimento de gás à térmica Tacaimbó"
+      ],
+      [
+        "2031",
+        "Início de operação previsto da P-88"
+      ]
+    ]
   }
 ]
