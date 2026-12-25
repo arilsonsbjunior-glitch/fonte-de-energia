@@ -820,5 +820,47 @@
         "Início de operação previsto da P-88"
       ]
     ]
+  },
+  {
+    "data": "2026-12-25",
+    "titulo": "Petrobras volta à eólica e P-79 chega ao topo antes do prazo",
+    "autor": "Arilson Júnior",
+    "capa_numero": "167,4 MW",
+    "capa_texto": "é a capacidade do parque eólico que a Petrobras e a EDF vão construir na Bahia para abastecer a Transpetro.",
+    "noticias": [
+      {
+        "slug": "renovaveis-petrobras-volta-a-energia-eolica-com-parque-na-bahia",
+        "numero": "R$ 1,2 bilhão",
+        "legenda": "de investimento estimado no parque, dividido meio a meio",
+        "texto": "A decisão final de investimento foi aprovada e a operação está prevista para 2029. A energia vai para a Transpetro no modelo de autoprodução."
+      },
+      {
+        "slug": "petroleo-p-79-chega-a-180-mil-barris-por-dia-antes-do-previsto",
+        "numero": "180 mil",
+        "legenda": "barris por dia, a capacidade da P-79 em Búzios",
+        "texto": "A plataforma chegou ao topo com o quarto poço produtor, mais de dois meses antes do previsto no Plano de Negócios 2027-2031."
+      },
+      {
+        "slug": "petroleo-brent-fecha-estavel-a-us-90-80-na-vespera-de-natal",
+        "numero": "US$ 90,80",
+        "legenda": "o barril do Brent na véspera de Natal",
+        "texto": "O preço ficou praticamente estável depois de Donald Trump dizer que não há plano de ação militar imediata contra o Irã."
+      }
+    ],
+    "leitura": "O pré-sal segue no centro da Petrobras, com plataformas novas chegando ao topo mais cedo, e a empresa volta à energia eólica para abastecer as próprias operações.",
+    "acompanhar": [
+      [
+        "2027",
+        "Chegada da P-80 e da P-82 ao campo de Búzios"
+      ],
+      [
+        "Sem data definida",
+        "Aprovações para fechar o negócio do parque eólico na Bahia"
+      ],
+      [
+        "2029",
+        "Início de operação previsto do parque eólico"
+      ]
+    ]
   }
 ]

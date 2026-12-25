@@ -1,5 +1,133 @@
 [
   {
+    "data": "2026-12-25",
+    "setor": "renovaveis",
+    "titulo": "Petrobras volta à energia eólica com parque na Bahia",
+    "resumo": "A Petrobras anunciou na quarta-feira (23) uma parceria com a EDF power solutions para construir um parque eólico de 167,4 MW na Bahia, com investimento estimado em R$ 1,2 bilhão. Cada empresa terá 50% do projeto, que já teve a decisão final de investimento aprovada e deve entrar em operação em 2029.",
+    "explicacao": "A energia do parque vai abastecer a Transpetro, subsidiária de logística da Petrobras, no modelo de autoprodução, em que o consumidor passa a ser sócio da usina que gera a energia que ele usa. A Petrobras vai pagar R$ 82 milhões à EDF pelo desenvolvimento feito até agora, valor sujeito a ajustes previstos em contrato.\n\nÉ a volta da companhia à geração eólica, depois de vender em 2021 sua participação no complexo Mangue Seco, no Rio Grande do Norte. A conclusão do negócio ainda depende de aprovações, inclusive de órgãos reguladores, e o valor que sai do caixa das sócias depende do financiamento que ainda vai ser captado.",
+    "destaque": "167,4 MW",
+    "legenda": "de capacidade do parque eólico da Petrobras e da EDF",
+    "fontes": [
+      {
+        "nome": "Petrobras (comunicado à SEC)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001119639/000129281426005612/pbr20261223_6k2.htm"
+      },
+      {
+        "nome": "CNN Brasil",
+        "url": "https://cnnbrasil.com.br/infra/petrobras-acerta-volta-ao-setor-eolico-com-edf-em-usina-de-r-12-bilhao-na-bahia"
+      },
+      {
+        "nome": "Exame",
+        "url": "https://exame.com/invest/mercados/petrobras-volta-a-energia-eolica-com-parque-de-r-12-bilhao-em-parceria-com-edf/"
+      }
+    ],
+    "video": "",
+    "foto": "https://images.pexels.com/photos/11723003/pexels-photo-11723003.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/wind-turbines-on-the-field-11723003/",
+    "slug": "renovaveis-petrobras-volta-a-energia-eolica-com-parque-na-bahia"
+  },
+  {
+    "data": "2026-12-25",
+    "setor": "petroleo",
+    "titulo": "P-79 chega a 180 mil barris por dia antes do previsto",
+    "resumo": "A plataforma P-79, no campo de Búzios, no pré-sal da Bacia de Santos, atingiu na quarta-feira (23) sua capacidade de 180 mil barris de petróleo por dia. Segundo a Petrobras, a marca veio mais de dois meses antes do previsto no Plano de Negócios 2027-2031.",
+    "explicacao": "A P-79 é um FPSO, plataforma flutuante que produz, armazena e transfere petróleo, e é a oitava unidade instalada em Búzios. Ela começou a produzir em maio e chegou ao topo com a entrada do quarto poço produtor, pouco mais de sete meses depois do primeiro óleo.\n\nBúzios é o maior campo do país e passou recentemente de 1,3 milhão de barris por dia. A Petrobras informou que estuda aumentar a capacidade da P-79 nos próximos meses, e as plataformas P-80 e P-82 estão previstas para 2027 no mesmo campo.",
+    "destaque": "180 mil",
+    "legenda": "barris por dia, a capacidade da P-79 em Búzios",
+    "fontes": [
+      {
+        "nome": "Terra (Reuters)",
+        "url": "https://www.terra.com.br/economia/plataforma-p-79-da-petrobras-atinge-180-mil-bpd-e-antecipa-topo-de-producao-em-dois-meses,95c5296869f27662ab51cab46a074ddc2zc1g5s1.html"
+      },
+      {
+        "nome": "Mixme (Agência Brasil)",
+        "url": "https://mixme.com.br/p-79-chega-a-capacidade-maxima-de-producao-em-buzios/"
+      }
+    ],
+    "video": "",
+    "foto": "https://images.pexels.com/photos/35624822/pexels-photo-35624822.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/offshore-oil-rig-and-container-ship-at-sea-35624822/",
+    "slug": "petroleo-p-79-chega-a-180-mil-barris-por-dia-antes-do-previsto"
+  },
+  {
+    "data": "2026-12-25",
+    "setor": "luz",
+    "titulo": "ONS prevê carga de energia 8,1% maior em janeiro",
+    "resumo": "O ONS, Operador Nacional do Sistema Elétrico, prevê que a carga de energia de janeiro de 2027 fique 8,1% acima da de janeiro de 2026, chegando a 91.850 megawatts médios. O calor do verão, sob influência do El Niño, puxa a alta em todas as regiões.",
+    "explicacao": "A carga é o total de energia que o sistema precisa entregar para atender o consumo. O maior aumento previsto é no Norte, de 9%, seguido do Nordeste, com 8,8%, do Sudeste e Centro-Oeste, com 8,4%, e do Sul, com 6,2%.\n\nA energia natural afluente, que mede a água que chega às hidrelétricas, deve ficar abaixo da média em quase todo o país em janeiro. A previsão é de 81% da média histórica no Sudeste e Centro-Oeste, onde estão os maiores reservatórios, 40% no Norte e 30% no Nordeste, enquanto o Sul deve ter 138%.",
+    "destaque": "8,1%",
+    "legenda": "de alta prevista na carga de energia em janeiro",
+    "fontes": [
+      {
+        "nome": "Forbes Brasil (Reuters)",
+        "url": "https://forbes.com.br/forbes-money/2026/12/carga-de-energia-no-brasil-deve-crescer-81-em-janeiro-sob-efeito-do-el-nino-preve-ons/"
+      },
+      {
+        "nome": "Canal Solar",
+        "url": "https://canalsolar.com.br/ons-preve-aumento-consumo-de-energia-janeiro"
+      },
+      {
+        "nome": "Times Brasil (Estadão Conteúdo)",
+        "url": "https://timesbrasil.com.br/empresas-e-negocios/energia/conta-de-luz-seguira-sem-cobranca-extra-em-janeiro-demanda-por-energia-deve-subir-81conta-luz-bandeira-verde-janeiro-2027/"
+      }
+    ],
+    "video": "",
+    "foto": "https://images.pexels.com/photos/12898242/pexels-photo-12898242.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/outdoor-units-of-air-conditioners-12898242/",
+    "slug": "luz-ons-preve-carga-de-energia-8-1-maior-em-janeiro"
+  },
+  {
+    "data": "2026-12-25",
+    "setor": "luz",
+    "titulo": "Mercado livre abre ao comércio e à indústria em 2027",
+    "resumo": "A partir de novembro de 2027, consumidores industriais e comerciais ligados à baixa tensão poderão migrar para o mercado livre de energia e escolher de quem compram eletricidade. Para os consumidores residenciais, a abertura está prevista para novembro de 2028.",
+    "explicacao": "No mercado livre, o consumidor negocia a compra de energia diretamente com uma comercializadora, enquanto a distribuidora local continua cuidando dos fios e da entrega. Desde 2024, todos os consumidores de alta e média tensão já podem migrar, e a abertura para a baixa tensão foi definida por decreto em agosto de 2026.\n\nO setor ainda vê pontos pendentes para 2027, como a regulação pela Aneel do supridor de última instância, que atende quem ficar sem fornecedor, e a adaptação para a baixa tensão das regras do Open Energy, o compartilhamento de dados de consumo.",
+    "destaque": "Nov/2027",
+    "legenda": "início da abertura para comércio e indústria de baixa tensão",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/energia-eletrica/mercado-livre-de-energia-entra-em-2027-sob-expectativa-de-abertura-mas-agentes-ainda-veem-questoes-pendentes"
+      },
+      {
+        "nome": "Canal Solar",
+        "url": "https://canalsolar.com.br/decreto-abertura-mercado-livre-baixa-tensao/"
+      }
+    ],
+    "video": "",
+    "foto": "https://images.pexels.com/photos/13973499/pexels-photo-13973499.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/photo-of-a-small-store-selling-goods-13973499/",
+    "slug": "luz-mercado-livre-abre-ao-comercio-e-a-industria-em-2027"
+  },
+  {
+    "data": "2026-12-25",
+    "setor": "petroleo",
+    "titulo": "Brent fecha estável a US$ 90,80 na véspera de Natal",
+    "resumo": "O Brent para entrega em fevereiro, referência internacional do petróleo, fechou a quinta-feira (24) com alta de 0,17%, a US$ 90,80 por barril, em Londres. O mercado teve volume menor por causa do feriado.",
+    "explicacao": "O preço ficou praticamente parado depois de o presidente dos Estados Unidos, Donald Trump, dizer que não há plano de ação militar imediata contra o Irã. Ao mesmo tempo, dois navios petroleiros foram atacados na costa de Omã, segundo a agência marítima britânica UKMTO, o que mantém o risco de oferta no radar.\n\nO petróleo voltou à casa dos US$ 90 em dezembro, depois de ter fechado no menor valor desde agosto na metade do mês. O Brent é a referência usada para o petróleo que o Brasil exporta e para os preços dos derivados no mercado internacional.",
+    "destaque": "US$ 90,80",
+    "legenda": "o barril do Brent na véspera de Natal",
+    "fontes": [
+      {
+        "nome": "Jornal de Brasília (AFP)",
+        "url": "https://jornaldebrasilia.com.br/noticias/mundo/petroleo-se-mantem-praticamente-estavel-antes-do-natal/"
+      },
+      {
+        "nome": "Gazeta do Povo (EFE)",
+        "url": "https://www.gazetadopovo.com.br/economia/com-inflacao-em-38-e-juros-no-radar-wall-street-fecha-em-alta-e-brent-para-nos-us-9080/"
+      }
+    ],
+    "video": "",
+    "foto": "https://images.pexels.com/photos/7392237/pexels-photo-7392237.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/a-gray-steel-pumpjack-under-blue-sky-7392237/",
+    "slug": "petroleo-brent-fecha-estavel-a-us-90-80-na-vespera-de-natal"
+  },
+  {
     "data": "2026-12-24",
     "setor": "petroleo",
     "titulo": "Petrobras contrata a P-88 para revitalizar Albacora",
