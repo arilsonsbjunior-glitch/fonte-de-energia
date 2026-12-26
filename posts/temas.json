@@ -862,5 +862,51 @@
         "Início de operação previsto do parque eólico"
       ]
     ]
+  },
+  {
+    "data": "2026-12-26",
+    "titulo": "Meta de CBIOs vence dia 30 e biometano chega a 100 mil certificados",
+    "autor": "Arilson Júnior",
+    "capa_numero": "97%",
+    "capa_texto": "da meta de CBIOs de 2026 já foi cumprida pelas distribuidoras de combustíveis, a poucos dias do prazo final.",
+    "noticias": [
+      {
+        "slug": "renovaveis-distribuidoras-ja-cumpriram-97-da-meta-de-cbios-de-2026",
+        "numero": "47,8 milhões",
+        "legenda": "de CBIOs aposentados até 22 de dezembro",
+        "texto": "As metas individuais do ano somam 49 milhões de créditos, e o prazo para cumprir termina em 30 de dezembro."
+      },
+      {
+        "slug": "gas-biometano-chega-a-100-mil-certificados-de-origem-em-uma-semana",
+        "numero": "100 mil",
+        "legenda": "certificados de biometano emitidos desde 10 de dezembro",
+        "texto": "A ANP concluiu a certificação de 13 produtores. As metas individuais de 2026 para o gás natural ainda não foram publicadas."
+      },
+      {
+        "slug": "petroleo-governo-prorroga-desconto-de-r-2-12-no-diesel-por-30-dias",
+        "numero": "R$ 2,12",
+        "legenda": "por litro de subvenção ao diesel por mais 30 dias",
+        "texto": "O valor é pago a produtores e importadores, que precisam descontá-lo do preço de venda. A prorrogação começa em 27 de dezembro."
+      }
+    ],
+    "leitura": "O fim do ano junta duas frentes no combustível: as metas obrigatórias de biocombustível e de biometano chegam à reta final, enquanto o governo mantém com dinheiro público o desconto no diesel.",
+    "acompanhar": [
+      [
+        "27 de dezembro",
+        "Começa o novo período de 30 dias da subvenção ao diesel"
+      ],
+      [
+        "28 a 30 de dezembro",
+        "Últimos pregões na B3 para as distribuidoras comprarem CBIOs"
+      ],
+      [
+        "30 de dezembro",
+        "Prazo final da meta de CBIOs de 2026"
+      ],
+      [
+        "Sem data definida",
+        "Publicação das metas individuais de biometano de 2026"
+      ]
+    ]
   }
 ]

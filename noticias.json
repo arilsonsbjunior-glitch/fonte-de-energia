@@ -1,5 +1,146 @@
 [
   {
+    "data": "2026-12-26",
+    "setor": "petroleo",
+    "titulo": "Governo prorroga desconto de R$ 2,12 no diesel por 30 dias",
+    "resumo": "O Ministério da Fazenda prorrogou por mais 30 dias, a partir de domingo (27), a subvenção de R$ 2,12 por litro de diesel paga a produtores e importadores. A medida está na Portaria MF nº 3.832, publicada na quinta-feira (24) em edição extra do Diário Oficial da União.",
+    "explicacao": "A subvenção é um valor que o governo repassa por litro de diesel rodoviário a produtores e importadores habilitados pela ANP, a Agência Nacional do Petróleo, Gás Natural e Biocombustíveis. Em troca, essas empresas precisam descontar o mesmo valor do preço de venda, por isso o benefício não significa uma queda automática de R$ 2,12 no preço da bomba.\n\nO valor de R$ 2,12 vigora desde o fim de setembro e soma duas medidas provisórias editadas ao longo do ano. O governo justifica a manutenção com a instabilidade no mercado internacional causada por conflitos geopolíticos, e a nova portaria não garante o desconto depois desses 30 dias.",
+    "destaque": "R$ 2,12",
+    "legenda": "por litro de subvenção ao diesel por mais 30 dias",
+    "fontes": [
+      {
+        "nome": "Diário do Transporte",
+        "url": "https://diariodotransporte.com.br/2026/12/24/urgente-lula-amplia-para-r-83-bilhoes-dinheiro-do-pro-transporte-prorroga-mais-uma-vez-subvencao-de-r-212-ao-diesel-estabelece-regras-para-financiar-onibus-eletricos-e-estende-as-concessoes-com/"
+      },
+      {
+        "nome": "Agora RN",
+        "url": "https://agorarn.com.br/economia/subsidio-diesel-prorrogado-janeiro-2027/"
+      },
+      {
+        "nome": "Cardinot",
+        "url": "https://cardinot.com.br/noticias/economia/fazenda-prorroga-subvencao-diesel-212/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1654334036171-e01e52b2ce8e?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "engin akyurt / Unsplash",
+    "foto_link": "https://unsplash.com/photos/a-row-of-gas-pumps-filled-with-gas-nipgFe8mWB8",
+    "slug": "petroleo-governo-prorroga-desconto-de-r-2-12-no-diesel-por-30-dias"
+  },
+  {
+    "data": "2026-12-26",
+    "setor": "renovaveis",
+    "titulo": "Distribuidoras já cumpriram 97% da meta de CBIOs de 2026",
+    "resumo": "As distribuidoras de combustíveis aposentaram 47,8 milhões de CBIOs até 22 de dezembro, cerca de 97% das metas individuais do ano, que somam 49 milhões. O prazo para cumprir a meta de 2026 termina na quarta-feira (30).",
+    "explicacao": "O CBIO é o crédito de descarbonização do RenovaBio, a política nacional de biocombustíveis. Ele é gerado por produtores de biocombustíveis certificados, e as distribuidoras de combustíveis fósseis são obrigadas a comprar e aposentar uma quantidade definida todos os anos, o que tira esses créditos de circulação.\n\nSegundo a ANP, mais de 110 distribuidoras já tinham cumprido toda a meta individual até o dia 22, quando havia cerca de 15,78 milhões de CBIOs disponíveis para negociação na B3, a bolsa brasileira. Com o recesso de fim de ano, restam os pregões de 28, 29 e 30 de dezembro, e quem não cumprir a meta fica sujeito às sanções previstas na lei do RenovaBio.",
+    "destaque": "97%",
+    "legenda": "da meta de CBIOs de 2026 já foi cumprida",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/combustiveis-e-bioenergia/biocombustiveis/distribuidoras-aposentaram-97-da-meta-de-cbios-para-2026/"
+      },
+      {
+        "nome": "Click Petróleo e Gás",
+        "url": "https://clickpetroleoegas.com.br/distribuidoras-de-combustiveis-correm-contra-o-prazo-de-30-de-dezembro-para-cumprir-obrigacao-ambiental-que-envolve-49-milhoes-de-creditos-de-descarbonizacao-e-pode-resultar-em-sancoes-afch/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1684022872335-3472132f37f6?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "Umair Dingmar / Unsplash",
+    "foto_link": "https://unsplash.com/photos/a-gas-station-with-a-gas-pump-in-front-of-it-2m8E147pWks",
+    "slug": "renovaveis-distribuidoras-ja-cumpriram-97-da-meta-de-cbios-de-2026"
+  },
+  {
+    "data": "2026-12-26",
+    "setor": "petroleo",
+    "titulo": "Petróleo em Ormuz segue em 70% do volume de antes da guerra",
+    "resumo": "O fluxo de petróleo pelo Estreito de Ormuz segue em cerca de 70% do volume de antes da guerra, segundo dados da Kpler, mesmo com o Irã ampliando os ataques a navios no Golfo. O Brent fechou a semana do Natal a US$ 90,80 o barril, com alta de 0,9% no acumulado.",
+    "explicacao": "O Estreito de Ormuz liga o Golfo Pérsico ao oceano e é a principal saída do petróleo do Oriente Médio. Os ataques mais recentes atingiram petroleiros e navios de gás natural liquefeito em áreas como Fujairah, nos Emirados Árabes, onde navios fazem transferência de carga entre si.\n\nPara o Brasil, o efeito aparece no diesel. O governo cita a instabilidade no mercado internacional causada por conflitos geopolíticos para manter a subvenção de R$ 2,12 por litro, prorrogada nesta semana por mais 30 dias.",
+    "destaque": "70%",
+    "legenda": "do fluxo de petróleo de antes da guerra passa por Ormuz",
+    "fontes": [
+      {
+        "nome": "The National",
+        "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
+      },
+      {
+        "nome": "SupplyChainBrain",
+        "url": "https://www.supplychainbrain.com/general-scm/supply-chains-in-crisis/article/16582566/strait-of-hormuz-shipping-attacks-hit-record-highs"
+      },
+      {
+        "nome": "The National",
+        "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+      }
+    ],
+    "video": "",
+    "arte": "<path d=\"M20 140h160l-20 30H40z\"/><path d=\"M60 140v-30h50v30M120 140v-18h30v18\"/><path d=\"M75 110V90M95 110V95\"/><path d=\"M10 185c15-8 30-8 45 0s30 8 45 0 30-8 45 0 30 8 45 0\"/>",
+    "foto": "",
+    "foto_credito": "",
+    "foto_link": "",
+    "slug": "petroleo-petroleo-em-ormuz-segue-em-70-do-volume-de-antes-da-guerra"
+  },
+  {
+    "data": "2026-12-26",
+    "setor": "gas",
+    "titulo": "Biometano chega a 100 mil certificados de origem em uma semana",
+    "resumo": "Os produtores de biometano emitiram mais de 100 mil Certificados de Garantia de Origem de Biometano, os CGOBs, desde que a plataforma entrou em operação, em 10 de dezembro. A ANP concluiu na sexta-feira (18) a certificação de 13 produtores, sem nenhum pedido pendente.",
+    "explicacao": "O biometano é um gás renovável feito a partir de resíduos orgânicos, e o CGOB garante a origem do volume produzido. Produtores e importadores de gás natural precisam descarbonizar 0,5% do consumo de gás com biometano em 2026 e comprovam a meta dando baixa nesses certificados.\n\nA maior emissão até agora saiu da usina da Onebio, das empresas Edge e Orizon, em Paulínia (SP), com 71 mil certificados no dia 14. As metas individuais de cada produtor e importador para 2026 ainda não foram publicadas, e a ANP diz que isso deve acontecer em breve.",
+    "destaque": "100 mil",
+    "legenda": "certificados de biometano emitidos na primeira semana",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/combustiveis-e-bioenergia/biocombustiveis/mais-de-100-mil-cgobs-foram-emitidos-em-uma-semana/"
+      },
+      {
+        "nome": "Click Petróleo e Gás",
+        "url": "https://clickpetroleoegas.com.br/anp-conclui-certificacao-de-13-produtores-de-biometano-e-registra-mais-de-100-mil-certificados-de-origem-emitidos-flpc96/"
+      }
+    ],
+    "video": "",
+    "arte": "<path d=\"M40 180V90c0-25 50-25 50 0v90M110 180v-70c0-20 40-20 40 0v70\"/><path d=\"M20 180h170\"/><path d=\"M90 120h20M150 130h20v-40\"/><path d=\"M170 90c-8-10 0-18 0-28 8 10 8 18 0 28z\"/>",
+    "foto": "",
+    "foto_credito": "",
+    "foto_link": "",
+    "slug": "gas-biometano-chega-a-100-mil-certificados-de-origem-em-uma-semana"
+  },
+  {
+    "data": "2026-12-26",
+    "setor": "luz",
+    "titulo": "FGTS amplia para R$ 8,3 bi o crédito para transporte público",
+    "resumo": "O Ministério das Cidades ampliou para R$ 8,3 bilhões os recursos do FGTS destinados em 2026 ao Pró-Transporte, programa que financia infraestrutura de transporte público. Em outra norma publicada no mesmo dia, o ministério passou a exigir que propostas de compra de veículos elétricos prevejam a infraestrutura de recarga.",
+    "explicacao": "O dinheiro do FGTS, o Fundo de Garantia do Tempo de Serviço, entra no Pró-Transporte como financiamento, que precisa ser devolvido, e não como repasse a fundo perdido. A ampliação está na Instrução Normativa nº 38, e a maior parte do valor fica com o Sudeste, com R$ 6,16 bilhões.\n\nA regra sobre recarga está na Instrução Normativa nº 43, do programa Avançar Cidades, na modalidade voltada ao setor público. Quem pedir financiamento para comprar veículos elétricos precisa prever os carregadores ou mostrar que eles já existem, e a norma também permite prorrogar por até 12 meses o prazo para assinar os contratos.",
+    "destaque": "R$ 8,3 bi",
+    "legenda": "do FGTS para o Pró-Transporte em 2026",
+    "fontes": [
+      {
+        "nome": "Atlas Público",
+        "url": "https://atlaspublico.com.br/noticias/ministerio-das-cidades-remaneja-recursos-do-fgts-2026-entre-114991"
+      },
+      {
+        "nome": "Atlas Público (IN MCID nº 43)",
+        "url": "https://atlaspublico.com.br/regulacao/dou/instrucao-normativa-mcid-n-43-de-22-de-dezembro-de-2026-1070907"
+      },
+      {
+        "nome": "Diário do Transporte",
+        "url": "https://diariodotransporte.com.br/2026/12/24/urgente-lula-amplia-para-r-83-bilhoes-dinheiro-do-pro-transporte-prorroga-mais-uma-vez-subvencao-de-r-212-ao-diesel-estabelece-regras-para-financiar-onibus-eletricos-e-estende-as-concessoes-com/"
+      },
+      {
+        "nome": "O Tempo",
+        "url": "https://www.otempo.com.br/politica/2026/12/24/governo-federal-altera-orcamento-do-fgts-para-2026-e-remaneja-verbas-de-programas-habitacionais"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/12737898/pexels-photo-12737898.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/12737898/",
+    "slug": "luz-fgts-amplia-para-r-8-3-bi-o-credito-para-transporte-publico"
+  },
+  {
     "data": "2026-12-25",
     "setor": "renovaveis",
     "titulo": "Petrobras volta à energia eólica com parque na Bahia",
