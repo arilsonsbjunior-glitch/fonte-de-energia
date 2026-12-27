@@ -908,5 +908,47 @@
         "Publicação das metas individuais de biometano de 2026"
       ]
     ]
+  },
+  {
+    "data": "2026-12-27",
+    "titulo": "Europa adia regras do hidrogênio verde e a rede elétrica entra na conta",
+    "autor": "Arilson Júnior",
+    "capa_numero": "2035",
+    "capa_texto": "é o novo prazo que a Comissão Europeia propõe para exigir que o hidrogênio renovável use energia gerada na mesma hora da produção.",
+    "noticias": [
+      {
+        "slug": "hidrogenio-europa-propoe-adiar-regras-do-hidrogenio-verde-para-2035",
+        "numero": "2035",
+        "legenda": "novo prazo proposto para a regra da correlação horária",
+        "texto": "A exigência de usar energia de usinas renováveis novas passaria de 2028 para 2030. Os textos estão em consulta pública até 1º de fevereiro de 2027."
+      },
+      {
+        "slug": "hidrogenio-pecem-recebe-aval-para-amonia-de-baixo-carbono-de-r-5-5-bi",
+        "numero": "R$ 5,5 bi",
+        "legenda": "no projeto de amônia de baixo carbono aprovado no Pecém",
+        "texto": "O projeto H2 Cumbuco, da FRV, foi aprovado pelo conselho das Zonas de Processamento de Exportação, e toda a produção será exportada."
+      },
+      {
+        "slug": "luz-ons-ve-r-21-2-bilhoes-em-obras-de-transmissao-ate-2031",
+        "numero": "R$ 21,2 bi",
+        "legenda": "em obras de transmissão necessárias entre 2027 e 2031",
+        "texto": "Segundo o ONS, a demanda máxima de energia deve crescer cerca de 24% até 2031, e a rede precisa de reforços para acompanhar esse aumento."
+      }
+    ],
+    "leitura": "A Europa propõe mais prazo para as regras do hidrogênio renovável na mesma semana em que o Brasil aprova projetos voltados à exportação. Do lado de cá, o tempo de obra da rede de transmissão segue como uma das condições para que esses projetos avancem.",
+    "acompanhar": [
+      [
+        "1º de fevereiro de 2027",
+        "Fim da consulta pública da Comissão Europeia"
+      ],
+      [
+        "Ao longo de 2027",
+        "Adoção formal prevista das novas regras europeias"
+      ],
+      [
+        "Janeiro de 2027",
+        "Rui Costa assume o Ministério de Minas e Energia"
+      ]
+    ]
   }
 ]

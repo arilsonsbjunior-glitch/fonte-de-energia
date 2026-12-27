@@ -1,5 +1,204 @@
 [
   {
+    "data": "2026-12-27",
+    "setor": "hidrogenio",
+    "titulo": "Europa propõe adiar regras do hidrogênio verde para 2035",
+    "resumo": "A Comissão Europeia publicou em 22 de dezembro propostas que dão mais prazo aos produtores de hidrogênio renovável para cumprir as regras do bloco. A exigência de usar energia renovável gerada na mesma hora da produção passaria de 2030 para 2035, e a de usar energia de usinas novas, de 2028 para 2030. Os textos estão em consulta pública até 1º de fevereiro de 2027.",
+    "explicacao": "Para ser contado como renovável na União Europeia, o hidrogênio feito por eletrólise precisa seguir regras sobre a origem da eletricidade. Uma delas é a adicionalidade, que exige energia de usinas renováveis novas. Outra é a correlação temporal, que exige que a energia renovável tenha sido gerada na mesma hora em que o hidrogênio foi produzido.\n\nA Comissão justifica a mudança com o ritmo de crescimento do mercado, mais lento que o esperado. As propostas ainda não valem e a adoção formal está prevista para 2027, depois da consulta. O tema interessa aos projetos que pretendem vender hidrogênio e derivados para a Europa.",
+    "destaque": "2035",
+    "legenda": "novo prazo proposto para a regra da correlação horária",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/hidrogenio/uniao-europeia-propoe-flexibilizar-regras-do-hidrogenio-verde-e-adia-exigencias/"
+      },
+      {
+        "nome": "Portal Energia Limpa",
+        "url": "https://energialimpa.live/ue-flexibiliza-regras-do-hidrogenio-verde-adia-exigencias-para-acelerar-metas-climaticas/"
+      },
+      {
+        "nome": "Click Petróleo e Gás",
+        "url": "https://clickpetroleoegas.com.br/europa-propoe-adiar-regras-do-hidrogenio-verde-mhbb01/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1773517459133-be9768f6cac9?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "Dave Meckler / Unsplash",
+    "foto_link": "https://unsplash.com/photos/industrial-pipes-and-machinery-in-a-factory-xYeGSXRhV80",
+    "slug": "hidrogenio-europa-propoe-adiar-regras-do-hidrogenio-verde-para-2035"
+  },
+  {
+    "data": "2026-12-27",
+    "setor": "luz",
+    "titulo": "ONS vê R$ 21,2 bilhões em obras de transmissão até 2031",
+    "resumo": "O Operador Nacional do Sistema Elétrico (ONS) estima que serão necessários R$ 21,2 bilhões em obras de transmissão entre 2027 e 2031. O valor está no PAR/PEL 2026, o plano que indica os reforços da rede para os próximos cinco anos, e a maior parte corresponde a obras propostas pela primeira vez neste ciclo.",
+    "explicacao": "O ONS é o órgão que coordena a operação das usinas e das linhas de transmissão do país. No plano, ele aponta que a demanda máxima de energia deve crescer cerca de 24% até 2031 e que a rede precisa de reforços para acompanhar esse aumento e a expansão da geração distribuída, como os painéis solares em telhados.\n\nOs valores são uma estimativa do operador para o ciclo de 2027 a 2031. A rede é um dos gargalos do setor, porque, segundo a eixos, grandes cargas como data centers e projetos de hidrogênio levam de dois a três anos para ficar prontas, enquanto uma obra de transmissão pode levar até sete anos.",
+    "destaque": "R$ 21,2 bi",
+    "legenda": "em obras de transmissão necessárias até 2031",
+    "fontes": [
+      {
+        "nome": "CNN Brasil (via Juruá 24 Horas)",
+        "url": "https://jurua24horas.com/noticia/ons-preve-necessidade-de-r-212-bilhoes-em-obras-de-linhas-transmissao-ate-2031"
+      },
+      {
+        "nome": "TrendsCE",
+        "url": "https://www.trendsce.com.br/2026/12/22/transmissao-energia-investimentos-nordeste-2031"
+      },
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/politica/solucao-para-curtailment-e-gas-no-redata-as-primeiras-demandas-do-setor-de-energia-para-rui-costa/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1413882353314-73389f63b6fd?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "Fré Sonneveld / Unsplash",
+    "foto_link": "https://unsplash.com/photos/black-transmission-towers-under-green-sky-q6n8nIrDQHE",
+    "slug": "luz-ons-ve-r-21-2-bilhoes-em-obras-de-transmissao-ate-2031"
+  },
+  {
+    "data": "2026-12-27",
+    "setor": "petroleo",
+    "titulo": "Petrobras volta a ter 100% de Tartaruga Verde",
+    "resumo": "A Petrobras concluiu em 23 de dezembro a compra das participações de 50% no campo de Tartaruga Verde e no Módulo III do campo de Espadarte, na Bacia de Campos. Com isso, a estatal voltou a ter 100% dos dois ativos e segue como operadora.",
+    "explicacao": "Os contratos tinham sido assinados em abril com a Petronas, que detinha a outra metade, por US$ 450 milhões no total, valor sujeito a ajustes. A conclusão dependia da aprovação da ANP, a Agência Nacional do Petróleo, Gás Natural e Biocombustíveis, e de outros órgãos, e o comunicado de dezembro não informou o valor final pago.\n\nOs dois campos ficam na parte sul da Bacia de Campos, em lâmina d'água de cerca de 700 a 1.620 metros. A produção sai pela plataforma FPSO Cidade de Campos dos Goytacazes, um navio que produz, armazena e transfere o petróleo.",
+    "destaque": "100%",
+    "legenda": "de Tartaruga Verde e Espadarte III de volta à Petrobras",
+    "fontes": [
+      {
+        "nome": "Visno Invest",
+        "url": "https://visnoinvest.com.br/news/17338/petrobras-petr4-conclui-compra-de-50-de-tartaruga-verde-e-espadarte-iii"
+      },
+      {
+        "nome": "Suno",
+        "url": "https://www.suno.com.br/noticias/petr3-petrobras-conclui-aquisicao-tartaruga-verde/"
+      },
+      {
+        "nome": "Agência Petrobras (abril)",
+        "url": "https://agencia.petrobras.com.br/w/negocio/petrobras-assina-contratos-para-retomar-100-de-participa%C3%A7%C3%A3o-no-campo-de-tartaruga-verde-e-no-m%C3%B3dulo-iii-do-campo-de-espadarte"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1629540946404-ebe133e99f49?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "Maria Lupan / Unsplash",
+    "foto_link": "https://unsplash.com/photos/west-bollsta-drilling-rig-in-harbor-hy97yy3e03A",
+    "slug": "petroleo-petrobras-volta-a-ter-100-de-tartaruga-verde"
+  },
+  {
+    "data": "2026-12-27",
+    "setor": "luz",
+    "titulo": "Setor de energia pede 8 GW em armazenamento a Rui Costa",
+    "resumo": "Associações do setor elétrico e de gás apresentaram suas prioridades ao senador Rui Costa, confirmado como ministro de Minas e Energia a partir de janeiro de 2027. A Absolar, associação da energia solar, pede a contratação de ao menos 8 gigawatts em armazenamento, e a Abegás, das distribuidoras de gás canalizado, quer o gás natural no Redata.",
+    "explicacao": "Para a Absolar, a urgência é o curtailment, o corte da produção de usinas solares e eólicas quando a rede não consegue escoar a energia ou falta consumo. A entidade também pede a continuidade dos leilões anuais de reserva de capacidade e igualdade de tributos para as baterias.\n\nO Redata é o regime de incentivos para data centers, que está parado à espera de um decreto que defina as fontes de energia aceitas. A Abraget, das térmicas, pede leilões regulares, e a Abrate, das transmissoras, fala em R$ 50 bilhões em investimentos para conectar novas usinas renováveis.",
+    "destaque": "8 GW",
+    "legenda": "em armazenamento pedidos pela Absolar ao novo ministro",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/politica/solucao-para-curtailment-e-gas-no-redata-as-primeiras-demandas-do-setor-de-energia-para-rui-costa/"
+      },
+      {
+        "nome": "Portal Energia Limpa",
+        "url": "https://energialimpa.live/rui-costa-enfrenta-demandas-de-energia-curtailment-gas-e-renovaveis-na-nova-pasta/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1784571128971-97c463630a28?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "Sebastian Dario / Unsplash",
+    "foto_link": "https://unsplash.com/photos/curved-rows-of-solar-mirrors-surround-a-central-tower-A3BVd3_mOCo",
+    "slug": "luz-setor-de-energia-pede-8-gw-em-armazenamento-a-rui-costa"
+  },
+  {
+    "data": "2026-12-27",
+    "setor": "luz",
+    "titulo": "Usinas reversíveis podem estrear em leilão em 2027",
+    "resumo": "Depois dos primeiros leilões de baterias, o Ministério de Minas e Energia (MME) indicou que a estreia das usinas hidrelétricas reversíveis em leilão pode ocorrer no segundo semestre de 2027, a depender da análise técnica da EPE e do ONS. A portaria de setembro que criou o calendário dos leilões de reserva de capacidade já abriu espaço para essas usinas.",
+    "explicacao": "Uma usina reversível usa eletricidade para bombear água de um reservatório mais baixo para um mais alto quando a energia está mais barata, e depois solta essa água pelas turbinas para gerar quando a demanda ou o preço sobem. Na prática, funciona como uma forma de armazenar energia.\n\nPela Portaria Normativa MME nº 143, os leilões de reserva de capacidade estão previstos para o segundo semestre de 2027, 2028 e 2029, mas dependem de uma avaliação de necessidade da EPE, a Empresa de Pesquisa Energética, e do ONS, enviada ao ministério até 30 de abril de cada ano. A Copel anunciou sete projetos reversíveis no Paraná, que somam cerca de 9 gigawatts.",
+    "destaque": "2027",
+    "legenda": "ano em que as usinas reversíveis podem estrear em leilão",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/energia-eletrica/apos-estreia-das-baterias-setor-eletrico-mira-leilao-de-hidreletricas-reversiveis-em-2027/"
+      },
+      {
+        "nome": "NovaCana (CNN Brasil)",
+        "url": "https://www.novacana.com/noticias/mme-abre-caminho-para-usinas-reversiveis-e-termicas-a-residuos-em-leiloes"
+      },
+      {
+        "nome": "Click Petróleo e Gás",
+        "url": "https://clickpetroleoegas.com.br/brasil-abre-caminho-para-hidreletricas-que-armazenam-energia-bombeando-agua-de-volta-ao-reservatorio-e-preve-leiloes-a-partir-de-2027-com-baterias-e-termicas-a-biometano-biogas-e-ctl01"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1760972545850-287f406b545e?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "Manca Čadež / Unsplash",
+    "foto_link": "https://unsplash.com/photos/curved-concrete-dam-holding-back-a-large-lake-wseYN8mHFDY",
+    "slug": "luz-usinas-reversiveis-podem-estrear-em-leilao-em-2027"
+  },
+  {
+    "data": "2026-12-27",
+    "setor": "gas",
+    "titulo": "Térmicas e indústria pressionam ANP por tarifa dos gasodutos",
+    "resumo": "A Abraget, associação das geradoras térmicas, pediu em 23 de dezembro uma reunião com o diretor-geral da ANP, Artur Watt, para discutir o efeito do impasse na revisão das tarifas de transporte de gás sobre as usinas contratadas no leilão de capacidade de 2026. Na mesma semana, entidades de grandes consumidores e distribuidoras de gás também cobraram da agência o fim das incertezas no setor.",
+    "explicacao": "A diretoria da ANP adiou para 2027 a conclusão da revisão das tarifas da NTS e da TAG, donas de gasodutos de transporte. A Abraget diz temer o adiamento de investimentos na rede de gasodutos e afirma que atrasos podem comprometer a capacidade de levar gás às térmicas contratadas.\n\nO grupo de consumidores e distribuidoras, que inclui Abrace, Abegás e Fórum do Gás, pede que a agência decida sobre o gas release, cujo relatório final teve pedido de vista do diretor-geral. Também está em discussão uma alta de cerca de 39% em 2027 na tarifa do trecho Corumbá-SP2 do Gasbol, operado pela TBG.",
+    "destaque": "39%",
+    "legenda": "de alta em discussão para 2027 em trecho do Gasbol",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/gas-natural/mercado-de-gas/abraget-pede-reuniao-com-diretor-geral-da-anp-para-discutir-riscos-no-transporte-de-gas-para-projetos-do-lrcap/"
+      },
+      {
+        "nome": "Agência iNFRA (via TAGD)",
+        "url": "https://tagdlaw.com.br/entidades-cobram-do-diretor-geral-da-anp-fim-de-incertezas-no-gas/"
+      },
+      {
+        "nome": "DGABC",
+        "url": "https://www.dgabc.com.br/Noticia/4375245/anp-suspende-deliberacao-sobre-revisao-tarifaria-das-transportadoras-de-gas-apos-impasse"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1781049908960-318ffef64795?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "David Becker / Unsplash",
+    "foto_link": "https://unsplash.com/photos/winding-pipeline-turquoise-river-dense-forest-and-snow-capped-mountains-6wq4ovHCxTE",
+    "slug": "gas-termicas-e-industria-pressionam-anp-por-tarifa-dos-gasodutos"
+  },
+  {
+    "data": "2026-12-27",
+    "setor": "gas",
+    "titulo": "Eneva ganha exclusividade para avaliar campo na Venezuela",
+    "resumo": "A Eneva assinou em 22 de dezembro um contrato com a estatal venezuelana PDVSA que dá à empresa 120 dias de exclusividade, prorrogáveis por mais 120, para avaliar um campo de petróleo e gás em terra que já está em produção. O nome e a localização do campo não foram divulgados.",
+    "explicacao": "O diretor financeiro da Eneva, Marcelo Habibe, disse que o acordo não é vinculante e pode não resultar em negócio. Segundo ele, desembolsos maiores só viriam em 2029, se as conversas avançarem, e o plano é começar por petróleo e gás e depois entrar na geração de energia, principalmente com térmicas a gás.\n\nOs primeiros dois anos seriam usados para negociar as condições comerciais e mobilizar a operação. Habibe afirmou que, se tudo der certo, a empresa pode repetir na Venezuela o que fez no Brasil nos últimos dez anos.",
+    "destaque": "120 dias",
+    "legenda": "de exclusividade para a Eneva avaliar o campo",
+    "fontes": [
+      {
+        "nome": "InvestNews",
+        "url": "https://investnews.com.br/negocios/eneva-fecha-contrato-com-pdvsa-e-avanca-em-plano-de-atuacao-na-venezuela/"
+      },
+      {
+        "nome": "Brazil Journal",
+        "url": "https://braziljournal.com/acordo-da-eneva-na-venezuela-e-apenas-um-primeiro-passo"
+      },
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/internacional/eneva-assina-acordo-com-pdvsa-para-explorar-gas-na-venezuela/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1695060601967-7fb135446f67?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "Raff Liu / Unsplash",
+    "foto_link": "https://unsplash.com/photos/a-group-of-oil-pumps-sitting-next-to-each-other-gQgGyFHJkzA",
+    "slug": "gas-eneva-ganha-exclusividade-para-avaliar-campo-na-venezuela"
+  },
+  {
     "data": "2026-12-26",
     "setor": "petroleo",
     "titulo": "Governo prorroga desconto de R$ 2,12 no diesel por 30 dias",
