@@ -950,5 +950,51 @@
         "Rui Costa assume o Ministério de Minas e Energia"
       ]
     ]
+  },
+  {
+    "data": "2026-12-28",
+    "titulo": "Hidrogênio verde entra em 2027 com menos projetos e mais prazo",
+    "autor": "Arilson Júnior",
+    "capa_numero": "27 Mt",
+    "capa_texto": "é quanto somam por ano, até 2030, os projetos de hidrogênio de baixa emissão anunciados no mundo, segundo a Agência Internacional de Energia. Na edição anterior, eram 37 milhões de toneladas.",
+    "noticias": [
+      {
+        "slug": "hidrogenio-projetos-de-hidrogenio-limpo-para-2030-encolhem-diz-aie",
+        "numero": "22 Mt",
+        "legenda": "anunciadas que dependem de decisão até o início de 2027",
+        "texto": "Segundo a AIE, esse volume pode perder a chance de operar até 2030 sem decisão final de investimento, e dois terços dele estão na Europa, na América do Norte e na América Latina."
+      },
+      {
+        "slug": "hidrogenio-europa-propoe-adiar-regras-do-hidrogenio-verde-para-2035",
+        "numero": "2035",
+        "legenda": "novo prazo proposto para a regra da correlação horária",
+        "texto": "A Comissão Europeia justifica a proposta com o crescimento mais lento do mercado. Os textos estão em consulta pública até 1º de fevereiro de 2027."
+      },
+      {
+        "slug": "hidrogenio-hidrogenio-verde-ficou-mais-caro-no-brasil",
+        "numero": "US$ 6,58",
+        "legenda": "custo médio por quilo de hidrogênio verde no Brasil",
+        "texto": "Eram US$ 5,19 um ano antes. A energia elétrica representa de 60% a 80% do custo dos projetos."
+      }
+    ],
+    "leitura": "A carteira mundial de hidrogênio de baixa emissão encolheu, a Europa propõe mais prazo para as próprias regras e o custo de produção subiu no Brasil. A produção cresceu 20% em 2025, mas a AIE aponta o início de 2027 como prazo para muitas decisões de investimento.",
+    "acompanhar": [
+      [
+        "Janeiro de 2027",
+        "Fazenda consolida o modelo dos leilões do PHBC"
+      ],
+      [
+        "1º de fevereiro de 2027",
+        "Fim da consulta pública da Comissão Europeia"
+      ],
+      [
+        "Início de 2027",
+        "Prazo da AIE para decisões de investimento que miram 2030"
+      ],
+      [
+        "1º semestre de 2027",
+        "Consulta pública do edital do leilão de hidrogênio"
+      ]
+    ]
   }
 ]

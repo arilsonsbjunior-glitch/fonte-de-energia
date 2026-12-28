@@ -1,5 +1,109 @@
 [
   {
+    "data": "2026-12-28",
+    "setor": "hidrogenio",
+    "titulo": "Projetos de hidrogênio limpo para 2030 encolhem, diz AIE",
+    "resumo": "O relatório Global Hydrogen Review 2026, da Agência Internacional de Energia (AIE), mostra que os projetos anunciados de hidrogênio de baixa emissão somam 27 milhões de toneladas por ano até 2030. Na edição de 2025, eram 37 milhões. A queda vem principalmente de atrasos para depois de 2030 e de cancelamentos.",
+    "explicacao": "A produção de hidrogênio de baixa emissão cresceu 20% em 2025 e chegou a quase 1 milhão de toneladas, ainda pouco perto da demanda mundial de hidrogênio, que passou de 100 milhões de toneladas no mesmo ano. A capacidade instalada de eletrolisadores, os equipamentos que separam a molécula da água usando eletricidade, dobrou em 2025 e passou de 4 gigawatts.\n\nSegundo a AIE, 22 milhões de toneladas anunciadas podem perder a chance de operar até 2030 se a decisão final de investimento não sair até o início de 2027. Dois terços desse volume estão na Europa, na América do Norte e na América Latina, região onde ficam os projetos brasileiros voltados à exportação.",
+    "destaque": "27 Mt",
+    "legenda": "por ano até 2030 nos projetos anunciados no mundo",
+    "fontes": [
+      {
+        "nome": "AIE (Global Hydrogen Review 2026)",
+        "url": "https://www.iea.org/reports/global-hydrogen-review-2026/executive-summary"
+      },
+      {
+        "nome": "AIE (edição de 2025)",
+        "url": "https://www.iea.org/news/low-emissions-hydrogen-projects-are-set-to-grow-strongly-despite-wave-of-cancellations-and-persistent-challenges"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/38601485/pexels-photo-38601485.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/industrial-gas-storage-facility-by-waterside-38601485/",
+    "slug": "hidrogenio-projetos-de-hidrogenio-limpo-para-2030-encolhem-diz-aie"
+  },
+  {
+    "data": "2026-12-28",
+    "setor": "petroleo",
+    "titulo": "ANP propõe acabar com a formulação de gasolina e diesel",
+    "resumo": "A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) abriu consulta pública de 45 dias sobre a revisão da Resolução nº 852/2021, com a proposta de excluir de forma definitiva a atividade de formulação de gasolina e óleo diesel. O aviso saiu no Diário Oficial da União em 28 de dezembro, e a audiência pública está marcada para 24 de fevereiro de 2027.",
+    "explicacao": "Formular combustível é produzir gasolina ou diesel a partir da mistura de correntes de derivados, fora de uma refinaria. No auge, os formuladores chegaram a cerca de 4% da produção nacional de gasolina A, que é a gasolina antes da mistura com etanol.\n\nA atividade está suspensa de forma cautelar, e a ANP aponta riscos como fraudes fiscais, venda de combustível fora da especificação e concorrência desleal. As misturas feitas dentro das refinarias seguem com regra própria, e a expectativa é de decisão final da diretoria até abril de 2027.",
+    "destaque": "45 dias",
+    "legenda": "de consulta pública sobre o fim da formulação",
+    "fontes": [
+      {
+        "nome": "Atlas Público (DOU)",
+        "url": "https://atlaspublico.com.br/noticias/anp-abre-consulta-de-45-dias-sobre-revisao-da-resolucao-852-115220"
+      },
+      {
+        "nome": "Canal Rural",
+        "url": "https://www.canalrural.com.br/politica/anp-abre-consulta-publica-sobre-fim-da-formulacao-de-gasolina-e-diesel/"
+      },
+      {
+        "nome": "Cenário Energia",
+        "url": "https://cenarioenergia.com.br/2026/12/21/anp-propoe-extinguir-formulacao-exclusiva-de-gasolina-e-diesel-ate-abril-de-2027/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/29370543/pexels-photo-29370543.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/fueling-a-vehicle-at-a-gas-station-29370543/",
+    "slug": "petroleo-anp-propoe-acabar-com-a-formulacao-de-gasolina-e-diesel"
+  },
+  {
+    "data": "2026-12-28",
+    "setor": "petroleo",
+    "titulo": "ANP aprova saída final da Equinor de Peregrino",
+    "resumo": "A ANP aprovou a cessão das participações da Equinor Brasil à PRIO Tigris, subsidiária da PRIO, nos contratos dos blocos BM-C-7 e BM-C-47, na Bacia de Campos, onde ficam os campos de Peregrino e Pitangola. A decisão da diretoria é de 23 de dezembro e foi publicada no Diário Oficial em 28 de dezembro.",
+    "explicacao": "A PRIO já tinha 80% dos ativos e comprava os 20% que ainda eram da Equinor, operação aprovada pelo Cade, o Conselho Administrativo de Defesa Econômica, em 24 de novembro. A parcela final foi avaliada em cerca de US$ 1,12 bilhão antes de ajustes, dentro de um negócio total de US$ 3,35 bilhões.\n\nAntes de assinar os aditivos aos contratos, a PRIO Tigris precisa apresentar à ANP uma garantia financeira para o descomissionamento de Peregrino e Pitangola, que é a desmontagem das instalações ao fim da produção. Peregrino começou a produzir em 2011 e fica a cerca de 85 quilômetros da costa.",
+    "destaque": "20%",
+    "legenda": "fatia final da Equinor que passa para a PRIO",
+    "fontes": [
+      {
+        "nome": "Atlas Público (DOU)",
+        "url": "https://atlaspublico.com.br/noticias/anp-aprova-cessao-de-participacoes-da-equinor-a-prio-tigris-115228"
+      },
+      {
+        "nome": "Click Petróleo e Gás",
+        "url": "https://clickpetroleoegas.com.br/prio-recebe-aval-do-cade-para-comprar-os-ultimos-20-da-equinor-em-negociacao-de-us-335-bilhoes-na-bacia-de-campos-e-podera-assumir-dois-campos-de-petroleo-no-litoral-do-rio-de-janeiro-i-caes/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/16169312/pexels-photo-16169312.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/oil-production-platform-on-the-sea-16169312/",
+    "slug": "petroleo-anp-aprova-saida-final-da-equinor-de-peregrino"
+  },
+  {
+    "data": "2026-12-28",
+    "setor": "luz",
+    "titulo": "Calor e falta de luz marcam a véspera de Natal no Rio",
+    "resumo": "Dezenas de milhares de imóveis ficaram sem energia na cidade do Rio de Janeiro na véspera de Natal, em meio a uma onda de calor. Às 20h37 de 24 de dezembro, o painel da Light mostrava 39.737 unidades consumidoras sem luz na capital, segundo o Diário do Rio.",
+    "explicacao": "Pela manhã do mesmo dia, eram 42.030 unidades sem energia na cidade, e os problemas vinham desde o temporal de 19 de dezembro, com rajadas de vento acima de 112 quilômetros por hora. A Light disse ter mil profissionais em campo e que 99% dos clientes estavam com energia.\n\nNa quarta-feira, 23, o Rio entrou pela primeira vez no nível 5 de calor, acionado quando o índice de calor passa de 44 graus por pelo menos duas horas. Com o calor, o uso de ar-condicionado aumenta, e o país registrou recorde de demanda de energia em 14 de dezembro, com 112.186 megawatts, segundo o ONS, o Operador Nacional do Sistema Elétrico.",
+    "destaque": "39.737",
+    "legenda": "unidades sem luz na capital na noite de 24 de dezembro",
+    "fontes": [
+      {
+        "nome": "Diário do Rio",
+        "url": "https://diariodorio.com/rio-de-janeiro/2026/12/25/na-vespera-de-natal-moradores-da-regiao-metropolitana-do-rio-reclamam-da-falta-de-luz-e-prejuizos-na-ceia.html"
+      },
+      {
+        "nome": "Folha Vitória",
+        "url": "https://www.folhavitoria.com.br/cotidiano/mais-de-42-mil-imoveis-ficam-sem-energia-no-rio-na-vespera-de-natal-com-previsao-de-42c/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/12791559/pexels-photo-12791559.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/an-aerial-shot-of-the-city-of-rio-de-janeiro-at-night-12791559/",
+    "slug": "luz-calor-e-falta-de-luz-marcam-a-vespera-de-natal-no-rio"
+  },
+  {
     "data": "2026-12-27",
     "setor": "hidrogenio",
     "titulo": "Europa propõe adiar regras do hidrogênio verde para 2035",
