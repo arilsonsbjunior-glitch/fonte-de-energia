@@ -1,5 +1,175 @@
 [
   {
+    "data": "2026-12-29",
+    "setor": "petroleo",
+    "titulo": "Gasolina da Petrobras está 18% abaixo da paridade, diz BTG",
+    "resumo": "O banco BTG Pactual calcula que a gasolina vendida pela Petrobras às distribuidoras custava R$ 3,08 por litro em 22 de dezembro, 18% abaixo da paridade de importação, estimada em R$ 3,75. Em relatório, o banco avalia que a empresa provavelmente precisará elevar o preço da gasolina para cumprir a estratégia comercial de 2026.",
+    "explicacao": "A paridade de importação é quanto custaria trazer o combustível de fora, somando o preço internacional, o frete e as taxas. Em relação à paridade de exportação, que o BTG estima em R$ 3,20, a diferença era de 3,8%. Pelas contas do banco, a Petrobras deve fechar 2026 com cerca de 95% do mínimo previsto na sua estratégia para a gasolina.\n\nNo dia 22, a Petrobras ampliou em até seis meses, até 30 de junho de 2027, o prazo para apurar o resultado dessa estratégia em 2026. Para o BTG, o novo prazo retira uma incerteza, mas não elimina a necessidade de fechar a diferença. A alíquota zero dos tributos federais sobre a gasolina vale até 31 de dezembro.",
+    "destaque": "18%",
+    "legenda": "abaixo da paridade de importação, segundo o BTG",
+    "fontes": [
+      {
+        "nome": "Forbes Brasil",
+        "url": "https://forbes.com.br/forbes-money/2026/12/petrobras-alta-preco-gasolina-petr4/"
+      },
+      {
+        "nome": "Exame",
+        "url": "https://exame.com/economia/gasolina-da-petrobras-esta-18-abaixo-da-paridade-e-btg-ve-reajuste-mais-proximo/"
+      },
+      {
+        "nome": "Acionista",
+        "url": "https://acionista.com.br/petrobras-preco-gasolina-btg/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/21811094/pexels-photo-21811094.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/gas-pump-nozzle-in-the-cars-filler-neck-21811094/",
+    "slug": "petroleo-gasolina-da-petrobras-esta-18-abaixo-da-paridade-diz-btg"
+  },
+  {
+    "data": "2026-12-29",
+    "setor": "petroleo",
+    "titulo": "Produção de petróleo bate recorde e exploração encolhe",
+    "resumo": "A produção de petróleo e gás do Brasil passou de 6 milhões de barris de óleo equivalente por dia em agosto e setembro, segundo dados da ANP. Ao mesmo tempo, levantamento do Instituto de Estudos Estratégicos de Petróleo, Gás Natural e Biocombustíveis (Ineep) mostra que só nove perfurações exploratórias foram iniciadas no país até 12 de dezembro.",
+    "explicacao": "Barril de óleo equivalente é a unidade que soma petróleo e gás na mesma conta. Em outubro, com paradas no campo de Mero, a produção caiu para 5,79 milhões de barris de óleo equivalente por dia, ainda acima de um ano antes, e o pré-sal respondeu por 82,1% do total, segundo a ANP.\n\nPoço exploratório é o que procura petróleo em áreas novas, e é dele que saem as descobertas que vão sustentar a produção daqui a alguns anos. Das nove perfurações contadas pelo Ineep, quatro foram no mar e cinco em terra. O instituto avalia que 2026 pode fechar com o menor número de poços exploratórios do século.",
+    "destaque": "9",
+    "legenda": "perfurações exploratórias iniciadas até 12 de dezembro",
+    "fontes": [
+      {
+        "nome": "eixos (artigo do Ineep)",
+        "url": "https://eixos.com.br/petroleo-e-gas/ep-no-brasil-em-2026-recordes-na-producao-e-enfraquecimento-exploratorio/"
+      },
+      {
+        "nome": "Sindipetro Unificado (boletim do Ineep)",
+        "url": "https://sindipetrosp.org.br/o-brasil-nunca-produziu-tanto-petroleo-mas-quase-parou-de-procurar/"
+      },
+      {
+        "nome": "ANP (produção de outubro)",
+        "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-divulga-dados-consolidados-da-producao-de-petroleo-e-gas-em-outubro-de-2026"
+      },
+      {
+        "nome": "Gazeta Mercantil (agosto e setembro)",
+        "url": "https://gazetamercantil.com/producao-petroleo-gas-brasil-recorde-setembro-2026"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/34429579/pexels-photo-34429579.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/offshore-drilling-rig-at-sunset-over-ocean-34429579/",
+    "slug": "petroleo-producao-de-petroleo-bate-recorde-e-exploracao-encolhe"
+  },
+  {
+    "data": "2026-12-29",
+    "setor": "gas",
+    "titulo": "ANP define metas de biometano para 29 empresas",
+    "resumo": "A diretoria da ANP aprovou as metas individuais de 2026 do mandato de biometano, que valem para 29 produtores e importadores de gás natural. Juntas, as metas somam 104.556 Certificados de Garantia de Origem de Biometano, os CGOBs, calculados de forma proporcional a partir de 11 de dezembro.",
+    "explicacao": "Pela Lei do Combustível do Futuro, produtores e importadores de gás natural precisam descarbonizar 0,5% do consumo de gás em 2026 com biometano, o gás renovável feito a partir de resíduos orgânicos. Eles comprovam a meta comprando e dando baixa nos CGOBs, que garantem a origem do biometano produzido.\n\nA plataforma de emissão, desenvolvida pelo Serpro, entrou em operação em 10 de dezembro e já registrou mais de 100 mil certificados. Segundo a ANP, 13 produtores estão certificados para emitir. Para 2027, o Ministério de Minas e Energia propôs elevar a meta para 1%.",
+    "destaque": "29",
+    "legenda": "empresas obrigadas a cumprir a meta de biometano de 2026",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/politica/anp-aprova-metas-individuais-de-cgobs-29-empresas-terao-que-cumprir-mandato-do-biometano/"
+      },
+      {
+        "nome": "Portal Energia Limpa",
+        "url": "https://energialimpa.live/anp-define-metas-individuais-para-29-cgobs-exigindo-biometano-em-2026/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/40786137/pexels-photo-40786137.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/industrial-pipes-and-valves-system-in-detail-40786137/",
+    "slug": "gas-anp-define-metas-de-biometano-para-29-empresas"
+  },
+  {
+    "data": "2026-12-29",
+    "setor": "petroleo",
+    "titulo": "Brent segue acima de US$ 90 com proposta de diálogo ao Irã",
+    "resumo": "O petróleo Brent foi negociado acima de US$ 90 o barril nesta segunda-feira (28), entre a esperança de negociação entre Estados Unidos e Irã e novos ataques a petroleiros perto do Estreito de Ormuz. O vice-presidente americano, JD Vance, propôs conversas diretas com Teerã, que ainda não respondeu, segundo a Reuters.",
+    "explicacao": "A proposta foi enviada no início do mês e também foi assinada pelo secretário do Tesouro, Scott Bessent, segundo o site Axios. O Irã diz que só suspende as restrições em Ormuz e volta a negociar se sete condições forem atendidas, entre elas o fim do bloqueio naval americano aos portos iranianos e das sanções ao petróleo do país.\n\nNo domingo, segundo a agência britânica de segurança marítima UKMTO, um petroleiro foi atingido por um projétil a 18 milhas náuticas de Khasab, em Omã. Para o Brasil, o preço do barril pesa no custo dos combustíveis importados e na distância entre os preços da Petrobras e os do mercado internacional.",
+    "destaque": "US$ 90",
+    "legenda": "por barril, patamar em que o Brent foi negociado na segunda",
+    "fontes": [
+      {
+        "nome": "Reuters (via Arab News)",
+        "url": "https://www.arabnews.com/energy/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks-3018003"
+      },
+      {
+        "nome": "Reuters (via Yahoo Finance)",
+        "url": "https://finance.yahoo.com/energy/articles/oil-falls-us-push-direct-022348252.html"
+      },
+      {
+        "nome": "Fortune",
+        "url": "https://fortune.com/article/price-of-oil-12-28-2026/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/11718060/pexels-photo-11718060.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/an-oil-rig-in-middle-of-body-of-water-11718060/",
+    "slug": "petroleo-brent-segue-acima-de-us-90-com-proposta-de-dialogo-ao-ira"
+  },
+  {
+    "data": "2026-12-29",
+    "setor": "gas",
+    "titulo": "ANP abre consulta sobre plataformas de negociação de gás",
+    "resumo": "A ANP abriu consulta pública de 15 dias sobre a minuta de acordo de cooperação técnica para a habilitação provisória de entidades administradoras de mercado de gás natural. A regra é transitória e vale enquanto a agência não regulamenta o tema de forma definitiva.",
+    "explicacao": "O mercado organizado de gás é um espaço físico ou sistema eletrônico onde agentes autorizados pela ANP negociam ou registram operações com gás natural ou biometano. A entidade administradora registra os contratos fechados na sua plataforma, verifica se seguem a regulamentação, dá visibilidade a preços e volumes e garante à ANP acesso aos contratos.\n\nA figura foi criada pela Lei do Gás, de 2021. Entre os interessados estão a GasHub, plataforma de negociação em operação desde dezembro de 2025, e a BBGN, que pediu habilitação em maio de 2025. A nota técnica da agência recomenda incluir a regra definitiva na agenda regulatória de 2027 e 2028.",
+    "destaque": "15 dias",
+    "legenda": "de consulta pública sobre a habilitação provisória",
+    "fontes": [
+      {
+        "nome": "ANP",
+        "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/gas-natural-anp-fara-consulta-publica-sobre-minuta-de-acordo-de-cooperacao-para-entidade-administradora"
+      },
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/gas-natural/mercado-de-gas/o-que-e-a-entidade-administradora-do-mercado-de-gas-e-quais-sao-os-candidatos-a-exercer-a-funcao/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/7244719/pexels-photo-7244719.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/blue-gas-pipe-with-a-valve-7244719/",
+    "slug": "gas-anp-abre-consulta-sobre-plataformas-de-negociacao-de-gas"
+  },
+  {
+    "data": "2026-12-29",
+    "setor": "luz",
+    "titulo": "MME abre consulta sobre eficiência energética de prédios",
+    "resumo": "O Comitê Gestor de Indicadores e Níveis de Eficiência Energética (CGIEE), ligado ao Ministério de Minas e Energia (MME), abriu consulta pública sobre três propostas de regulamento para avaliar e classificar a eficiência energética de edificações. As contribuições vão até 4 de fevereiro de 2027.",
+    "explicacao": "As minutas tratam de edificações residenciais, de edificações comerciais, de serviços e públicas, e dos requisitos para verificar se um prédio cumpre os critérios de desempenho. Eficiência energética, nesse caso, é a capacidade de um prédio gastar menos energia com iluminação, ar-condicionado e aquecimento de água para oferecer o mesmo conforto.\n\nA consulta foi aberta pela Resolução CGIEE nº 3, publicada em edição extra do Diário Oficial da União em 22 de dezembro. As contribuições podem ser enviadas pelo portal de consultas públicas do MME e pelo Brasil Participativo, e o texto ainda não é a versão final dos regulamentos.",
+    "destaque": "3",
+    "legenda": "propostas de regulamento em consulta até fevereiro",
+    "fontes": [
+      {
+        "nome": "Atlas Público (DOU)",
+        "url": "https://atlaspublico.com.br/noticias/comite-gestor-de-eficiencia-energetica-abre-consulta-114209"
+      },
+      {
+        "nome": "Conexão MT (MME)",
+        "url": "https://conexaomt.com/brasil/mme-abre-consulta-publica-sobre-regulamentacao-da-eficiencia-energetica-de-edificacoes"
+      },
+      {
+        "nome": "CanalEnergia",
+        "url": "https://www.canalenergia.com.br/noticias/53363667/mme-abre-consulta-sobre-eficiencia-energetica-em-edificacoes"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/33566793/pexels-photo-33566793.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/modern-glass-office-building-facade-33566793/",
+    "slug": "luz-mme-abre-consulta-sobre-eficiencia-energetica-de-predios"
+  },
+  {
     "data": "2026-12-28",
     "setor": "hidrogenio",
     "titulo": "Projetos de hidrogênio limpo para 2030 encolhem, diz AIE",

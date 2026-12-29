@@ -996,5 +996,47 @@
         "Consulta pública do edital do leilão de hidrogênio"
       ]
     ]
+  },
+  {
+    "data": "2026-12-29",
+    "titulo": "Gasolina abaixo do preço de importação e o barril acima de US$ 90",
+    "autor": "Arilson Júnior",
+    "capa_numero": "18%",
+    "capa_texto": "é quanto a gasolina vendida pela Petrobras às distribuidoras estava abaixo da paridade de importação em 22 de dezembro, segundo cálculo do BTG Pactual.",
+    "noticias": [
+      {
+        "slug": "petroleo-gasolina-da-petrobras-esta-18-abaixo-da-paridade-diz-btg",
+        "numero": "R$ 3,08",
+        "legenda": "por litro, preço da gasolina às distribuidoras em 22 de dezembro",
+        "texto": "O BTG estima a paridade de importação em R$ 3,75 e avalia que a Petrobras provavelmente precisará elevar o preço para cumprir a estratégia comercial de 2026."
+      },
+      {
+        "slug": "petroleo-petrobras-da-mais-seis-meses-a-estrategia-de-preco-do-diesel",
+        "numero": "30/6/2027",
+        "legenda": "novo limite para apurar a estratégia de preços de 2026",
+        "texto": "A Petrobras ampliou em até seis meses o prazo, em caráter excepcional, e informou que a medida, por si só, não representa reajuste."
+      },
+      {
+        "slug": "petroleo-brent-segue-acima-de-us-90-com-proposta-de-dialogo-ao-ira",
+        "numero": "US$ 90",
+        "legenda": "patamar acima do qual o Brent foi negociado na segunda (28)",
+        "texto": "Os Estados Unidos propuseram conversas diretas ao Irã, que ainda não respondeu, enquanto novos ataques a petroleiros ocorreram perto de Ormuz."
+      }
+    ],
+    "leitura": "A gasolina da Petrobras segue abaixo do preço de importação, o barril continua acima de US$ 90 e a empresa ganhou até junho de 2027 para fechar a conta da estratégia de 2026. Para o BTG, um reajuste da gasolina é provável, mas ainda não há anúncio da Petrobras.",
+    "acompanhar": [
+      [
+        "31 de dezembro",
+        "Fim da alíquota zero dos tributos federais sobre a gasolina"
+      ],
+      [
+        "Janeiro a dezembro de 2027",
+        "Apuração regular da estratégia de preços de 2027, que não muda"
+      ],
+      [
+        "30 de junho de 2027",
+        "Prazo final da apuração da estratégia de preços de 2026"
+      ]
+    ]
   }
 ]
