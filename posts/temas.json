@@ -1038,5 +1038,47 @@
         "Prazo final da apuração da estratégia de preços de 2026"
       ]
     ]
+  },
+  {
+    "data": "2026-12-30",
+    "titulo": "P-82 em Búzios, a P-79 no topo e a exploração em baixa",
+    "autor": "Arilson Júnior",
+    "capa_numero": "450 mil",
+    "capa_texto": "barris por dia é quanto a P-80 e a P-82 podem somar em Búzios, segundo a Petrobras, cerca de 34% a mais na capacidade instalada do campo.",
+    "noticias": [
+      {
+        "slug": "petroleo-p-82-chega-a-buzios-com-modulos-feitos-no-espirito-santo",
+        "numero": "225 mil",
+        "legenda": "barris por dia de capacidade da P-82",
+        "texto": "A plataforma chegou a Búzios na terça (29), com parte dos módulos de processo construída em Aracruz, no Espírito Santo, e deve operar em 2027."
+      },
+      {
+        "slug": "petroleo-p-79-chega-a-180-mil-barris-por-dia-antes-do-previsto",
+        "numero": "180 mil",
+        "legenda": "barris por dia alcançados pela P-79 no dia 23",
+        "texto": "Segundo a Petrobras, a plataforma chegou à capacidade máxima mais de dois meses antes do previsto no Plano de Negócios 2027-2031."
+      },
+      {
+        "slug": "petroleo-producao-de-petroleo-bate-recorde-e-exploracao-encolhe",
+        "numero": "9",
+        "legenda": "perfurações exploratórias iniciadas no país até 12 de dezembro",
+        "texto": "A produção de petróleo e gás passou de 6 milhões de barris de óleo equivalente por dia em agosto e setembro, segundo a ANP, enquanto a exploração ficou em baixa, segundo o Ineep."
+      }
+    ],
+    "leitura": "Búzios ganha capacidade em ritmo acelerado, com duas plataformas chegando no mesmo mês e a P-79 no topo antes do prazo. A produção dos próximos anos está apoiada nessas unidades, enquanto o número de perfurações para encontrar novas reservas segue baixo, segundo o Ineep.",
+    "acompanhar": [
+      [
+        "2027",
+        "Início da operação da P-80 e da P-82"
+      ],
+      [
+        "Fim de 2027",
+        "Meta de 11 plataformas em operação em Búzios"
+      ],
+      [
+        "2027 a 2031",
+        "Plano de US$ 122 bilhões da Petrobras, com mais de 70% em exploração e produção"
+      ]
+    ]
   }
 ]

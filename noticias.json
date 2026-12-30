@@ -1,5 +1,96 @@
 [
   {
+    "data": "2026-12-30",
+    "setor": "petroleo",
+    "titulo": "Gasolina terá desconto menor de impostos em janeiro",
+    "resumo": "O governo planeja reduzir de R$ 0,89 para R$ 0,79 por litro a desoneração dos tributos federais sobre a gasolina a partir de 1º de janeiro, com a volta da cobrança da Cide, segundo o UOL e uma fonte da área econômica ouvida pela Reuters. O novo decreto, que deve valer até 31 de janeiro, ainda não havia sido publicado na terça-feira (29).",
+    "explicacao": "Hoje, três tributos federais estão zerados na gasolina: PIS/Pasep, Cofins e Cide-Combustíveis. Pelo plano, PIS/Pasep e Cofins, que somam R$ 0,79 por litro, continuam zerados, e a Cide, de R$ 0,10, volta a ser cobrada. Como a gasolina vendida nos postos leva 32% de etanol anidro, o efeito estimado na bomba é de cerca de R$ 0,07 por litro, se houver repasse integral.\n\nEm 1º de fevereiro, o ICMS, imposto estadual, sobe de R$ 1,57 para R$ 1,64 por litro de gasolina, conforme convênio aprovado pelo Confaz, o conselho que reúne as secretarias de Fazenda dos estados. O etanol hidratado mantém em janeiro a desoneração e a subvenção de R$ 0,428 por litro.",
+    "destaque": "R$ 0,10",
+    "legenda": "por litro a menos no desconto dos tributos federais",
+    "fontes": [
+      {
+        "nome": "ND+ (Reuters)",
+        "url": "https://ndmais.com.br/economia/desoneracao-da-gasolina-sera-reduzida-em-janeiro/"
+      },
+      {
+        "nome": "Tribuna Online (UOL)",
+        "url": "https://tribunaonline.com.br/economia/desoneracao-da-gasolina-desconto-menor/"
+      },
+      {
+        "nome": "Melhor Investimento",
+        "url": "https://melhorinvestimento.net/noticias/subsidio-a-gasolina-janeiro-2027"
+      },
+      {
+        "nome": "Times Brasil",
+        "url": "https://timesbrasil.com.br/brasil/desoneracao-dos-combustiveis-vence-em-dezembro-e-abre-primeiro-desafio-economico-de-trabuco/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1646836724019-0e0f16757c93?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "Marek Studzinski / Unsplash",
+    "foto_link": "https://unsplash.com/photos/a-person-pumping-gas-into-a-car-at-a-gas-station-kInJXRQVOss",
+    "slug": "petroleo-gasolina-tera-desconto-menor-de-impostos-em-janeiro"
+  },
+  {
+    "data": "2026-12-30",
+    "setor": "petroleo",
+    "titulo": "P-82 chega a Búzios com módulos feitos no Espírito Santo",
+    "resumo": "A plataforma P-82, décima unidade do campo de Búzios, no pré-sal da Bacia de Santos, chegou ao campo na terça-feira (29), depois de 72 dias de viagem desde Singapura. Com capacidade para produzir 225 mil barris de petróleo por dia, ela deve entrar em operação em 2027.",
+    "explicacao": "A P-82 é um FPSO, um navio-plataforma que produz, processa, armazena e transfere petróleo. Ela poderá processar 12 milhões de metros cúbicos de gás por dia e será ligada a 16 poços, sendo 9 produtores e 7 injetores. Parte dos módulos de processo foi construída no estaleiro Seatrium, em Aracruz, no Espírito Santo, e a montagem final foi feita em Singapura.\n\nÉ a segunda plataforma a chegar a Búzios neste mês, depois da P-80. Segundo a Petrobras, as duas juntas podem somar até 450 mil barris por dia, cerca de 34% a mais na capacidade instalada do campo, que tem como sócias CNOOC, CNPC e PPSA e deve ter 11 plataformas em operação até o fim de 2027.",
+    "destaque": "225 mil",
+    "legenda": "barris por dia de capacidade da P-82",
+    "fontes": [
+      {
+        "nome": "Petrobras",
+        "url": "https://agencia.petrobras.com.br/w/institucional/petrobras-platform-p-82-b%C3%BAzios-10-arrives-at-the-b%C3%BAzios-field"
+      },
+      {
+        "nome": "CNN Brasil (Estadão Conteúdo)",
+        "url": "https://www.cnnbrasil.com.br/infra/petrobras-informa-que-plataforma-p-82-chegou-ao-campo-de-buzios/"
+      },
+      {
+        "nome": "Folha do ES",
+        "url": "https://folhadoes.com/plataforma-p-82-modulos-es-buzios/"
+      }
+    ],
+    "video": "",
+    "arte": "<path d=\"M15 175c20 8 40 8 60 0s40-8 60 0 40 8 60 0\"/><path d=\"M30 160h150l-12 15H42z\"/><path d=\"M45 160v-30h40v30M95 160v-45h35v45M140 160v-25h30v25\"/><path d=\"M112 115V60l-10 20M112 60l10 20\"/><path d=\"M155 135l20-60\"/><path d=\"M175 75c-6-8 2-14 0-22 8 6 8 14 0 22z\"/><path d=\"M55 145h20M102 135h20\"/>",
+    "foto": "",
+    "foto_credito": "",
+    "foto_link": "",
+    "slug": "petroleo-p-82-chega-a-buzios-com-modulos-feitos-no-espirito-santo"
+  },
+  {
+    "data": "2026-12-30",
+    "setor": "luz",
+    "titulo": "Térmicas poderão gerar menos em sobra de energia até 2027",
+    "resumo": "O Ministério de Minas e Energia (MME) prorrogou até 31 de dezembro de 2027 o mecanismo que permite a usinas térmicas inflexíveis reduzir voluntariamente a geração quando há sobra de energia no Sistema Interligado Nacional (SIN). A Portaria Normativa 150/2026 foi publicada em edição extra do Diário Oficial da União na segunda-feira (28) e muda apenas o prazo.",
+    "explicacao": "Térmicas inflexíveis são usinas que precisam gerar uma quantidade mínima de energia de forma contínua. Pelo mecanismo, criado em 2025 para reduzir o curtailment, que é o corte da geração eólica e solar, essas usinas podem oferecer ao Operador Nacional do Sistema Elétrico (ONS) uma redução por até dois meses, informando a quantidade de energia, o período e o desconto na receita fixa.\n\nA oferta só é aceita se não comprometer a segurança do sistema nem aumentar os custos do setor. Podem participar as térmicas despachadas centralmente pelo ONS e com contratos no mercado regulado, que continuam disponíveis para serem acionadas quando necessário.",
+    "destaque": "2 meses",
+    "legenda": "é o período máximo de cada oferta de redução",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/politica/mme-prorroga-regras-de-reducao-da-inflexibilidade-das-termicas-por-mais-um-ano"
+      },
+      {
+        "nome": "Atlas Público (DOU)",
+        "url": "https://atlaspublico.com.br/noticias/mme-prorroga-ate-31-de-dezembro-de-2027-a-vigencia-das-115516"
+      },
+      {
+        "nome": "Portal Energia Limpa",
+        "url": "https://energialimpa.live/mme-estende-prazo-do-mecanismo-que-permite-usinas-termicas-reduzir-geracao-em-sobreoferta/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1509390288171-ce2088f7d08e?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "American Public Power Association / Unsplash",
+    "foto_link": "https://unsplash.com/photos/power-plant-illuminated-at-night-bv2pvCGMtzg",
+    "slug": "luz-termicas-poderao-gerar-menos-em-sobra-de-energia-ate-2027"
+  },
+  {
     "data": "2026-12-29",
     "setor": "petroleo",
     "titulo": "Gasolina da Petrobras está 18% abaixo da paridade, diz BTG",
