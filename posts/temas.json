@@ -1080,5 +1080,47 @@
         "Plano de US$ 122 bilhões da Petrobras, com mais de 70% em exploração e produção"
       ]
     ]
+  },
+  {
+    "data": "2026-12-31",
+    "titulo": "Gás de Vaca Muerta, nova rota pela Bolívia e o fracking em debate",
+    "autor": "Arilson Júnior",
+    "capa_numero": "4 milhões",
+    "capa_texto": "de metros cúbicos por dia é quanto gás argentino a nova rota pela Bolívia pode levar ao Brasil, ante 1,7 milhão na rota atual.",
+    "noticias": [
+      {
+        "slug": "gas-gas-argentino-testa-nova-rota-ate-o-brasil-pela-bolivia",
+        "numero": "1,7 milhão",
+        "legenda": "de m³ por dia é o limite do duto Madrejones",
+        "texto": "A TotalEnergies testou o gasoduto Juana Azurduy, que pode ampliar para entre 3 e 4 milhões de metros cúbicos por dia a passagem do gás argentino."
+      },
+      {
+        "slug": "gas-gas-de-vaca-muerta-comeca-a-chegar-a-csn-no-rio",
+        "numero": "12 meses",
+        "legenda": "de contrato da PAE com a CSN",
+        "texto": "Desde novembro, a Pan American Energy entrega gás de Vaca Muerta à CSN no Rio, em contrato interruptível fechado no mercado livre."
+      },
+      {
+        "slug": "gas-mme-se-opoe-a-projeto-que-proibe-o-fracking-no-brasil",
+        "numero": "1935/2019",
+        "legenda": "é o projeto de lei que proíbe o fracking",
+        "texto": "O MME é contra a proibição e diz que as regras atuais bastam. A ANP avalia que a proibição seria um obstáculo para ampliar a oferta interna de gás."
+      }
+    ],
+    "leitura": "O gás de Vaca Muerta, extraído por fraturamento hidráulico, já chega à indústria brasileira e pode ganhar uma passagem maior pela Bolívia. Ao mesmo tempo, o Congresso discute proibir a mesma técnica no Brasil, e o governo e a ANP defendem manter as regras atuais.",
+    "acompanhar": [
+      [
+        "Próximos meses",
+        "Volumes que os compradores vão reservar na rota pelo Juana Azurduy"
+      ],
+      [
+        "Comissão de Meio Ambiente",
+        "Parecer do relator Tião Medeiros sobre o PL 1935/2019"
+      ],
+      [
+        "Janeiro de 2027",
+        "Rui Costa assume o Ministério de Minas e Energia"
+      ]
+    ]
   }
 ]

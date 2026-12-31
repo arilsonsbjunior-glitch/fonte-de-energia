@@ -1,6 +1,143 @@
 [
   {
     "data": "2026-12-30",
+    "setor": "luz",
+    "titulo": "Falta de luz mais que dobra em dezembro, aponta Aneel",
+    "resumo": "A média diária de unidades consumidoras sem energia no país chegou a 238.749 em dezembro, até o dia 30, contra 94.877 no mesmo período de 2025, uma alta de cerca de 151%. Os dados são do monitoramento contínuo da Agência Nacional de Energia Elétrica (Aneel).",
+    "explicacao": "O pior momento do mês foi no dia 2, às 18h20, com 1.224.345 unidades sem luz ao mesmo tempo. A maior parte das ocorrências, 94,24%, foi de desligamentos não programados. Em média, 0,26% de todas as unidades do país ficaram sem energia por dia, contra 0,10% em dezembro de 2025.\n\nO mês teve alertas de onda de calor em várias regiões, mas a Aneel afirma que a relação de causa e efeito com o calor não foi confirmada e pode ser analisada. A agência pediu explicações à Light, distribuidora do Rio de Janeiro, sobre 449 ocorrências com mais de 24 horas de duração, que deixaram 14.956 unidades sem fornecimento.",
+    "destaque": "151%",
+    "legenda": "de alta na média diária de unidades sem luz em dezembro",
+    "fontes": [
+      {
+        "nome": "O Povo (Agência Estado)",
+        "url": "https://www.opovo.com.br/noticias/economia/2026/12/30/aneel-registra-alta-de-151-nas-interrupcoes-de-energia-em-dezembro-em-meio-a-onda-de-calor.html"
+      },
+      {
+        "nome": "InfoMoney (Estadão Conteúdo)",
+        "url": "https://www.infomoney.com.br/minhas-financas/apagoes-mais-que-dobram-em-dezembro-e-deixam-239-mil-imoveis-sem-luz-por-dia/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.unsplash.com/photo-1755019859662-181eeb93a1de?auto=format&fit=crop&w=1200&q=80",
+    "foto_credito": "Kenneth Running / Unsplash",
+    "foto_link": "https://unsplash.com/photos/dark-stormy-sky-with-power-lines-and-tree-branches-joRqWE9V4Qg",
+    "slug": "luz-falta-de-luz-mais-que-dobra-em-dezembro-aponta-aneel"
+  },
+  {
+    "data": "2026-12-30",
+    "setor": "gas",
+    "titulo": "Gás argentino testa nova rota até o Brasil pela Bolívia",
+    "resumo": "A TotalEnergies testou o envio de gás argentino ao Brasil pelo gasoduto Juana Azurduy, que liga a Argentina à Bolívia. Hoje o gás passa pelo duto Madrejones, da Refinor, limitado a 1,7 milhão de metros cúbicos por dia, e a nova rota pode permitir entre 3 e 4 milhões de metros cúbicos por dia.",
+    "explicacao": "O gás sai da Bacia Neuquina, onde fica a formação de Vaca Muerta, atravessa a Bolívia pela rede da estatal YPFB e chega ao Brasil. O teste foi feito com volumes pequenos e, segundo o site argentino Shale24, também teve gás da Pan American Energy (PAE).\n\nCom uma passagem maior, mais gás argentino pode chegar ao mercado brasileiro, onde distribuidoras e indústrias já compram de fornecedores além da Petrobras. Em novembro, a PAE começou a entregar gás de Vaca Muerta à CSN, no Rio de Janeiro.",
+    "destaque": "4 milhões",
+    "legenda": "de metros cúbicos por dia é o teto da nova rota, ante 1,7 milhão hoje",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/gas-natural/mercado-de-gas/totalenergies-testa-nova-rota-que-permitira-ampliar-exportacao-de-gas-argentino-ao-brasil-via-bolivia/"
+      },
+      {
+        "nome": "Shale24",
+        "url": "https://www.shale24.com/oil-gas/la-ruta-gas-argentino-brasil-bolivia-ya-admite-4-millones-m-diarios-tras-prueba-totalenergies-pae-juana-azurduy-n2438"
+      },
+      {
+        "nome": "Runrún Energético",
+        "url": "https://runrunenergetico.com/prueban-el-juana-azurduy-para-exportar-gas-de-vaca-muerta-a-brasil/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/17963031/pexels-photo-17963031.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/17963031/",
+    "slug": "gas-gas-argentino-testa-nova-rota-ate-o-brasil-pela-bolivia"
+  },
+  {
+    "data": "2026-12-30",
+    "setor": "gas",
+    "titulo": "MME se opõe a projeto que proíbe o fracking no Brasil",
+    "resumo": "O Ministério de Minas e Energia (MME) se posicionou contra o projeto de lei 1935/2019, que proíbe o fraturamento hidráulico para produzir petróleo e gás não convencionais. Para o ministério, as regras atuais já são suficientes.",
+    "explicacao": "O fraturamento hidráulico, conhecido como fracking, é a técnica usada para produzir petróleo e gás em reservatórios não convencionais, como o folhelho, popularmente chamado de xisto. O projeto está na Comissão de Meio Ambiente, com relatoria do deputado Tião Medeiros (PP/PR).\n\nSegundo a eixos e o Portal Energia Limpa, a ANP, a Agência Nacional do Petróleo, avalia que a proibição seria um obstáculo para ampliar a oferta de gás produzido no país. O gás de Vaca Muerta, na Argentina, que já chega ao Brasil, é extraído com essa técnica.",
+    "destaque": "1935/2019",
+    "legenda": "é o número do projeto de lei que proíbe o fracking",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/politica/congresso/mme-se-opoe-a-projeto-de-lei-que-proibe-fracking/"
+      },
+      {
+        "nome": "Portal Energia Limpa",
+        "url": "https://energialimpa.live/mme-rejeita-pl-que-proibe-fracking-mantem-debate-sobre-energia-no-brasil/"
+      },
+      {
+        "nome": "IHU Unisinos (reproduz ((o))eco)",
+        "url": "https://www.ihu.unisinos.br/646883-ambientalistas-criticam-importacao-de-gas-natural-argentino-extraido-por-fracking"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/37793901/pexels-photo-37793901.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/37793901/",
+    "slug": "gas-mme-se-opoe-a-projeto-que-proibe-o-fracking-no-brasil"
+  },
+  {
+    "data": "2026-12-30",
+    "setor": "renovaveis",
+    "titulo": "ANP libera combustível de navio com até 30% de biodiesel",
+    "resumo": "A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) autorizou a Petrobras, em caráter especial, a vender bunker, o combustível de navios, com até 30% de biodiesel. O limite anterior era de 24%.",
+    "explicacao": "A mistura é voluntária, e a Petrobras continua obrigada a fornecer o combustível marítimo sem biodiesel quando o cliente pedir. A autorização vale até a ANP concluir a revisão das regras dos combustíveis para navegação.\n\nSegundo a ANP, a medida contribui para a descarbonização do transporte marítimo. No diesel vendido nos postos, a mistura obrigatória de biodiesel é de 15%.",
+    "destaque": "30%",
+    "legenda": "de biodiesel no combustível de navio, ante 24% antes",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/combustiveis-e-bioenergia/biocombustiveis/anp-autoriza-petrobras-a-vender-bunker-com-ate-30-de-biodiesel/"
+      },
+      {
+        "nome": "InfoMoney (Reuters)",
+        "url": "https://www.infomoney.com.br/mercados/anp-autoriza-petrobras-a-vender-combustivel-de-navio-com-ate-30-de-biodiesel/"
+      },
+      {
+        "nome": "Terra (Reuters)",
+        "url": "https://www.terra.com.br/economia/anp-autoriza-petrobras-a-vender-combustivel-maritimo-com-maior-teor-de-biodiesel,c99816cd4a25abaeb4756b85a8bfde08fa2b6mfx.html"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/12770578/pexels-photo-12770578.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Sven Wittrock / Pexels",
+    "foto_link": "https://www.pexels.com/photo/a-container-ship-in-a-port-12770578/",
+    "slug": "renovaveis-anp-libera-combustivel-de-navio-com-ate-30-de-biodiesel"
+  },
+  {
+    "data": "2026-12-30",
+    "setor": "petroleo",
+    "titulo": "Brent cai 2,62% com estoques maiores nos EUA",
+    "resumo": "O petróleo Brent fechou a quarta-feira (30) em queda de 2,62%, a US$ 87,03 por barril. Os estoques de petróleo dos Estados Unidos subiram 5 milhões de barris na semana encerrada em 25 de dezembro, para 428,3 milhões, segundo a Administração de Informação de Energia (EIA).",
+    "explicacao": "Analistas esperavam uma queda de 2,1 milhões de barris nos estoques americanos, e o aumento reforçou a expectativa de sobra de petróleo no mercado. Os ataques a navios no Estreito de Ormuz seguem no radar, porque podem atrapalhar essa sobra prevista.\n\nO Brent é a principal referência para o petróleo produzido no Brasil e entra na conta da paridade de importação dos combustíveis. Na terça-feira (29), o barril tinha fechado a US$ 89,37.",
+    "destaque": "US$ 87,03",
+    "legenda": "por barril de Brent no fechamento de quarta (30)",
+    "fontes": [
+      {
+        "nome": "Notícias ao Minuto (Lusa)",
+        "url": "https://www.noticiasaominuto.com/economia/3106966/cotacao-do-brent-cai-2-62-para-87-03-dolares-apos-aumento-das-reservas-nos-eua"
+      },
+      {
+        "nome": "Imprensa 24h (Reuters)",
+        "url": "https://imprensa24h.com.br/ouro-petroleo-soja-milho-cafe-commodities-30-dezembro-2026/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/1036866/pexels-photo-1036866.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Alexander Bobrov / Pexels",
+    "foto_link": "https://www.pexels.com/photo/photo-of-ship-1036866/",
+    "slug": "petroleo-brent-cai-2-62-com-estoques-maiores-nos-eua"
+  },
+  {
+    "data": "2026-12-30",
     "setor": "petroleo",
     "titulo": "Gasolina terá desconto menor de impostos em janeiro",
     "resumo": "O governo planeja reduzir de R$ 0,89 para R$ 0,79 por litro a desoneração dos tributos federais sobre a gasolina a partir de 1º de janeiro, com a volta da cobrança da Cide, segundo o UOL e uma fonte da área econômica ouvida pela Reuters. O novo decreto, que deve valer até 31 de janeiro, ainda não havia sido publicado na terça-feira (29).",
@@ -89,6 +226,31 @@
     "foto_credito": "American Public Power Association / Unsplash",
     "foto_link": "https://unsplash.com/photos/power-plant-illuminated-at-night-bv2pvCGMtzg",
     "slug": "luz-termicas-poderao-gerar-menos-em-sobra-de-energia-ate-2027"
+  },
+  {
+    "data": "2026-12-29",
+    "setor": "hidrogenio",
+    "titulo": "Hidrogênio verde entra em fase de cautela no Brasil",
+    "resumo": "Passado o entusiasmo dos primeiros anúncios, o mercado de hidrogênio verde no Brasil vive um momento de cautela, segundo reportagem da Folha. O custo de produção subiu 27% em um ano, de US$ 5,19 para US$ 6,58 por quilo, segundo a Clean Energy Latin America (Cela).",
+    "explicacao": "Hoje a produção industrial no país se limita à White Martins, com fábricas em Jacareí (SP), de cerca de 800 toneladas por ano, e em Pernambuco, de 156 toneladas por ano, além de iniciativas da Neoenergia e da EDP. Segundo a empresa, uma terceira fábrica deve ser anunciada em breve.\n\nO governo federal planeja para 2027 um leilão em que os projetos vão disputar créditos fiscais para a produção, e o edital ainda não foi publicado. Para especialistas ouvidos pela Folha, os compradores ainda demoram a aparecer, e o acesso à rede de transmissão e as regras incompletas seguem como entraves.",
+    "destaque": "US$ 6,58",
+    "legenda": "por quilo é o custo do hidrogênio verde, segundo a Cela",
+    "fontes": [
+      {
+        "nome": "O Tempo (Folhapress)",
+        "url": "https://www.otempo.com.br/economia/2026/12/29/passada-a-euforia-inicial-mercado-de-hidrogenio-verde-vive-momento-de-cautela-no-brasil"
+      },
+      {
+        "nome": "AHK Rio (Click Petróleo e Gás)",
+        "url": "https://brasilien-riodejaneiro.ahk.de/br/informacoes-legais/white-martins-lidera-no-hidrogenio-verde-e-prepara-nova-fabrica-mas-setor-ainda-enfrenta-entraves-regulatorios"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/6767963/pexels-photo-6767963.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Tom Fisk / Pexels",
+    "foto_link": "https://www.pexels.com/photo/6767963/",
+    "slug": "hidrogenio-hidrogenio-verde-entra-em-fase-de-cautela-no-brasil"
   },
   {
     "data": "2026-12-29",
