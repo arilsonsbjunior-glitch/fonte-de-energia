@@ -1122,5 +1122,47 @@
         "Rui Costa assume o Ministério de Minas e Energia"
       ]
     ]
+  },
+  {
+    "data": "2027-01-01",
+    "titulo": "Petróleo 48% mais caro em 2026 e a conta do diesel",
+    "autor": "Arilson Júnior",
+    "capa_numero": "48%",
+    "capa_texto": "foi a alta do petróleo Brent em 2026, que fechou o ano a US$ 90,33 o barril, enquanto o governo segue pagando parte do preço do diesel.",
+    "noticias": [
+      {
+        "slug": "petroleo-brent-fecha-2026-com-alta-de-cerca-de-48",
+        "numero": "US$ 90,33",
+        "legenda": "foi o fechamento do Brent em 31 de dezembro",
+        "texto": "O Brent subiu 7,13% no último pregão do ano, após relatos de que Donald Trump avalia novos ataques ao Irã. No fim de 2025, o barril valia US$ 60,85."
+      },
+      {
+        "slug": "petroleo-governo-prorroga-desconto-de-r-2-12-no-diesel-por-30-dias",
+        "numero": "R$ 2,12",
+        "legenda": "por litro é a subvenção ao diesel",
+        "texto": "O Ministério da Fazenda prorrogou a subvenção por mais 30 dias a partir de 27 de dezembro. Produtores e importadores descontam o valor do preço de venda."
+      },
+      {
+        "slug": "petroleo-petrobras-recebe-r-14-86-bi-de-subvencao-ao-diesel",
+        "numero": "R$ 14,86 bi",
+        "legenda": "recebidos pela Petrobras dos programas do diesel",
+        "texto": "Somando as subvenções à gasolina e ao gás de cozinha, a Petrobras já recebeu cerca de R$ 42,6 bilhões desses programas."
+      }
+    ],
+    "leitura": "Com o petróleo mais caro, o governo mantém a subvenção ao diesel para segurar o preço nos postos, e os valores pagos às empresas já somam dezenas de bilhões. A portaria que prorrogou o desconto não garante o benefício depois desses 30 dias.",
+    "acompanhar": [
+      [
+        "Fim de janeiro",
+        "Vencimento da prorrogação de 30 dias da subvenção ao diesel"
+      ],
+      [
+        "Janeiro de 2027",
+        "Rui Costa assume o Ministério de Minas e Energia"
+      ],
+      [
+        "Próximas semanas",
+        "Reação do petróleo às notícias sobre Estados Unidos e Irã"
+      ]
+    ]
   }
 ]

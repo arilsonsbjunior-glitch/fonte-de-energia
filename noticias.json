@@ -1,5 +1,159 @@
 [
   {
+    "data": "2026-12-31",
+    "setor": "petroleo",
+    "titulo": "Brent fecha 2026 com alta de cerca de 48%",
+    "resumo": "O petróleo Brent fechou a quinta-feira (31), último pregão de 2026, a US$ 90,33 o barril, alta de 7,13% no dia, após relatos na imprensa americana de que o presidente Donald Trump avalia novos ataques ao Irã. No fim de 2025, o barril valia US$ 60,85, o que dá uma alta de cerca de 48% no ano.",
+    "explicacao": "O Brent é a principal referência internacional de preço do petróleo. O WTI, referência dos Estados Unidos, também subiu forte no dia e fechou a US$ 80,87, alta de 5,9%.\n\nA alta do último pregão veio depois de reportagens de veículos americanos sobre reuniões de Trump com sua equipe de segurança nacional para discutir o Irã. Teerã afirmou estar pronto para se defender, e o mercado voltou a colocar no preço o risco de novos problemas na passagem de petroleiros pelo Estreito de Ormuz.",
+    "destaque": "48%",
+    "legenda": "de alta do Brent em 2026",
+    "fontes": [
+      {
+        "nome": "Gazeta do Povo (EFE)",
+        "url": "https://www.gazetadopovo.com.br/economia/ameaca-de-nova-ofensiva-contra-o-ira-faz-petroleo-disparar-e-fechar-2026-com-brent-a-us-9033/"
+      },
+      {
+        "nome": "Melhor Investimento",
+        "url": "https://melhorinvestimento.net/noticias/petroleo-brent-fecha-2026-alta-48"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/255552/pexels-photo-255552.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/gray-oil-mine-255552/",
+    "slug": "petroleo-brent-fecha-2026-com-alta-de-cerca-de-48"
+  },
+  {
+    "data": "2026-12-31",
+    "setor": "luz",
+    "titulo": "Governo aprova plano de R$ 3,3 trilhões em energia até 2036",
+    "resumo": "O Ministério de Minas e Energia (MME) aprovou o Plano Decenal de Expansão de Energia 2036 (PDE 2036), elaborado pela Empresa de Pesquisa Energética (EPE), em portaria publicada no Diário Oficial da União na quinta-feira (31). O plano prevê cerca de R$ 3,3 trilhões em investimentos entre 2027 e 2036 e uma geração de eletricidade cerca de 37% maior que a de 2026.",
+    "explicacao": "O PDE é o plano que orienta a expansão do setor de energia nos próximos dez anos. Para dar flexibilidade ao sistema elétrico, ele prevê 7,2 gigawatts (GW) em baterias, 2 GW em usinas hidrelétricas reversíveis e 4 GW em resposta da demanda, além de 31,9 mil quilômetros de novas linhas de transmissão.\n\nA micro e minigeração distribuída, como os painéis solares em telhados, chega a 92 GW em 2036, e o consumo de eletricidade, a 979 terawatts-hora (TWh). No gás natural, a produção líquida chega a 135 milhões de metros cúbicos por dia em 2036.",
+    "destaque": "R$ 3,3 tri",
+    "legenda": "em investimentos previstos entre 2027 e 2036",
+    "fontes": [
+      {
+        "nome": "MME (via Notícia in Foco)",
+        "url": "https://noticiainfoco.com.br/brasil/governo-do-brasil-aprova-o-plano-decenal-de-expansao-de-energia-2036/"
+      },
+      {
+        "nome": "Brasil 247",
+        "url": "https://www.brasil247.com/economia/governo-aprova-plano-que-preve-r-33-trilhoes-em-energia-ate-2036/"
+      },
+      {
+        "nome": "EPE (versão em consulta pública)",
+        "url": "https://www.epe.gov.br/pt/imprensa/noticias/mais-eletrico-mais-renovavel-mais-flexivel-pde-2036-projeta-a-energia-do-brasil-nos-proximos-dez-anos-e-abre-consulta-publica"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/35440924/pexels-photo-35440924.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/green-fields-with-wind-turbine-and-power-lines-35440924/",
+    "slug": "luz-governo-aprova-plano-de-r-3-3-trilhoes-em-energia-ate-2036"
+  },
+  {
+    "data": "2026-12-31",
+    "setor": "luz",
+    "titulo": "ONS prepara corte automático para excesso de energia",
+    "resumo": "O Operador Nacional do Sistema Elétrico (ONS) vai avançar em 2027 com o Esquema Regional de Alívio de Geração (Erag), mecanismo automático que reduz a geração em situações excepcionais de excesso de energia. As 15 distribuidoras envolvidas devem enviar seus planos de implantação até 15 de janeiro, e a conclusão está prevista até 31 de março.",
+    "explicacao": "As distribuidoras foram escolhidas pelo tamanho da micro e minigeração distribuída em suas áreas, como os painéis solares em telhados, que o ONS projeta chegar a 73 gigawatts em 2031. Quando sobra geração na rede, a frequência do sistema pode subir, e o Erag reduz esse risco.\n\nSegundo o diretor-geral do ONS, Marcio Rea, o Erag foi concebido como uma proteção adicional, para atuar automaticamente. A implantação será feita em duas etapas, e as distribuidoras também devem informar o que já têm implantado.",
+    "destaque": "15",
+    "legenda": "distribuidoras vão implantar o mecanismo automático",
+    "fontes": [
+      {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ons-prepara-novas-medidas-para-controlar-excedente-de-energia"
+      },
+      {
+        "nome": "O Tempo",
+        "url": "https://www.otempo.com.br/economia/2026/12/31/ons-deve-iniciar-medidas-para-controlar-excesso-de-energia-a-partir-de-15-de-janeiro"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/17762230/pexels-photo-17762230.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/solar-panels-on-house-roof-17762230/",
+    "slug": "luz-ons-prepara-corte-automatico-para-excesso-de-energia"
+  },
+  {
+    "data": "2026-12-30",
+    "setor": "petroleo",
+    "titulo": "Petrobras recebe R$ 14,86 bi de subvenção ao diesel",
+    "resumo": "A Petrobras informou na quarta-feira (30) que recebeu R$ 14,86 bilhões dos programas de subvenção ao diesel. Quase todo o valor, R$ 14,84 bilhões, se refere à Medida Provisória 1.391/2026, e R$ 21,4 milhões à MP 1.363/2026.",
+    "explicacao": "Na subvenção, o governo repassa um valor por litro de diesel a produtores e importadores, que em troca descontam esse valor do preço de venda. Os pagamentos agora recebidos pela Petrobras se referem a vendas feitas entre setembro e novembro.\n\nSomando as subvenções à gasolina e ao gás de cozinha (GLP), a Petrobras já recebeu cerca de R$ 42,6 bilhões desses programas, segundo o comunicado ao mercado.",
+    "destaque": "R$ 42,6 bi",
+    "legenda": "recebidos pela Petrobras em subvenções a diesel, gasolina e GLP",
+    "fontes": [
+      {
+        "nome": "Petrobras (comunicado à SEC)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001119639/000129281426005676/pbr20261230_6k.htm"
+      },
+      {
+        "nome": "InfoMoney (Reuters)",
+        "url": "https://infomoney.com.br/mercados/petrobras-recebe-r-1486-bi-em-subvencao-ao-diesel"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/5899357/pexels-photo-5899357.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Chrofit the man to call / Pexels",
+    "foto_link": "https://www.pexels.com/photo/tanker-on-street-5899357/",
+    "slug": "petroleo-petrobras-recebe-r-14-86-bi-de-subvencao-ao-diesel"
+  },
+  {
+    "data": "2026-12-30",
+    "setor": "gas",
+    "titulo": "ANP recusa prazo da Petrobras para gás de Caraguatatuba",
+    "resumo": "A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) renovou por apenas um mês, de 1º a 31 de janeiro de 2027, a autorização para a Petrobras vender o gás da Rota 1 com no mínimo 80% de metano, abaixo do piso de 85%. A agência recusou a última proposta da empresa para resolver o problema e cobra um cronograma mais curto até 15 de janeiro.",
+    "explicacao": "A Rota 1 leva o gás da plataforma de Mexilhão, na Bacia de Santos, até a unidade de tratamento de gás de Caraguatatuba (UTGCA), em São Paulo, e opera com autorizações excepcionais desde 2020. A Petrobras propôs uma nova unidade de processamento de gás natural (UPGN) de 8 milhões de metros cúbicos por dia, mais uma unidade de tratamento de 6 milhões, com início de operação em junho de 2032 e conclusão em maio de 2033.\n\nA área técnica da ANP pediu para encurtar esse prazo em 18 a 24 meses e vê risco de limitar o atendimento a novas demandas de gás em 2030 e 2031. Se não conseguir antecipar a obra, a Petrobras terá de apresentar justificativas técnicas e econômicas, com estudos de alternativas.",
+    "destaque": "80%",
+    "legenda": "de metano no gás autorizado, abaixo do piso de 85%",
+    "fontes": [
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/gas-natural/mercado-de-gas/anp-recusa-proposta-da-petrobras-e-volta-a-cobrar-antecipacao-da-adequacao-da-utgca/"
+      },
+      {
+        "nome": "InfoMoney (Estadão Conteúdo)",
+        "url": "https://infomoney.com.br/mercados/anp-autoriza-petrobras-a-vender-gas-fora-da-especificacao-em-janeiro"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/38343899/pexels-photo-38343899.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/industrial-refinery-tower-in-early-daylight-38343899/",
+    "slug": "gas-anp-recusa-prazo-da-petrobras-para-gas-de-caraguatatuba"
+  },
+  {
+    "data": "2026-12-30",
+    "setor": "hidrogenio",
+    "titulo": "Atlas mantém fábrica de fertilizante verde em Uberaba",
+    "resumo": "A Atlas Fertilizantes reafirmou na quarta-feira (30) o projeto de uma fábrica de nitrato de amônio verde em Uberaba (MG), com investimento estimado em US$ 1,1 bilhão, e disse manter o cronograma apresentado no início de dezembro. A manifestação veio depois de reportagem da Folha sobre a fase de cautela do mercado de hidrogênio verde no Brasil.",
+    "explicacao": "O projeto, chamado Uberaba Green Fertilizer (UGF), combina a produção de hidrogênio verde com a de fertilizante, com capacidade estimada de 530 mil toneladas de nitrato de amônio por ano. O hidrogênio verde substitui o gás natural no processo, e a fábrica vai precisar de 300 megawatts de energia renovável.\n\nEm dezembro, o projeto entrou na fase de FEED, a engenharia básica que antecede a decisão final de investimento. A empresa prevê cerca de 2 mil empregos na construção e 540 na operação.",
+    "destaque": "530 mil t",
+    "legenda": "de nitrato de amônio verde por ano",
+    "fontes": [
+      {
+        "nome": "Jornal da Manhã",
+        "url": "https://www.jmonline.com.br/politica/atlas-mantem-projeto-em-meio-a-alertas-sobre-hidrogenio-verde-1.697938"
+      },
+      {
+        "nome": "eixos",
+        "url": "https://eixos.com.br/hidrogenio/atlas-fertilizantes-avanca-para-fase-engenharia-do-projeto-de-amonia-verde-em-uberaba/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/2889442/pexels-photo-2889442.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/green-tractor-in-field-2889442/",
+    "slug": "hidrogenio-atlas-mantem-fabrica-de-fertilizante-verde-em-uberaba"
+  },
+  {
     "data": "2026-12-30",
     "setor": "luz",
     "titulo": "Falta de luz mais que dobra em dezembro, aponta Aneel",
