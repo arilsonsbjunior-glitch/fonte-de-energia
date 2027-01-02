@@ -1,5 +1,84 @@
 [
   {
+    "data": "2027-01-02",
+    "setor": "petroleo",
+    "titulo": "EUA e Israel voltam a atacar o Irã, que veta petroleiros no Golfo",
+    "resumo": "Estados Unidos e Israel voltaram a bombardear o Irã na noite de sexta-feira (1º), com explosões relatadas em Teerã, Mashhad, Isfahan e Bandar Abbas. Em resposta, a Guarda Revolucionária anunciou a proibição de petroleiros atracarem em terminais do Golfo Pérsico e do Golfo de Omã a partir das 17h de sábado (2), no horário de Teerã, e ameaçou os terminais que desrespeitarem a medida.",
+    "explicacao": "Bandar Abbas é um porto iraniano próximo ao Estreito de Ormuz, a passagem marítima por onde os petroleiros saem do Golfo. O presidente dos Estados Unidos, Donald Trump, ameaçou destruir o setor de energia do Irã caso Teerã ataque instalações de energia da região. Até a madrugada de sábado, não havia confirmação de ataque a instalações de petróleo no Golfo.\n\nO Brent, referência internacional do petróleo, fechou o último pregão de 2026 a US$ 90,33 o barril, alta de 7,1% no dia. Analistas ouvidos pela Reuters e pelo The National esperam nova alta na reabertura do mercado, e parte deles não descarta o barril perto de US$ 100, a depender da resposta iraniana.",
+    "destaque": "17h",
+    "legenda": "de sábado, em Teerã, começa o veto a petroleiros nos terminais do Golfo",
+    "fontes": [
+      {
+        "nome": "InfoMoney",
+        "url": "https://www.infomoney.com.br/mundo/ira-veta-petroleiros-golfo-ameaca-israel/"
+      },
+      {
+        "nome": "Reuters, via Sowetan",
+        "url": "https://www.sowetan.co.za/news/world/2027-01-02-renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/"
+      },
+      {
+        "nome": "The National",
+        "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/19704439/pexels-photo-19704439.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/view-of-an-oil-tanker-in-a-port-19704439/",
+    "slug": "petroleo-eua-e-israel-voltam-a-atacar-o-ira-que-veta-petroleiros-no-golfo"
+  },
+  {
+    "data": "2027-01-01",
+    "setor": "petroleo",
+    "titulo": "Petrobras reduz em 20,9% o querosene de aviação em janeiro",
+    "resumo": "A Petrobras reduziu em 20,9% o preço médio de venda do querosene de aviação às distribuidoras a partir de 1º de janeiro. A queda equivale a R$ 1,41 por litro em relação aos valores de dezembro.",
+    "explicacao": "O querosene de aviação, conhecido pela sigla QAV, é o combustível dos aviões a jato. O preço cobrado pela Petrobras das distribuidoras segue uma fórmula prevista em contrato e é ajustado mensalmente.\n\nA redução vale para a venda às distribuidoras e não significa uma queda equivalente no preço das passagens aéreas, que depende de outros custos das companhias.",
+    "destaque": "−20,9%",
+    "legenda": "no preço do querosene de aviação às distribuidoras",
+    "fontes": [
+      {
+        "nome": "Correio Braziliense",
+        "url": "https://www.correiobraziliense.com.br/economia/2027/01/7562211-querosene-de-aviacao-tem-reducao-de-209-anuncia-petrobras.html"
+      },
+      {
+        "nome": "Click Petróleo e Gás",
+        "url": "https://clickpetroleoegas.com.br/petrobras-reduz-preco-do-querosene-de-aviacao-as-distribuidoras-em-209-a-partir-de-janeiro-mhbb01"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/33300361/pexels-photo-33300361.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/airplane-refueling-at-airport-with-fuel-truck-33300361/",
+    "slug": "petroleo-petrobras-reduz-em-20-9-o-querosene-de-aviacao-em-janeiro"
+  },
+  {
+    "data": "2027-01-01",
+    "setor": "gas",
+    "titulo": "Gás do Povo tem novos preços de referência em 2027",
+    "resumo": "Uma portaria dos ministérios de Minas e Energia e da Fazenda, publicada em 22 de dezembro, atualizou os preços de referência do Gás do Povo para os vales emitidos em janeiro, fevereiro e março de 2027. Em janeiro, a atualização vale para sete estados; em fevereiro e março, para todos.",
+    "explicacao": "O Gás do Povo garante a recarga gratuita do botijão de 13 quilos para famílias do Cadastro Único com renda de até meio salário mínimo por pessoa, cerca de 15 milhões de famílias segundo o governo. O preço de referência é o valor usado para remunerar as revendas credenciadas, e a recarga continua gratuita para quem recebe o benefício.\n\nEm janeiro mudam os valores de Amazonas, Bahia, Ceará, Maranhão, Paraná, Rio de Janeiro e Rio Grande do Norte. Em fevereiro e março, todos os estados são atualizados por causa de mudanças nos tributos federais e estaduais sobre o gás de cozinha.",
+    "destaque": "15 milhões",
+    "legenda": "de famílias atendidas pelo Gás do Povo, segundo o governo",
+    "fontes": [
+      {
+        "nome": "Secom, governo federal",
+        "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/governo-federal-atualiza-precos-de-referencia-do-gas-do-povo-para-2027"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/economia/governo-lula-reajusta-gas-do-povo-botijao-pode-chegar-139-2027/"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/29848733/pexels-photo-29848733.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/rows-of-rusty-gas-cylinders-in-nepal-29848733/",
+    "slug": "gas-gas-do-povo-tem-novos-precos-de-referencia-em-2027"
+  },
+  {
     "data": "2026-12-31",
     "setor": "petroleo",
     "titulo": "Brent fecha 2026 com alta de cerca de 48%",
@@ -77,6 +156,31 @@
     "foto_credito": "Pexels",
     "foto_link": "https://www.pexels.com/photo/solar-panels-on-house-roof-17762230/",
     "slug": "luz-ons-prepara-corte-automatico-para-excesso-de-energia"
+  },
+  {
+    "data": "2026-12-30",
+    "setor": "renovaveis",
+    "titulo": "Energia solar deve investir R$ 15,5 bi a menos em 2027",
+    "resumo": "A Absolar, associação do setor de energia solar fotovoltaica, projeta que os investimentos em energia solar passem de R$ 46,2 bilhões em 2026 para R$ 30,7 bilhões em 2027, queda de 33%. A potência nova instalada deve cair de 10,4 GW para 6,9 GW.",
+    "explicacao": "Entre os motivos apontados pela associação estão os cortes de geração determinados pelo Operador Nacional do Sistema Elétrico, chamados de curtailment, as dificuldades de conexão à rede, os juros altos e o fim do imposto de importação reduzido para projetos acima de 5 MW, em julho de 2027.\n\nA queda é maior nas usinas de grande porte, que passam de 3,9 GW para 1,1 GW. Na geração distribuída, como os painéis em telhados, a projeção vai de 6,6 GW para 5,8 GW.",
+    "destaque": "−33%",
+    "legenda": "nos investimentos em energia solar previstos para 2027",
+    "fontes": [
+      {
+        "nome": "Exame",
+        "url": "https://exame.com/esg/energia-solar-deve-receber-r-155-bilhoes-a-menos-em-investimentos-em-2027-entenda/"
+      },
+      {
+        "nome": "O Tempo (Folhapress)",
+        "url": "https://www.otempo.com.br/economia/2026/12/29/desperdicio-de-energia-renovavel-desafia-quarto-mandato-de-lula-e-pressiona-empresas"
+      }
+    ],
+    "video": "",
+    "arte": "",
+    "foto": "https://images.pexels.com/photos/15751131/pexels-photo-15751131.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "foto_credito": "Pexels",
+    "foto_link": "https://www.pexels.com/photo/solar-panels-on-a-field-15751131/",
+    "slug": "renovaveis-energia-solar-deve-investir-r-15-5-bi-a-menos-em-2027"
   },
   {
     "data": "2026-12-30",

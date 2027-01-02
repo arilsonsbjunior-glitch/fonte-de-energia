@@ -1164,5 +1164,47 @@
         "Reação do petróleo às notícias sobre Estados Unidos e Irã"
       ]
     ]
+  },
+  {
+    "data": "2027-01-02",
+    "titulo": "Novos ataques ao Irã e o petróleo na largada de 2027",
+    "autor": "Arilson Júnior",
+    "capa_numero": "US$ 90,33",
+    "capa_texto": "era o preço do barril de Brent no fechamento de 2026, antes dos novos ataques de Estados Unidos e Israel ao Irã na noite de 1º de janeiro.",
+    "noticias": [
+      {
+        "slug": "petroleo-eua-e-israel-voltam-a-atacar-o-ira-que-veta-petroleiros-no-golfo",
+        "numero": "17h",
+        "legenda": "de sábado, em Teerã, começa o veto a petroleiros no Golfo",
+        "texto": "A Guarda Revolucionária anunciou que petroleiros não podem atracar em terminais do Golfo Pérsico e do Golfo de Omã e ameaçou os terminais que desrespeitarem a proibição."
+      },
+      {
+        "slug": "petroleo-brent-fecha-2026-com-alta-de-cerca-de-48",
+        "numero": "48%",
+        "legenda": "foi a alta aproximada do Brent em 2026",
+        "texto": "Só no último pregão do ano o barril subiu 7,1%, depois de relatos de que Donald Trump avaliava novos ataques ao Irã."
+      },
+      {
+        "slug": "petroleo-petrobras-reduz-em-20-9-o-querosene-de-aviacao-em-janeiro",
+        "numero": "−20,9%",
+        "legenda": "no querosene de aviação vendido às distribuidoras",
+        "texto": "A redução, de R$ 1,41 por litro em relação a dezembro, vale desde 1º de janeiro e não significa uma queda igual no preço das passagens."
+      }
+    ],
+    "leitura": "O ano começa com o petróleo dependendo da resposta do Irã e do que acontecer com os terminais do Golfo. Analistas esperam alta na reabertura do mercado, e parte deles não descarta o barril perto de US$ 100.",
+    "acompanhar": [
+      [
+        "Reabertura do mercado",
+        "Reação do Brent aos novos ataques e ao veto a petroleiros"
+      ],
+      [
+        "Janeiro de 2027",
+        "Rui Costa assume o Ministério de Minas e Energia"
+      ],
+      [
+        "Fim de janeiro",
+        "Vencimento da prorrogação da subvenção ao diesel"
+      ]
+    ]
   }
 ]
